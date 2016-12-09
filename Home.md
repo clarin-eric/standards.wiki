@@ -2,7 +2,7 @@ The main responsibility of the [CLARIN Standards Committee](https://www.clarin.e
 
 * Standards Information System
 * TEI MIME types used by CLARIN
-* CLARIN-ISO Liaison
+* CLARIN-ISO liaison
 * [CSC space within the CLARIN wiki](https://trac.clarin.eu/wiki/StandardsCommittee) (restricted access)
 * CSC mailing list archives
 
