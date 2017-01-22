@@ -1,6 +1,6 @@
 The main responsibility of the [CLARIN Standards Committee](https://www.clarin.eu/governance/standards-committee) is to advise the Board of Directors on the adoption of standards to be supported by CLARIN ERIC. 
 
-* Standards Information System
+* [[CLARIN Standards Information System]]
 * TEI MIME types used by CLARIN
 * CLARIN-ISO liaison
 * [CSC space within the CLARIN wiki](https://trac.clarin.eu/wiki/StandardsCommittee) (restricted access)
