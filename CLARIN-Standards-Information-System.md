@@ -8,17 +8,17 @@ Latest update: September 2016
 
 <span id="_Toc387158089" class="anchor"></span>**Table of Content**
 
-1\. Introduction 3
+1. Introduction 3
 
-2\. Installation 3
+2. Installation 3
 
-3\. System 4
+3. System 4
 
 3.1 Architecture 4
 
 3.2 Users and Features 4
 
-4\. Database *Clarin* 5
+4. Database *Clarin* 5
 
 4.1 Data 5
 
@@ -100,22 +100,23 @@ Sb 10
 
 4.11 Index 11
 
-5\. Web Login 12
+5. Web Login 12
 
-6\. Further Work 12
+6. Further Work 12
 
 <span id="_Toc387736285" class="anchor"><span id="_Toc387158090"
 class="anchor"></span></span>
 
 # Introduction
 
-Clarin Standard Guidance[^1^](#fn1){#fnref1 .footnoteRef} is a website
-providing general information about standards used particularly in the
-areas of linguistics and computer linguistics. Since a lot of standards
-have been developed for various purposes by many different parties, such
-a portal is useful to give users guidance in choosing a standard
-suitable for their needs and to compare standards of similar purposes or
-topics.
+Clarin Standard
+Guidance<a href="#fn1" id="fnref1" class="footnoteRef"><sup>1</sup></a>
+is a website providing general information about standards used
+particularly in the areas of linguistics and computer linguistics. Since
+a lot of standards have been developed for various purposes by many
+different parties, such a portal is useful to give users guidance in
+choosing a standard suitable for their needs and to compare standards of
+similar purposes or topics.
 
 The website has been developed in the Institut für Deutsche Sprache
 (IDS) within the CLARIN project since 2011. For more information about
@@ -141,10 +142,10 @@ and “specification” are used interchangeably.
 
 The website is developed based-on XML-technologies. The data are
 represented in XML and stored in an XML database engine, namely eXist-db
-which can be downloaded from the eXist-db home page[^2^](#fn2){#fnref2
-.footnoteRef}. The current website uses eXist-db version 2.0. To install
-the system, you need a dump file which can be requested from Antonina
-Werthmann (
+which can be downloaded from the eXist-db home
+page<a href="#fn2" id="fnref2" class="footnoteRef"><sup>2</sup></a>. The
+current website uses eXist-db version 2.0. To install the system, you
+need a dump file which can be requested from Antonina Werthmann (
 
 &lt;em&gt;werthmann@ids-mannheim.de&lt;/em&gt; (werthmann at
 ids-mannheim dot de)
@@ -154,7 +155,7 @@ ids-mannheim dot de)
 Please follow the instructions below.
 
 1.  Install eXist-db 2.0 according to the instructions in the eXist
-    documentation.[^3^](#fn3){#fnref3 .footnoteRef}
+    documentation.<a href="#fn3" id="fnref3" class="footnoteRef"><sup>3</sup></a>
 
 2.  Configure the Jetty port in the
 
@@ -174,12 +175,13 @@ in the *Set connectors* section (currently the website uses the port
 1.  Login into the eXist-db admin client and restore the dump file.
 
 2.  In the admin client or Oxygen XML-Editor, go to
-    /apps/clarin/modules/app.xql and change the \$app:base and
-    \$app-securebase variable to the actual website URL.
+    /apps/clarin/modules/app.xql and change the $app:base and
+    $app-securebase variable to the actual website URL.
 
 The installation is done. You can now go to the website URL on a
 browser. To synchronize eXist-db and Oxygen XML Editor, refer to the
-documentation in the Oxygen Website[^4^](#fn4){#fnref4 .footnoteRef}.
+documentation in the Oxygen
+Website<a href="#fn4" id="fnref4" class="footnoteRef"><sup>4</sup></a>.
 
 <span id="_Toc387736287" class="anchor"><span id="_Toc387158092"
 class="anchor"></span></span>
@@ -295,7 +297,7 @@ applications. The standards, standard bodies, topics and user
 information are written in XML. The schemas for the XML data are
 described in Section 14.1.
 
-### <span id="_Ref388357475" class="anchor"><span id="_Toc387736292" class="anchor"><span id="_Toc387158097" class="anchor"><span id="_Toc462819335" class="anchor"></span></span></span></span>Doc {#doc .Formatvorlage5}
+### <span id="_Ref388357475" class="anchor"><span id="_Toc387736292" class="anchor"><span id="_Toc387158097" class="anchor"><span id="_Toc462819335" class="anchor"></span></span></span></span>Doc
 
 The doc/ folder consists of any kinds of documents adding extra
 information to the standard descriptions. For instance, it contains
@@ -305,31 +307,31 @@ the documents in this folder must be legally available to be publicly
 shared. Thus, it is important to check the licence or copyright of the
 documents beforehand.
 
-### <span id="_Toc387736293" class="anchor"><span id="_Toc387158098" class="anchor"><span id="_Toc462819336" class="anchor"></span></span></span>Review {#review .Formatvorlage5}
+### <span id="_Toc387736293" class="anchor"><span id="_Toc387158098" class="anchor"><span id="_Toc462819336" class="anchor"></span></span></span>Review
 
 The review/ folder contains the standard descriptions submitted by
 users. These documents are to be reviewed by an administrator. The
 administrator should verify the document content before it can be moved
 to the specifications/ folder.
 
-![](media/image1.png){width="222" height="434"}
+<img src="media/image1.png" width="222" height="434" />
 
 Figure 1: Database Structure
 
-### <span id="_Toc387736291" class="anchor"><span id="_Toc387158096" class="anchor"><span id="_Toc387736294" class="anchor"><span id="_Toc387158099" class="anchor"><span id="_Toc462819337" class="anchor"></span></span></span></span></span>Specifications {#specifications .Formatvorlage5}
+### <span id="_Toc387736291" class="anchor"><span id="_Toc387158096" class="anchor"><span id="_Toc387736294" class="anchor"><span id="_Toc387158099" class="anchor"><span id="_Toc462819337" class="anchor"></span></span></span></span></span>Specifications
 
 The specifications/ folder contains various standard descriptions
 written in XML. The schema for the XML is described in detail in Section
 17.1.1.1.
 
-### <span id="_Toc387736295" class="anchor"><span id="_Toc387158100" class="anchor"><span id="_Toc462819338" class="anchor"></span></span></span>Standard Body XML Data {#standard-body-xml-data .Formatvorlage5}
+### <span id="_Toc387736295" class="anchor"><span id="_Toc387158100" class="anchor"><span id="_Toc462819338" class="anchor"></span></span></span>Standard Body XML Data
 
 The standards body XML data provides information about each organization
 or group of experts that develop the standards listed in the
 specifications/ folder. The description of standard bodies in sbs.xml is
 defined according to the XML Schema Definition in Section 17.1.1.2.
 
-### <span id="_Toc387736296" class="anchor"><span id="_Ref387652078" class="anchor"><span id="_Toc387158101" class="anchor"><span id="_Toc462819339" class="anchor"></span></span></span></span>Topic XML Data {#topic-xml-data .Formatvorlage5}
+### <span id="_Toc387736296" class="anchor"><span id="_Ref387652078" class="anchor"><span id="_Toc387158101" class="anchor"><span id="_Toc462819339" class="anchor"></span></span></span></span>Topic XML Data
 
 Topic describes the conceptual subject or area of interest, in which a
 standard was/is developed, or in which areas its development and use are
@@ -339,7 +341,7 @@ standards or standards in the same area.
 The topics are listed in topics.xml according to the schema described in
 Section 17.1.1.3.  
 
-### <span id="_Toc387736297" class="anchor"><span id="_Toc387158102" class="anchor"><span id="_Ref462818887" class="anchor"><span id="_Toc462819340" class="anchor"></span></span></span></span>User XML Data {#user-xml-data .Formatvorlage5}
+### <span id="_Toc387736297" class="anchor"><span id="_Toc387158102" class="anchor"><span id="_Ref462818887" class="anchor"><span id="_Toc462819340" class="anchor"></span></span></span></span>User XML Data
 
 The users.xml contains information about registered users.
 
@@ -367,54 +369,59 @@ XML data and generating contents of the web pages.
 The resources/ folder contains the additional files the system needs,
 such as images, CSS Stylesheets, Javascript codes and XQuery libraries.
 
-### <span id="_Toc387736302" class="anchor"><span id="_Toc387158107" class="anchor"><span id="_Toc462819345" class="anchor"></span></span></span>CSS {#css .Formatvorlage5}
+### <span id="_Toc387736302" class="anchor"><span id="_Toc387158107" class="anchor"><span id="_Toc462819345" class="anchor"></span></span></span>CSS
 
 The css/ folder contains Cascading Style Sheets for designing the
 web-pages and the tag-clouds.
 
-### <span id="_Toc387736303" class="anchor"><span id="_Toc387158108" class="anchor"><span id="_Toc462819346" class="anchor"></span></span></span>Images {#images .Formatvorlage5}
+### <span id="_Toc387736303" class="anchor"><span id="_Toc387158108" class="anchor"><span id="_Toc462819346" class="anchor"></span></span></span>Images
 
 The images/ folder contains all the image files used in the system.
 
-### <span id="_Toc387736304" class="anchor"><span id="_Toc387158109" class="anchor"><span id="_Toc462819347" class="anchor"></span></span></span>Libraries {#libraries .Formatvorlage5}
+### <span id="_Toc387736304" class="anchor"><span id="_Toc387158109" class="anchor"><span id="_Toc462819347" class="anchor"></span></span></span>Libraries
 
 The lib/ folder contains the libraries used by the XQuery codes.
 
-### <span id="_Toc387736305" class="anchor"><span id="_Toc387158110" class="anchor"><span id="_Toc462819348" class="anchor"></span></span></span>Scripts  {#scripts .Formatvorlage5}
+### <span id="_Toc387736305" class="anchor"><span id="_Toc387158110" class="anchor"><span id="_Toc462819348" class="anchor"></span></span></span>Scripts 
 
 The scripts/ folder contains Javascripts for the tag-clouds, the graph
 visualizations and some general functions used in editing standard
 descriptions. The tag clouds use the tagcanvas
-library[^5^](#fn5){#fnref5 .footnoteRef}, and the graph visualizations
-use the D3[^6^](#fn6){#fnref6 .footnoteRef} library. Besides,
-Tinymce[^7^](#fn7){#fnref7 .footnoteRef} is used as the XML editor for
-writing the description element of the standards, and Dijit
-ComboBox[^8^](#fn8){#fnref8 .footnoteRef} for choosing an existing
-standard body or adding a new organization for the responsible statement
-element of a standard.
+library<a href="#fn5" id="fnref5" class="footnoteRef"><sup>5</sup></a>,
+and the graph visualizations use the
+D3<a href="#fn6" id="fnref6" class="footnoteRef"><sup>6</sup></a>
+library. Besides,
+Tinymce<a href="#fn7" id="fnref7" class="footnoteRef"><sup>7</sup></a>
+is used as the XML editor for writing the description element of the
+standards, and Dijit
+ComboBox<a href="#fn8" id="fnref8" class="footnoteRef"><sup>8</sup></a>
+for choosing an existing standard body or adding a new organization for
+the responsible statement element of a standard.
 
 ## <span id="_Toc387736306" class="anchor"><span id="_Ref387678741" class="anchor"><span id="_Toc387158111" class="anchor"></span></span></span> Schemas
 
 The schemas/ folder contains all the XML schemas structuring the XML
 data collection. There are three schemas used in the system.
 
-### <span id="_Toc387736307" class="anchor"><span id="_Ref387650248" class="anchor"><span id="_Toc387158112" class="anchor"><span id="_Toc462819350" class="anchor"></span></span></span></span>XML XSD Data {#xml-xsd-data .Formatvorlage5}
+### <span id="_Toc387736307" class="anchor"><span id="_Ref387650248" class="anchor"><span id="_Toc387158112" class="anchor"><span id="_Toc462819350" class="anchor"></span></span></span></span>XML XSD Data
 
 For more information about the XML XSD Data, please visit the web site
-of W3C guidelines.[^9^](#fn9){#fnref9 .footnoteRef}
+of W3C
+guidelines.<a href="#fn9" id="fnref9" class="footnoteRef"><sup>9</sup></a>
 
-### <span id="_Toc387736308" class="anchor"><span id="_Toc387158113" class="anchor"><span id="_Toc462819351" class="anchor"></span></span></span>Catalog XSD Data {#catalog-xsd-data .Formatvorlage5}
+### <span id="_Toc387736308" class="anchor"><span id="_Toc387158113" class="anchor"><span id="_Toc462819351" class="anchor"></span></span></span>Catalog XSD Data
 
 For more information about the Catalog XSD Data, please visit the web
-site of the OASIS guidelines.[^10^](#fn10){#fnref10 .footnoteRef}
+site of the OASIS
+guidelines.<a href="#fn10" id="fnref10" class="footnoteRef"><sup>10</sup></a>
 
-### <span id="_Toc387736309" class="anchor"><span id="_Ref387651531" class="anchor"><span id="_Toc387158114" class="anchor"><span id="_Toc462819352" class="anchor"></span></span></span></span>Spec XSD Data {#spec-xsd-data .Formatvorlage5}
+### <span id="_Toc387736309" class="anchor"><span id="_Ref387651531" class="anchor"><span id="_Toc387158114" class="anchor"><span id="_Toc462819352" class="anchor"></span></span></span></span>Spec XSD Data
 
 The specification schema (spec.xsd) defines the general structure and
 the elements of the standard XML files, the list of standard topics
 (topic.xml), and the list of standard bodies (sbs.xml).
 
-#### <span id="_Toc387736310" class="anchor"><span id="_Ref387651013" class="anchor"><span id="_Ref387651001" class="anchor"><span id="_Toc462819353" class="anchor"></span></span></span></span>Schema for the Specifications {#schema-for-the-specifications .Formatvorlage6}
+#### <span id="_Toc387736310" class="anchor"><span id="_Ref387651013" class="anchor"><span id="_Ref387651001" class="anchor"><span id="_Toc462819353" class="anchor"></span></span></span></span>Schema for the Specifications
 
 The purpose of this part of XML Schema is to define all the standard XML
 files in the specifications/ folder. The root node of a standard XML
@@ -499,7 +506,8 @@ An &lt;info&gt; has different functions based on its @type. For instance
 
 > The &lt;biblStruct&gt; node defines a reference to a paper or a book
 > about the standard. The bibliographic structure of the node is adopted
-> from TEI P5 Guidelines.[^11^](#fn11){#fnref11 .footnoteRef}
+> from TEI P5
+> Guidelines.<a href="#fn11" id="fnref11" class="footnoteRef"><sup>11</sup></a>
 
 ##### <span id="_Toc387736316" class="anchor"><span id="_Toc462819359" class="anchor"></span></span>Features    
 
@@ -509,7 +517,8 @@ formal aspects of a standard. Here can be specified, what meta language
 standoff) are used, what the constraint language defines the markup
 language, or other information, that can be relevant for a standard. The
 description of the feature set adopts the principles of TEI feature
-structure representation.[^12^](#fn12){#fnref12 .footnoteRef}
+structure
+representation.<a href="#fn12" id="fnref12" class="footnoteRef"><sup>12</sup></a>
 
 The node &lt;features&gt; has an optional @name attribute for its
 features name and can contain the elements &lt;fs&gt; or &lt;vColl&gt;.
@@ -572,7 +581,7 @@ changes.
 The &lt;asset&gt; node of a standard lists links referring to some
 standard documents, such as examples of standard applications.
 
-#### <span id="_Toc387736322" class="anchor"><span id="_Ref387651272" class="anchor"><span id="_Ref387651088" class="anchor"><span id="_Toc462819365" class="anchor"></span></span></span></span>Schema for Standard Body {#schema-for-standard-body .Formatvorlage6}
+#### <span id="_Toc387736322" class="anchor"><span id="_Ref387651272" class="anchor"><span id="_Ref387651088" class="anchor"><span id="_Toc462819365" class="anchor"></span></span></span></span>Schema for Standard Body
 
 A standard body XML file has the root node &lt;sbs&gt; and stands for
 **S**tandard **B**ody **S**et. It describes all the standards bodies
@@ -610,7 +619,7 @@ the information about standard body will be shown on the web-page or
 not. For instance, the standard body is hidden when its information is
 still incomplete.
 
-#### <span id="_Toc387736325" class="anchor"><span id="_Ref387651360" class="anchor"><span id="_Ref387651120" class="anchor"><span id="_Toc462819368" class="anchor"></span></span></span></span>Schema for Topic {#schema-for-topic .Formatvorlage6}
+#### <span id="_Toc387736325" class="anchor"><span id="_Ref387651360" class="anchor"><span id="_Ref387651120" class="anchor"><span id="_Toc462819368" class="anchor"></span></span></span></span>Schema for Topic
 
 Each standard can be assigned to one or more topics. These topics should
 be listed in the &lt;spec&gt; element as the value of the attribute
@@ -644,7 +653,8 @@ The /views folder contains XQuery view codes defining the web-pages.
 ## <span id="_Toc387736329" class="anchor"><span id="_Toc387158118" class="anchor"></span></span> Controller
 
 The only controller XQuery needed, for example for
-URLRewriting[^13^](#fn13){#fnref13 .footnoteRef}, is controller.xql.
+URLRewriting<a href="#fn13" id="fnref13" class="footnoteRef"><sup>13</sup></a>,
+is controller.xql.
 
 ## <span id="_Toc387736330" class="anchor"><span id="_Toc387158119" class="anchor"></span></span> Index
 
@@ -696,86 +706,58 @@ The following tasks are planned to be done in the future:
 <span id="_Toc387736332" class="anchor"><span id="_Toc387158121"
 class="anchor"></span></span>
 
-<div class="footnotes">
-
 ------------------------------------------------------------------------
 
-1.  <div id="fn1">
+1.  
 
-    </div>
+    <a href="http://clarin.ids-mannheim.de/standards/" class="uri" class="uri">http://clarin.ids-mannheim.de/standards/</a>[↩](#fnref1)
 
-    <http://clarin.ids-mannheim.de/standards/>[↩](#fnref1)
-
-2.  <div id="fn2">
-
-    </div>
+2.  
 
     [*http://exist-db.org/exist/apps/homepage/index.html*](http://exist-db.org/exist/apps/homepage/index.html)[↩](#fnref2)
 
-3.  <div id="fn3">
-
-    </div>
+3.  
 
     [*http://exist-db.org/exist/apps/doc/quickstart.xml*](http://exist-db.org/exist/apps/doc/quickstart.xml)[↩](#fnref3)
 
-4.  <div id="fn4">
-
-    </div>
+4.  
 
     [*http://oxygenxml.com/xml\_editor/eXist\_support.html*](http://oxygenxml.com/xml_editor/eXist_support.html)[↩](#fnref4)
 
-5.  <div id="fn5">
-
-    </div>
+5.  
 
     [*http://www.goat1000.com/tagcanvas.php*](http://www.goat1000.com/tagcanvas.php)[↩](#fnref5)
 
-6.  <div id="fn6">
-
-    </div>
+6.  
 
     [*http://d3js.org/*](http://d3js.org/)[↩](#fnref6)
 
-7.  <div id="fn7">
-
-    </div>
+7.  
 
     [*http://www.tinymce.com/*](http://www.tinymce.com/)[↩](#fnref7)
 
-8.  <div id="fn8">
-
-    </div>
+8.  
 
     [*http://dojotoolkit.org/reference-guide/1.9/dijit/form/ComboBox.html*](http://dojotoolkit.org/reference-guide/1.9/dijit/form/ComboBox.html)[↩](#fnref8)
 
-9.  <div id="fn9">
-
-    </div>
+9.  
 
     [*http://www.w3.org/2001/03/xml.xsd*](http://www.w3.org/2001/03/xml.xsd)[↩](#fnref9)
 
-10. <div id="fn10">
-
-    </div>
+10. 
 
     [*https://www.oasis-open.org/committees/download.php/14809/xml-catalogs.html*](https://www.oasis-open.org/committees/download.php/14809/xml-catalogs.html)[↩](#fnref10)
 
-11. <div id="fn11">
-
-    </div>
+11. 
 
     [*http://www.tei-c.org/release/doc/tei-p5-doc/de/html/ref-biblStruct.html*](http://www.tei-c.org/release/doc/tei-p5-doc/de/html/ref-biblStruct.html)[↩](#fnref11)
 
-12. <div id="fn12">
-
-    </div>
+12. 
 
     [*http://www.tei-c.org/release/doc/tei-p5-doc/en/html/FS.html*](http://www.tei-c.org/release/doc/tei-p5-doc/en/html/FS.html)[↩](#fnref12)
 
-13. <div id="fn13">
-
-    </div>
+13. 
 
     http://exist-db.org/exist/apps/doc/urlrewrite.xml[↩](#fnref13)
 
-</div>
+
