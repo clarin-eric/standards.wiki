@@ -24,10 +24,10 @@ For more information, please contact us via the [https://github.com/clarin-eric/
 The present documentation is copyright by its Authors and is licensed under the terms of the [https://creativecommons.org/licenses/by/4.0/ Creative Commons Attribution 4.0 International] (CC BY 4.0) license. The Authors include Antonina Werthmann and Eliza Margaretha (2011-2016) as well as contributors listed in the [https://github.com/clarin-eric/standards/wiki/CLARIN-Standards-Information-System/_history history of changes] to this page and pages dependent on it.
 
 
-The Standards Information System is copyright by Institut für Deutsche Sprache (IDS) in Mannheim (2011-2016) as well as by contributors to the CLARIN Standards Committee GitHub repository, including the original Authors, Maik Stührenberg and Eliza Margaretha, and is licensed under the terms of the [https://opensource.org/licenses/BSD-2-Clause 2-Clause BSD License] (BSD-2-Clause). The License file is part of the code distribution.
+The Standards Information System is copyright by Institut für Deutsche Sprache (IDS) in Mannheim (2011-2016) as well as by contributors to the CLARIN Standards Committee GitHub repository, including the original Authors (Eliza Margaretha, Maik Stührenberg, Antonina Werthmann, Andreas Witt), and is licensed under the terms of the [https://opensource.org/licenses/BSD-2-Clause 2-Clause BSD License] (BSD-2-Clause). The License file is part of the code distribution.
 
 
-The SIS software includes Priscilla Walmsley's [http://www.xqueryfunctions.com/xq/functx-1.0-doc-2007-01.xq FunctX XQuery Function Library version 0.1 (2007)], distributed under the terms of the [https://github.com/clarin-eric/standards/wiki/CLARIN-Standards-Information-System/_edit GNU Lesser General Public License, version 2.1] (LGPLv2.1).
+The SIS software includes Priscilla Walmsley's [http://www.xqueryfunctions.com/xq/functx-1.0-doc-2007-01.xq FunctX XQuery Function Library version 0.1 (2007)], distributed under the terms of the [https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html GNU Lesser General Public License, version 2.1] (LGPLv2.1).
 
 
 = Installation =
