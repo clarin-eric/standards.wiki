@@ -1,4 +1,4 @@
-'''Clarin Standard Guidance Documentation'''
+'''CLARIN Standards Information System'''
 
 ''Eliza Margaretha and Antonina Werthmann''
 
@@ -8,7 +8,7 @@ Latest update: September 2016
 
 = Introduction =
 
-Clarin Standard Guidance[[#fn1|<sup>1</sup>]] is a website providing general information about standards used particularly in the areas of linguistics and computer linguistics. Since a lot of standards have been developed for various purposes by many different parties, such a portal is useful to give users guidance in choosing a standard suitable for their needs and to compare standards of similar purposes or topics.
+Clarin Standard Guidance[[CLARIN-Standards-Information-System#fn1|<sup>1</sup>]] is a website providing general information about standards used particularly in the areas of linguistics and computer linguistics. Since a lot of standards have been developed for various purposes by many different parties, such a portal is useful to give users guidance in choosing a standard suitable for their needs and to compare standards of similar purposes or topics.
 
 The website has been developed in the Institut für Deutsche Sprache (IDS) within the CLARIN project since 2011. For more information about CLARIN and this website, please contact Andreas Witt (
 
@@ -24,7 +24,7 @@ This document summarizes information about the system running the website and it
 
 = <span id="_Toc387736286" class="anchor"><span id="_Toc387158091" class="anchor"><span id="_Toc462819329" class="anchor"></span></span></span>Installation =
 
-The website is developed based-on XML-technologies. The data are represented in XML and stored in an XML database engine, namely eXist-db which can be downloaded from the eXist-db home page[[#fn2|<sup>2</sup>]]. The current website uses eXist-db version 2.0. To install the system, you need a dump file which can be requested from Antonina Werthmann (
+The website is developed based-on XML-technologies. The data are represented in XML and stored in an XML database engine, namely eXist-db which can be downloaded from the eXist-db home page[[CLARIN-Standards-Information-System#fn2|<sup>2</sup>]]. The current website uses eXist-db version 2.0. To install the system, you need a dump file which can be requested from Antonina Werthmann (
 
 &lt;em&gt;werthmann@ids-mannheim.de&lt;/em&gt; (werthmann at ids-mannheim dot de)
 
@@ -32,7 +32,7 @@ The website is developed based-on XML-technologies. The data are represented in 
 
 Please follow the instructions below.
 
-# Install eXist-db 2.0 according to the instructions in the eXist documentation.[[#fn3|<sup>3</sup>]]
+# Install eXist-db 2.0 according to the instructions in the eXist documentation.[[CLARIN-Standards-Information-System#fn3|<sup>3</sup>]]
 # Configure the Jetty port in the
 
 {eXist-db-installation-folder}/tools/jetty/etc/jetty.xml
@@ -50,7 +50,7 @@ in the ''Set connectors'' section (currently the website uses the port 8889 and 
 # Login into the eXist-db admin client and restore the dump file.
 # In the admin client or Oxygen XML-Editor, go to /apps/clarin/modules/app.xql and change the $app:base and $app-securebase variable to the actual website URL.
 
-The installation is done. You can now go to the website URL on a browser. To synchronize eXist-db and Oxygen XML Editor, refer to the documentation in the Oxygen Website[[#fn4|<sup>4</sup>]].
+The installation is done. You can now go to the website URL on a browser. To synchronize eXist-db and Oxygen XML Editor, refer to the documentation in the Oxygen Website[[CLARIN-Standards-Information-System#fn4|<sup>4</sup>]].
 
 <span id="_Toc387736287" class="anchor"><span id="_Toc387158092" class="anchor"></span></span>
 
@@ -72,7 +72,7 @@ The View component is basically the user interface layer. It describes how the u
 
 The Controller component deals with the nodes selected from the XML files by the Model component, navigates through them, and selects some more detailed information from them. The Controller is also a mediator performing all the operations between the Model and the View. It manages and generates contents for the View.
 
-== <span id="_Toc387736289" class="anchor"><span id="_Ref387650175" class="anchor"><span id="_Ref387650163" class="anchor"><span id="_Toc387158094" class="anchor"><span id="_Toc462819332" class="anchor"></span></span></span></span></span>Users and Features ==
+== <span id="_Toc387736289" class="anchor"><span id="_Ref387650175" class="anchor"><span id="_Ref387650163" class="anchor"><span id="_Toc387158094" class="anchor"><span id="_Toc462819332" class="anchor"></span></span></span></span></span>Users and Features ==
 
 Users of the website are categorized into three categories based on their roles: ''guest'', ''registered user'' and ''web-admin''. Guests can do basics operations on the website such as browsing the standard descriptions or searching for some standards by topics, standard body and soon. Registered users and web-admins have the privilege to submit a standard description, which is then generated into an XML file. The standard description submitted by a registered user is stored in the doc­/
 
@@ -80,7 +80,7 @@ folder (see Section 5) and to be reviewed by a web-admin. The standard descripti
 
 The following functions have been implemented in the system:
 
-# User registration           
+# User registration           
 # Login
 # Browsing (standards, standard bodies, standard topics)
 # Searching for standards
@@ -94,11 +94,11 @@ Additional features are:
 * Standard relation graphs at standard pages and the standard list page.
 * Standard body relation graphs
 
-The standards are grouped by two categories: topics and standard bodies.  Topics are various areas/fields in which the standards are used. Standard bodies are organizations that have developed or maintain the standards.
+The standards are grouped by two categories: topics and standard bodies.  Topics are various areas/fields in which the standards are used. Standard bodies are organizations that have developed or maintain the standards.
 
 = <span id="_Toc387736290" class="anchor"><span id="_Toc387158095" class="anchor"><span id="_Toc462819333" class="anchor"></span></span></span>Database ''Clarin'' =
 
-The system database contains all the codes running the system, the XML data collection, and the XML schemas structuring the XML data. The database is run by eXist-db. Figure 4 shows the directory tree of the database opened in Oxygen XML editor. The root directory is /db/apps/clarin. 
+The system database contains all the codes running the system, the XML data collection, and the XML schemas structuring the XML data. The database is run by eXist-db. Figure 4 shows the directory tree of the database opened in Oxygen XML editor. The root directory is /db/apps/clarin. 
 
 == Data ==
 
@@ -128,7 +128,7 @@ The standards body XML data provides information about each organization or grou
 
 Topic describes the conceptual subject or area of interest, in which a standard was/is developed, or in which areas its development and use are particularly important. Like keywords, topics help to find similar standards or standards in the same area.
 
-The topics are listed in topics.xml according to the schema described in Section 17.1.1.3.  
+The topics are listed in topics.xml according to the schema described in Section 17.1.1.3.  
 
 === <span id="_Toc387736297" class="anchor"><span id="_Toc387158102" class="anchor"><span id="_Ref462818887" class="anchor"><span id="_Toc462819340" class="anchor"></span></span></span></span>User XML Data ===
 
@@ -162,21 +162,21 @@ The images/ folder contains all the image files used in the system.
 
 The lib/ folder contains the libraries used by the XQuery codes.
 
-=== <span id="_Toc387736305" class="anchor"><span id="_Toc387158110" class="anchor"><span id="_Toc462819348" class="anchor"></span></span></span>Scripts  ===
+=== <span id="_Toc387736305" class="anchor"><span id="_Toc387158110" class="anchor"><span id="_Toc462819348" class="anchor"></span></span></span>Scripts  ===
 
-The scripts/ folder contains Javascripts for the tag-clouds, the graph visualizations and some general functions used in editing standard descriptions. The tag clouds use the tagcanvas library[[#fn5|<sup>5</sup>]], and the graph visualizations use the D3[[#fn6|<sup>6</sup>]] library. Besides, Tinymce[[#fn7|<sup>7</sup>]] is used as the XML editor for writing the description element of the standards, and Dijit ComboBox[[#fn8|<sup>8</sup>]] for choosing an existing standard body or adding a new organization for the responsible statement element of a standard.
+The scripts/ folder contains Javascripts for the tag-clouds, the graph visualizations and some general functions used in editing standard descriptions. The tag clouds use the tagcanvas library[[CLARIN-Standards-Information-System#fn5|<sup>5</sup>]], and the graph visualizations use the D3[[CLARIN-Standards-Information-System#fn6|<sup>6</sup>]] library. Besides, Tinymce[[CLARIN-Standards-Information-System#fn7|<sup>7</sup>]] is used as the XML editor for writing the description element of the standards, and Dijit ComboBox[[CLARIN-Standards-Information-System#fn8|<sup>8</sup>]] for choosing an existing standard body or adding a new organization for the responsible statement element of a standard.
 
 == <span id="_Toc387736306" class="anchor"><span id="_Ref387678741" class="anchor"><span id="_Toc387158111" class="anchor"></span></span></span> Schemas ==
 
-The schemas/ folder contains all the XML schemas structuring the XML data collection. There are three schemas used in the system.
+The schemas/ folder contains all the XML schemas structuring the XML data collection. There are three schemas used in the system.
 
 === <span id="_Toc387736307" class="anchor"><span id="_Ref387650248" class="anchor"><span id="_Toc387158112" class="anchor"><span id="_Toc462819350" class="anchor"></span></span></span></span>XML XSD Data ===
 
-For more information about the XML XSD Data, please visit the web site of W3C guidelines.[[#fn9|<sup>9</sup>]]
+For more information about the XML XSD Data, please visit the web site of W3C guidelines.[[CLARIN-Standards-Information-System#fn9|<sup>9</sup>]]
 
 === <span id="_Toc387736308" class="anchor"><span id="_Toc387158113" class="anchor"><span id="_Toc462819351" class="anchor"></span></span></span>Catalog XSD Data ===
 
-For more information about the Catalog XSD Data, please visit the web site of the OASIS guidelines.[[#fn10|<sup>10</sup>]]
+For more information about the Catalog XSD Data, please visit the web site of the OASIS guidelines.[[CLARIN-Standards-Information-System#fn10|<sup>10</sup>]]
 
 === <span id="_Toc387736309" class="anchor"><span id="_Ref387651531" class="anchor"><span id="_Toc387158114" class="anchor"><span id="_Toc462819352" class="anchor"></span></span></span></span>Spec XSD Data ===
 
@@ -188,11 +188,11 @@ The purpose of this part of XML Schema is to define all the standard XML files i
 
 ===== <span id="_Toc387736311" class="anchor"><span id="_Ref387650467" class="anchor"><span id="_Ref387650430" class="anchor"><span id="_Ref387650415" class="anchor"><span id="_Ref387650405" class="anchor"><span id="_Toc462819354" class="anchor"></span></span></span></span></span></span>Spec =====
 
-A standard XML file has the root node &lt;spec&gt; and it has four attributes: @id, @display, @topic and @standardSettingBody. The @id defines the identifier of the standard file and must starts with “Spec”. The @topic designates the topic ids of the standard topics. Multiple topic ids are separated with a space. The @standardSettingBody designates the current standard body managing the standard.
+A standard XML file has the root node &lt;spec&gt; and it has four attributes: @id, @display, @topic and @standardSettingBody. The @id defines the identifier of the standard file and must starts with “Spec”. The @topic designates the topic ids of the standard topics. Multiple topic ids are separated with a space. The @standardSettingBody designates the current standard body managing the standard.
 
 The &lt;spec&gt; must contains a &lt;titleStmt&gt;, a &lt;scope&gt;, at least one &lt;info&gt; and at least one &lt;part&gt; or &lt;version&gt;. Optionally, it can also contain the following elements: &lt;keyword&gt;, &lt;features&gt;, &lt;address&gt;, &lt;relation&gt; and &lt;asset&gt;. The elements in &lt;spec&gt; must follow a certain order, namely &lt;titleStmt&gt;, &lt;scope&gt;, &lt;keyword&gt;, &lt;info&gt;, &lt;features&gt;, &lt;address&gt;, &lt;relation&gt;, &lt;part&gt;, &lt;version&gt;, &lt;asset&gt;.
 
-===== <span id="_Toc387736312" class="anchor"><span id="_Toc462819355" class="anchor"></span></span>TitleStmt, Title, Abbr, RespStmt     =====
+===== <span id="_Toc387736312" class="anchor"><span id="_Toc462819355" class="anchor"></span></span>TitleStmt, Title, Abbr, RespStmt     =====
 
 The element &lt;titleStmt&gt; stands for title statement. The node &lt;titleStmt&gt; contains information about the title &lt;title&gt;, abbreviation &lt;abbr&gt;, and responsible statement &lt;respStmt&gt;. The title and abbreviation are obligatory, whereas the responsible statement is optional. The &lt;title&gt; node is obligatory in the &lt;spec&gt; and &lt;part&gt;, but optional in &lt;version&gt;, because a standard version does not always have a title.
 
@@ -200,11 +200,11 @@ The node &lt;titleStmt&gt; also appears in the &lt;sbs&gt; (see Section 17.1.1.2
 
 For the tag clouds and relation graphs, abbreviations of standards and versions are necessary. Therefore the &lt;abbr&gt; is obligatory in &lt;spec&gt; and &lt;version&gt; (but not in &lt;part&gt;). However, the abbreviation of a standard and a version is not always available. In this case, an abbreviation must be created for the use in the website and must be marked with the attribute value of @internal set to “yes”. The creation of a version abbreviation should be in the format [part-abbr or standard-abbr]-[version-year].
 
-A &lt;titleStmt&gt; can have more than one &lt;respStmt&gt;, therefore each &lt;respStmt&gt; must have an @id attribute. The @id is needed, for instance to select which &lt;respStmt&gt; to update or remove. A &lt;respStmt&gt; contains a &lt;resp&gt; and at least one &lt;name&gt;. The &lt;resp&gt; designates the types of responsibility whose value is restricted to editor, author, publisher, convenor, chair and secretary. The &lt;name&gt; designates the name of the responsible entity(s) and has the attribute type which can be an organization with the element &lt;org&gt; or a person with the element &lt;person&gt;. If the responsible entity happens to be a standard body listed in the sbs.xml, the id of the standard body must be the value of @id of the &lt;name&gt;.  This is necessary to create a reference or a link to the standard body page.
+A &lt;titleStmt&gt; can have more than one &lt;respStmt&gt;, therefore each &lt;respStmt&gt; must have an @id attribute. The @id is needed, for instance to select which &lt;respStmt&gt; to update or remove. A &lt;respStmt&gt; contains a &lt;resp&gt; and at least one &lt;name&gt;. The &lt;resp&gt; designates the types of responsibility whose value is restricted to editor, author, publisher, convenor, chair and secretary. The &lt;name&gt; designates the name of the responsible entity(s) and has the attribute type which can be an organization with the element &lt;org&gt; or a person with the element &lt;person&gt;. If the responsible entity happens to be a standard body listed in the sbs.xml, the id of the standard body must be the value of @id of the &lt;name&gt;.  This is necessary to create a reference or a link to the standard body page.
 
 ===== <span id="_Toc387736313" class="anchor"><span id="_Toc462819356" class="anchor"></span></span>Scope =====
 
-A &lt;scope&gt; describes the purpose of a standard and to what extent it is useful. It may be similar to a standard topic, but it is not limited to a pre-defined set of areas.    
+A &lt;scope&gt; describes the purpose of a standard and to what extent it is useful. It may be similar to a standard topic, but it is not limited to a pre-defined set of areas.    
 
 ===== <span id="_Toc387736314" class="anchor"><span id="_Toc462819357" class="anchor"></span></span>Keyword =====
 
@@ -217,33 +217,33 @@ An &lt;info&gt; has different functions based on its @type. For instance
 * &lt;info type=”description”&gt; contains general textual information about the standard.
 * &lt;info type=”recReading”&gt; contains a bibliography or references to related papers, which are recommended to be read, and are defined by the element &lt;biblStruct&gt;.
 
-<blockquote>The &lt;biblStruct&gt; node defines a reference to a paper or a book about the standard. The bibliographic structure of the node is adopted from TEI P5 Guidelines.[[#fn11|<sup>11</sup>]]
+<blockquote>The &lt;biblStruct&gt; node defines a reference to a paper or a book about the standard. The bibliographic structure of the node is adopted from TEI P5 Guidelines.[[CLARIN-Standards-Information-System#fn11|<sup>11</sup>]]
 </blockquote>
-===== <span id="_Toc387736316" class="anchor"><span id="_Toc462819359" class="anchor"></span></span>Features     =====
+===== <span id="_Toc387736316" class="anchor"><span id="_Toc462819359" class="anchor"></span></span>Features     =====
 
-A &lt;features&gt; node defines the information about technical and formal aspects of a standard. Here can be specified, what meta language (SGML vs. XML), respective grammar class or the notation (inline vs. standoff) are used, what the constraint language defines the markup language, or other information, that can be relevant for a standard. The description of the feature set adopts the principles of TEI feature structure representation.[[#fn12|<sup>12</sup>]]
+A &lt;features&gt; node defines the information about technical and formal aspects of a standard. Here can be specified, what meta language (SGML vs. XML), respective grammar class or the notation (inline vs. standoff) are used, what the constraint language defines the markup language, or other information, that can be relevant for a standard. The description of the feature set adopts the principles of TEI feature structure representation.[[CLARIN-Standards-Information-System#fn12|<sup>12</sup>]]
 
-The node &lt;features&gt; has an optional @name attribute for its features name and can contain the elements &lt;fs&gt; or &lt;vColl&gt;.
+The node &lt;features&gt; has an optional @name attribute for its features name and can contain the elements &lt;fs&gt; or &lt;vColl&gt;.
 
-The &lt;fs&gt; stands for “feature structure” and can be used to represent different kinds of information.  The &lt;fs&gt; element has an optional @type attribute, which indicates the type of feature structure it represents. An &lt;fs&gt; element groups a sequence of feature-value pairs together. A feature is defined as an element &lt;f&gt; with a @name attribute indicating the name of the feature and any number of associated values, such as &lt;binary&gt;, &lt;symbol&gt;, &lt;numeric&gt;, and &lt;string&gt;.
+The &lt;fs&gt; stands for “feature structure” and can be used to represent different kinds of information.  The &lt;fs&gt; element has an optional @type attribute, which indicates the type of feature structure it represents. An &lt;fs&gt; element groups a sequence of feature-value pairs together. A feature is defined as an element &lt;f&gt; with a @name attribute indicating the name of the feature and any number of associated values, such as &lt;binary&gt;, &lt;symbol&gt;, &lt;numeric&gt;, and &lt;string&gt;.
 
 The &lt;vColl&gt; element stands for “collection of values”. It allows the encoding of lists, sets and bags (i.e., multisets) of the values.
 
 ===== <span id="_Toc387736317" class="anchor"><span id="_Toc462819360" class="anchor"></span></span>Address =====
 
-An &lt;address&gt; element refers to a URL or a postal address.   
+An &lt;address&gt; element refers to a URL or a postal address.   
 
 ===== <span id="_Toc387736318" class="anchor"><span id="_Toc462819361" class="anchor"></span></span>Relation =====
 
-A &lt;relation&gt; node describes an association between two standards or standard versions. A &lt;relation&gt; has two attributes:  @type signifying the kind of relation such as isVersionOf and @target signifying the target of the relation. The relation types are defined in the XML Schema (see Section 17). The &lt;relation&gt; nodes are used to create the standard relation graphs.
+A &lt;relation&gt; node describes an association between two standards or standard versions. A &lt;relation&gt; has two attributes:  @type signifying the kind of relation such as isVersionOf and @target signifying the target of the relation. The relation types are defined in the XML Schema (see Section 17). The &lt;relation&gt; nodes are used to create the standard relation graphs.
 
 ===== <span id="_Toc387736319" class="anchor"><span id="_Toc462819362" class="anchor"></span></span>Part =====
 
-A standard is sometimes divided into several parts. The &lt;part&gt; node describes the information about a standard part. A part must have an &lt;id&gt; and a &lt;title&gt;.  Besides, it can have other elements that a &lt;spec&gt; can have. However, it cannot have a sub-part, thus it must not consist of any &lt;part&gt;. Instead, a part must have at least one version.
+A standard is sometimes divided into several parts. The &lt;part&gt; node describes the information about a standard part. A part must have an &lt;id&gt; and a &lt;title&gt;.  Besides, it can have other elements that a &lt;spec&gt; can have. However, it cannot have a sub-part, thus it must not consist of any &lt;part&gt;. Instead, a part must have at least one version.
 
 ===== <span id="_Toc387736320" class="anchor"><span id="_Toc462819363" class="anchor"></span></span>Version =====
 
-A standard is typically published more than one time, because the standard may be improved from time to time. On each publication, a new standard version is delivered. A &lt;version&gt; node describes information about a standard version. A &lt;version&gt; has the attribute @id whose value must starts with “Spec” like a standard id, and @status  indicating the current status of the version such as working draft, final and recommendation.
+A standard is typically published more than one time, because the standard may be improved from time to time. On each publication, a new standard version is delivered. A &lt;version&gt; node describes information about a standard version. A &lt;version&gt; has the attribute @id whose value must starts with “Spec” like a standard id, and @status  indicating the current status of the version such as working draft, final and recommendation.
 
 A &lt;version&gt; must have an &lt;abbr&gt; in its &lt;titleStmt&gt; and a published date &lt;date&gt;. Besides, it can contain one or more optional nodes: &lt;versionNumber&gt;, &lt;info&gt;, &lt;features&gt;, &lt;address&gt;, &lt;relation&gt; and &lt;asset&gt;. A &lt;versionNumber&gt; can have @type major or minor. A major version number usually corresponds to a major revision with significant changes in the standard version, whereas a minor one contains only small changes.
 
@@ -289,7 +289,7 @@ The /views folder contains XQuery view codes defining the web-pages.
 
 == <span id="_Toc387736329" class="anchor"><span id="_Toc387158118" class="anchor"></span></span> Controller ==
 
-The only controller XQuery needed, for example for URLRewriting[[#fn13|<sup>13</sup>]], is controller.xql.
+The only controller XQuery needed, for example for URLRewriting[[CLARIN-Standards-Information-System#fn13|<sup>13</sup>]], is controller.xql.
 
 == <span id="_Toc387736330" class="anchor"><span id="_Toc387158119" class="anchor"></span></span> Index ==
 
@@ -329,79 +329,79 @@ The following tasks are planned to be done in the future:
 
 
 </div>
-<p>http://clarin.ids-mannheim.de/standards/[[#fnref1|↩]]</p></li>
+<p>http://clarin.ids-mannheim.de/standards/[[CLARIN-Standards-Information-System#fnref1|↩]]</p></li>
 <li><div id="fn2">
 
 
 
 </div>
-<p>[http://exist-db.org/exist/apps/homepage/index.html ''http://exist-db.org/exist/apps/homepage/index.html''][[#fnref2|↩]]</p></li>
+<p>[http://exist-db.org/exist/apps/homepage/index.html ''http://exist-db.org/exist/apps/homepage/index.html''][[CLARIN-Standards-Information-System#fnref2|↩]]</p></li>
 <li><div id="fn3">
 
 
 
 </div>
-<p>[http://exist-db.org/exist/apps/doc/quickstart.xml ''http://exist-db.org/exist/apps/doc/quickstart.xml''][[#fnref3|↩]]</p></li>
+<p>[http://exist-db.org/exist/apps/doc/quickstart.xml ''http://exist-db.org/exist/apps/doc/quickstart.xml''][[CLARIN-Standards-Information-System#fnref3|↩]]</p></li>
 <li><div id="fn4">
 
 
 
 </div>
-<p>[http://oxygenxml.com/xml_editor/eXist_support.html ''http://oxygenxml.com/xml_editor/eXist_support.html''][[#fnref4|↩]]</p></li>
+<p>[http://oxygenxml.com/xml_editor/eXist_support.html ''http://oxygenxml.com/xml_editor/eXist_support.html''][[CLARIN-Standards-Information-System#fnref4|↩]]</p></li>
 <li><div id="fn5">
 
 
 
 </div>
-<p>[http://www.goat1000.com/tagcanvas.php ''http://www.goat1000.com/tagcanvas.php''][[#fnref5|↩]]</p></li>
+<p>[http://www.goat1000.com/tagcanvas.php ''http://www.goat1000.com/tagcanvas.php''][[CLARIN-Standards-Information-System#fnref5|↩]]</p></li>
 <li><div id="fn6">
 
 
 
 </div>
-<p>[http://d3js.org/ ''http://d3js.org/''][[#fnref6|↩]]</p></li>
+<p>[http://d3js.org/ ''http://d3js.org/''][[CLARIN-Standards-Information-System#fnref6|↩]]</p></li>
 <li><div id="fn7">
 
 
 
 </div>
-<p>[http://www.tinymce.com/ ''http://www.tinymce.com/''][[#fnref7|↩]]</p></li>
+<p>[http://www.tinymce.com/ ''http://www.tinymce.com/''][[CLARIN-Standards-Information-System#fnref7|↩]]</p></li>
 <li><div id="fn8">
 
 
 
 </div>
-<p>[http://dojotoolkit.org/reference-guide/1.9/dijit/form/ComboBox.html ''http://dojotoolkit.org/reference-guide/1.9/dijit/form/ComboBox.html''][[#fnref8|↩]]</p></li>
+<p>[http://dojotoolkit.org/reference-guide/1.9/dijit/form/ComboBox.html ''http://dojotoolkit.org/reference-guide/1.9/dijit/form/ComboBox.html''][[CLARIN-Standards-Information-System#fnref8|↩]]</p></li>
 <li><div id="fn9">
 
 
 
 </div>
-<p>[http://www.w3.org/2001/03/xml.xsd ''http://www.w3.org/2001/03/xml.xsd''][[#fnref9|↩]]</p></li>
+<p>[http://www.w3.org/2001/03/xml.xsd ''http://www.w3.org/2001/03/xml.xsd''][[CLARIN-Standards-Information-System#fnref9|↩]]</p></li>
 <li><div id="fn10">
 
 
 
 </div>
-<p>[https://www.oasis-open.org/committees/download.php/14809/xml-catalogs.html ''https://www.oasis-open.org/committees/download.php/14809/xml-catalogs.html''][[#fnref10|↩]]</p></li>
+<p>[https://www.oasis-open.org/committees/download.php/14809/xml-catalogs.html ''https://www.oasis-open.org/committees/download.php/14809/xml-catalogs.html''][[CLARIN-Standards-Information-System#fnref10|↩]]</p></li>
 <li><div id="fn11">
 
 
 
 </div>
-<p>[http://www.tei-c.org/release/doc/tei-p5-doc/de/html/ref-biblStruct.html ''http://www.tei-c.org/release/doc/tei-p5-doc/de/html/ref-biblStruct.html''][[#fnref11|↩]]</p></li>
+<p>[http://www.tei-c.org/release/doc/tei-p5-doc/de/html/ref-biblStruct.html ''http://www.tei-c.org/release/doc/tei-p5-doc/de/html/ref-biblStruct.html''][[CLARIN-Standards-Information-System#fnref11|↩]]</p></li>
 <li><div id="fn12">
 
 
 
 </div>
-<p>[http://www.tei-c.org/release/doc/tei-p5-doc/en/html/FS.html ''http://www.tei-c.org/release/doc/tei-p5-doc/en/html/FS.html''][[#fnref12|↩]]</p></li>
+<p>[http://www.tei-c.org/release/doc/tei-p5-doc/en/html/FS.html ''http://www.tei-c.org/release/doc/tei-p5-doc/en/html/FS.html''][[CLARIN-Standards-Information-System#fnref12|↩]]</p></li>
 <li><div id="fn13">
 
 
 
 </div>
-<p>http://exist-db.org/exist/apps/doc/urlrewrite.xml[[#fnref13|↩]]</p></li></ol>
+<p>http://exist-db.org/exist/apps/doc/urlrewrite.xml[[CLARIN-Standards-Information-System#fnref13|↩]]</p></li></ol>
 
 
 </div>
