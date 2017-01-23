@@ -98,7 +98,7 @@ The doc/ folder consists of any kinds of documents adding extra information to t
 
 The review/ folder contains the standard descriptions submitted by users. These documents are to be reviewed by an administrator. The administrator should verify the document content before it can be moved to the specifications/ folder.
 
-[[File:media/image1.png|222x434px]]
+[[https://github.com/clarin-eric/standards/wiki/img/SIS.png|222x434px]]
 
 Figure 1: Database Structure
 
