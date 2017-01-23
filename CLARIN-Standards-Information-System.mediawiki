@@ -10,19 +10,11 @@ Latest update: September 2016
 
 [http://clarin.ids-mannheim.de/standards/ CLARIN Standard Guidance] is a website providing general information about standards used particularly in the areas of linguistics and computer linguistics. Since a lot of standards have been developed for various purposes by many different parties, such a portal is useful to give users guidance in choosing a standard suitable for their needs and to compare standards of similar purposes or topics.
 
-The website has been developed in the Institut für Deutsche Sprache (IDS) within the CLARIN project since 2011. For more information about CLARIN and this website, please contact Andreas Witt (
-
-&lt;em&gt;witt@ids-mannheim.de&lt;/em&gt; (witt at ids-mannheim dot de)
-
-). For more information regarding the content of the website, please contact Antonina Werthmann (
-
-&lt;em&gt;werthmann@ids-mannheim.de&lt;/em&gt; (werthmann at ids-mannheim dot de)
-
-).
+The website has been developed in the Institut für Deutsche Sprache (IDS) within the CLARIN project since 2011. For more information about CLARIN and this website, please contact Andreas Witt (witt at ids-mannheim dot de). For more information regarding the content of the website, please contact Antonina Werthmann (werthmann at ids-mannheim dot de).
 
 This document summarizes information about the system running the website and its content. It describes the installation steps, the system architecture and features, the definition of the schema used and the data contained in the system. In this documentation, the term “standard” and “specification” are used interchangeably.
 
-= <span id="_Toc387736286" class="anchor"><span id="_Toc387158091" class="anchor"><span id="_Toc462819329" class="anchor"></span></span></span>Installation =
+= Installation =
 
 The website is developed based-on XML-technologies. The data are represented in XML and stored in an XML database engine, namely eXist-db which can be downloaded from the [http://exist-db.org/exist/apps/homepage/index.html eXist-db home page]. The current website uses eXist-db version 2.0.
 
