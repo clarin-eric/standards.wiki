@@ -1,18 +1,25 @@
 '''CLARIN Standards Information System'''
 
-''Eliza Margaretha and Antonina Werthmann''
-
-May 2014
-
-Latest update: September 2016
-
 = Introduction =
 
 [http://clarin.ids-mannheim.de/standards/ CLARIN Standard Guidance] is a website providing general information about standards used particularly in the areas of linguistics and computer linguistics. Since a lot of standards have been developed for various purposes by many different parties, such a portal is useful to give users guidance in choosing a standard suitable for their needs and to compare standards of similar purposes or topics.
 
-The website has been developed in the Institut für Deutsche Sprache (IDS) within the CLARIN project since 2011. For more information about CLARIN and this website, please contact Andreas Witt (witt at ids-mannheim dot de). For more information regarding the content of the website, please contact Antonina Werthmann (werthmann at ids-mannheim dot de).
-
 This document summarizes information about the system running the website and its content. It describes the installation steps, the system architecture and features, the definition of the schema used and the data contained in the system. In this documentation, the term “standard” and “specification” are used interchangeably.
+
+= Credits =
+CLARIN Standards Information System (also referred to as CLARIN Standards Guidance") is a deliverable of a project conducted at the Institut für Deutsche Sprache (IDS) in Mannheim since 2011 under the supervision of Andreas Witt. The original roles in 2011-2016 were as follows:
+* Maik Stührenberg: initial coding and XML schemas; input on some of the features/requirements of the website.
+* Antonina Werthmann: content of the website (description of standards and specifications, topics and standard bodies), XML schemas documentation.
+* Eliza Margaretha: most of the code, proof-reading of the content, contributed to building the XML schemas.
+* Andreas Witt: supervision, advice on the content and features/requirements of the website.
+Since January 2017, modifications and credits are recorded in the CLARIN Standards Committee space of the CLARIN-ERIC GitHub repository.
+
+
+The website has been developed in the [http://www.ids-mannheim.de/ Institut für Deutsche Sprache] (IDS) within the CLARIN project since 2011. For more information about CLARIN and this website, please contact Andreas Witt (witt at ids-mannheim dot de). For more information regarding the content of the website, please contact Antonina Werthmann (werthmann at ids-mannheim dot de).
+
+
+The present documentation was prepared by Antonina Werthmann and Eliza Margaretha and published in several versions between May 2014 and September 2016. Since January 2017, it has become part of the CLARIN-ERIC GitHub repository, available in the space managed by the CLARIN Standards Committee. Since that point, all information on the individual credits and milestones is being recorded in the [https://github.com/clarin-eric/standards/wiki/CLARIN-Standards-Information-System/_history page history].
+
 
 = Installation =
 
