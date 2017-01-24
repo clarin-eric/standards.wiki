@@ -36,25 +36,29 @@ The website is developed based-on XML-technologies. The data are represented in 
 
 Please follow the instructions below.
 
-# Install eXist-db 2.0 according to the [http://exist-db.org/exist/apps/doc/quickstart.xml instructions in the eXist documentation].
-# Configure the Jetty port in the
+1. Install eXist-db 2.0 according to the [http://exist-db.org/exist/apps/doc/quickstart.xml instructions in the eXist documentation].
 
-{eXist-db-installation-folder}/tools/jetty/etc/jetty.xml
+2. Configure the Jetty port in the
 
-in the ''Set connectors'' section (currently the website uses the port 8889 and 8444 for SSL).
+   {eXist-db-installation-folder}/tools/jetty/etc/jetty.xml
 
-# Run the eXist database
+in the ''Set connectors'' section (currently the website uses the port 8889 and 8444 for SSL). Note that in jetty 8.x, the settings for both ports are in separate `Call[name eq "addConnector"]` elements, in two different places in the configuration file.
 
-./{eXist-db-installation-folder}/bin/startup.sh
+3. Run the eXist database
 
-# Activate the admin client from the eXist-db Dashboard or run
+    ./{eXist-db-installation-folder}/bin/startup.sh
 
-./{eXist-db-installation-folder}/bin/client.sh
+(You may be able to see the message "Server has started on ports 8889 8444.")
 
-# Login into the eXist-db admin client and restore the dump file.
-# In the admin client or Oxygen XML-Editor, go to /apps/clarin/modules/app.xql and change the $app:base and $app-securebase variable to the actual website URL.
+4. Activate the admin client from the eXist-db Dashboard or run
 
-The installation is done. You can now go to the website URL on a browser. To synchronize eXist-db and Oxygen XML Editor, refer to the [http://oxygenxml.com/xml_editor/eXist_support.html documentation in the Oxygen Website].
+     ./{eXist-db-installation-folder}/bin/client.sh
+
+5. Login into the eXist-db admin client (note that you will have to modify the default port to '8889') and restore the dump file, either from the compressed archive, or by accessing the file `__contents__.xml` located in `db/apps/clarin/modules/`, if you use a working copy of the GitHub repository directly.
+
+6. In the admin client or Oxygen XML-Editor, go to /apps/clarin/modules/app.xql and change the $app:base and $app-securebase variable to the actual website URL. For testing, it is enough to comment out the default values and uncomment the variables with `localhost` paths.
+
+The installation is done. You can now go to the website URL on a browser (e.g. to `http://localhost:8889/exist/apps/clarin/`). To synchronize eXist-db and Oxygen XML Editor, refer to the [http://oxygenxml.com/xml_editor/eXist_support.html documentation in the Oxygen Website].
 
 = System =
 
