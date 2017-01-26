@@ -32,17 +32,17 @@ The SIS software includes Priscilla Walmsley's [http://www.xqueryfunctions.com/x
 
 = Installation =
 
-The website is developed based-on XML-technologies. The data are represented in XML and stored in an XML database engine, namely eXist-db which can be downloaded from the [http://exist-db.org/exist/apps/homepage/index.html eXist-db home page]. The current website uses eXist-db version 2.0.
+The website is developed based-on XML-technologies. The data are represented in XML and stored in an XML database engine, namely eXist-db which can be downloaded from the [http://exist-db.org/exist/apps/homepage/index.html eXist-db home page]. The current website uses eXist-db version 2.x.
 
 Please follow the instructions below.
 
-1. Install eXist-db 2.0 according to the [http://exist-db.org/exist/apps/doc/quickstart.xml instructions in the eXist documentation].
+1. Install eXist-db 2.x according to the [http://exist-db.org/exist/apps/doc/quickstart.xml instructions in the eXist documentation].
 
 2. Configure the Jetty port in the
 
    {eXist-db-installation-folder}/tools/jetty/etc/jetty.xml
 
-in the ''Set connectors'' section (currently the website uses the port 8889 and 8444 for SSL). Note that in jetty 8.x, the settings for both ports are in separate <tt>Call[name eq "addConnector"]</tt> elements, in two different places in the configuration file.
+in the ''Set connectors'' section (currently the website uses the port 8889 and 8444 for SSL). Note that in jetty 8.x, the settings for both ports are in separate <tt>Call[name="addConnector"]</tt> elements, in two different places in the configuration file.
 
 3. Run the eXist database
 
