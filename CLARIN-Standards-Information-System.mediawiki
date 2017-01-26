@@ -56,9 +56,9 @@ in the ''Set connectors'' section (currently the website uses the port 8889 and 
 
 5. Login into the eXist-db admin client (note that you will have to modify the default port to '8889') and restore the dump file, either from the compressed archive, or by accessing the file <tt>__contents__.xml</tt> located in <tt>db/apps/clarin/modules/</tt>, if you use a working copy of the GitHub repository directly.
 
-6. In the admin client or Oxygen XML-Editor, go to <tt>/apps/clarin/modules/app.xql</tt> and change the <tt>$app:base</tt> and <tt>$app-securebase<tt/> variables to the actual website URL. For testing, it is enough to comment out the default values and uncomment the variables containing <tt>localhost</tt> paths.
+6. (Optional)  If you run the system somewhere else than at your localhost for testing, you need to define the http and https URLs. For this purpose, in the admin client or Oxygen XML-Editor, go to <tt>/apps/clarin/modules/app.xql</tt> and change the <tt>$app:base</tt> and <tt>$app-securebase<tt/> variables to the desired URL.
 
-The installation is done. You can now go to the website URL on a browser (e.g. to <tt>http://localhost:8889/exist/apps/clarin/</tt>). To synchronize eXist-db and Oxygen XML Editor, refer to the [http://oxygenxml.com/xml_editor/eXist_support.html documentation in the Oxygen Website].
+The installation is done. You can now go to the website URL on a browser (by default, to <tt>http://localhost:8889/exist/apps/clarin/</tt> or <tt>https://localhost:8444/exist/apps/clarin/</tt>). To synchronize eXist-db and Oxygen XML Editor, refer to the [http://oxygenxml.com/xml_editor/eXist_support.html documentation in the Oxygen Website].
 
 = System =
 
