@@ -44,7 +44,7 @@ Please follow the instructions below.
 
 in the ''Set connectors'' section (currently the website uses the port 8889 and 8444 for SSL). Note that in jetty 8.x, the settings for both ports are in separate <tt>Call[name="addConnector"]</tt> elements, in two different places in the configuration file.
 
-3. Run the eXist database
+3. Run the eXist database from the desktop shortcut of your system or without GUI:
 
     ./{eXist-db-installation-folder}/bin/startup.sh
 
