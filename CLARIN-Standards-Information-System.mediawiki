@@ -18,7 +18,7 @@ Since January 2017, modifications and credits are recorded in the CLARIN Standar
 The present documentation was prepared by Antonina Werthmann and Eliza Margaretha and published in several versions between May 2014 and September 2016. Since January 2017, it has become part of the CLARIN-ERIC GitHub repository, available in the space managed by the [https://www.clarin.eu/governance/standards-committee CLARIN Standards Committee]. Since that point, all information on the individual credits and milestones is being recorded in the [https://github.com/clarin-eric/standards/wiki/CLARIN-Standards-Information-System/_history page history].
 
 
-For more information, please contact us via the [https://github.com/clarin-eric/standards/projects/1 project facility] or e-mail Piotr Bański at banski at ids-mannheim dot de. You might also consider registering with the website (the information on this will be forthcoming).
+For more information, please contact us via the [https://github.com/clarin-eric/standards/projects/1 project facility] or e-mail Piotr Bański at banski at ids-mannheim dot de. <!-- You might also consider registering with the website (the information on this will be forthcoming). -->
 
 = Licensing =
 The present documentation is copyright by its Authors and is licensed under the terms of the [https://creativecommons.org/licenses/by/4.0/ Creative Commons Attribution 4.0 International] (CC BY 4.0) license. The Authors include Antonina Werthmann and Eliza Margaretha (2011-2016) as well as contributors listed in the [https://github.com/clarin-eric/standards/wiki/CLARIN-Standards-Information-System/_history history of changes] to this page and pages dependent on it.
@@ -56,7 +56,7 @@ in the ''Set connectors'' section (currently the website uses the port 8889 and 
 
 5. Login into the eXist-db admin client (note that you will have to modify the default port to '8889') and restore the dump file, either from the compressed archive, or by accessing the file <tt>__contents__.xml</tt> located in <tt>db/apps/clarin/modules/</tt>, if you use a working copy of the GitHub repository directly.
 
-6. (Optional)  If you run the system somewhere else than at your localhost for testing, you need to define the http and https URLs. For this purpose, in the admin client or Oxygen XML-Editor, go to <tt>/apps/clarin/modules/app.xql</tt> and change the <tt>$app:base</tt> and <tt>$app-securebase<tt/> variables to the desired URL.
+6. (Optional)  If you run the system somewhere else than at your localhost for testing, you need to define the http and https URLs. For this purpose, in the admin client or Oxygen XML-Editor, go to <tt>/apps/clarin/modules/app.xql</tt> and change the <tt>$app:base</tt> and <tt>$app:securebase</tt> variables to the desired URL.
 
 The installation is done. You can now go to the website URL on a browser (by default, to <tt>http://localhost:8889/exist/apps/clarin/</tt> or <tt>https://localhost:8444/exist/apps/clarin/</tt>). To synchronize eXist-db and Oxygen XML Editor, refer to the [http://oxygenxml.com/xml_editor/eXist_support.html documentation in the Oxygen Website].
 
