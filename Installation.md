@@ -12,7 +12,7 @@ Please follow the instructions below.
 
 (You may be able to see the message "Server has started on ports 8889 8444.")
 
-4. Activate the admin client from the eXist-db Dashboard (**TODO**: it's not clear how to do that from the new Dashboard) or run
+4. Activate the [admin client](http://exist-db.org/exist/apps/doc/java-admin-client) from the eXist-db Dashboard (**TODO**: it's not clear how to do that from the new Dashboard) or run
 
      ./{eXist-db-installation-folder}/bin/client.sh
 
