@@ -33,4 +33,4 @@ declare variable $app:base as xs:string := "http://localhost:8889/exist/apps/cla
 declare variable $app:securebase as xs:string := "http://localhost:8889/exist/apps/clarin/";
 ```
 
-The installation is done. You can now go to the website URL on a browser (by default, to <tt>http://localhost:8889/exist/apps/clarin/</tt> or <tt>https://localhost:8444/exist/apps/clarin/</tt>). To synchronize eXist-db and Oxygen XML Editor, refer to the [documentation in the Oxygen Website](http://oxygenxml.com/xml_editor/eXist_support.html).
+The installation is done. You can now go to the website URL on a browser (by default, to <tt>http://localhost:8889/exist/apps/clarin/</tt> or <tt>https://localhost:8444/exist/apps/clarin/</tt>). To synchronize eXist-db and Oxygen XML Editor, refer to the [documentation in the Oxygen Website](http://oxygenxml.com/xml_editor/eXist_support.html) and/or the [documentation provided by eXist](http://exist-db.org/exist/apps/doc/oxygen).
