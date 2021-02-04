@@ -2,7 +2,7 @@ The website is developed upon XML technologies. The data are represented in XML 
 
 Please follow the instructions below.
 
-1. Install eXist-db 5.x according to the [instructions in the eXist documentation](http://exist-db.org/exist/apps/doc/quickstart.xml).
+1. Install eXist-db 5.x according to the [instructions in the eXist documentation](http://exist-db.org/exist/apps/doc/basic-installation).
 
 2. When asked, set ports 8889 (default) and 8444 (SSL). **TODO**: provide a screenshot
 
