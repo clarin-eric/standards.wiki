@@ -4,13 +4,14 @@ Please follow the instructions below.
 
 1. Install eXist-db 5.x according to the [instructions in the eXist documentation](http://exist-db.org/exist/apps/doc/basic-installation).
 
-2. When asked, set ports 8889 (default) and 8444 (SSL). **TODO**: provide a screenshot
+2. When asked, set ports 8889 (default) and 8444 (SSL). See the bottom of the screenshot:
+
 
 3. Run the eXist database from the desktop shortcut of your system or without GUI:
 
     `./{eXist-db-installation-folder}/bin/startup.sh`
 
-You may be able to see the message "Server has started on ports 8889 8444."
+You may be able to see the message "Server has started on ports 8889 8444.", although that is not guaranteed if you start from a desktop shortcut.
 
 Under Linux and when running `startup.sh` in a terminal, you should see something like the following:
 
