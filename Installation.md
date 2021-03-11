@@ -5,13 +5,15 @@ Please follow the instructions below.
 1. Install eXist-db 5.x according to the [instructions in the eXist documentation](http://exist-db.org/exist/apps/doc/basic-installation).
 
 2. When asked, set ports 8889 (default) and 8444 (SSL). See the bottom of the screenshot:
-
+![configuring the ports](img/placeholder.png)
 
 3. Run the eXist database from the desktop shortcut of your system or without GUI:
 
     `./{eXist-db-installation-folder}/bin/startup.sh`
 
-You may be able to see the message "Server has started on ports 8889 8444.", although that is not guaranteed if you start from a desktop shortcut.
+(naturally, it may be easier to first switch to the directory `./{eXist-db-installation-folder}/bin/` and then run `./startup.sh`, but we'll keep to the convention above in what follows)
+
+You may be able to see the message "Server has started on ports 8889 8444.", although that is not guaranteed if you start from a desktop shortcut. Note also that, e.g. under Ubuntu, eXist started from the desktop tends towards non-standard visual behaviours (though that doesn't affect its functioning).
 
 Under Linux and when running `startup.sh` in a terminal, you should see something like the following:
 
@@ -28,7 +30,15 @@ Under Linux and when running `startup.sh` in a terminal, you should see somethin
 11 Mar 2021 01:15:32,021 [main] INFO  (JettyStart.java [run]:318) - ----------------------------------------------------- 
 ```
 
-4. Activate the [admin client](http://exist-db.org/exist/apps/doc/java-admin-client) from the eXist-db Dashboard (**TODO**: it's not clear how to do that from the new Dashboard) or run
+**[optional]** You should be able to test whether eXist runs by pointing your browser to `http://localhost:8889/` -- though be warned that, for example, you should rather use Chrome than Chromium (in the latter, you will see the splash screen but then the dashboard is blank, although the database runs fine). Under Chrome, you should see something like the following:
+![eXist dashboard](img/placeh.png)
+
+**[optional]** If you then choose to log in as the admin (with the password you set during the installation process), you are going to see something like:
+![eXist dashboard, admin view](img/placeh.png)
+
+From here, you may want to check for potential updates to the installed parts of eXist, but we leave that at your discretion.
+
+4. Activate the [admin client](http://exist-db.org/exist/apps/doc/java-admin-client), either from the eXist-db Dashboard (**TODO**: it's not clear how to do that from the new Dashboard), or by running the following in your terminal:
 
      `./{eXist-db-installation-folder}/bin/client.sh`
 
