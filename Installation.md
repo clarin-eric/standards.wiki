@@ -42,9 +42,24 @@ From here, you may want to check for potential updates to the installed parts of
 
      `./{eXist-db-installation-folder}/bin/client.sh`
 
+Note that you need to modify the port in the initial client window. The screenshot below also shows that this setting may be saved in the "Favourites" section, to make the future logins faster:
+![starting the client](img/placeh.png)
+
+The initial window of the client, after you've logged in, should be as follows:
+![client - bare view](img/placeh.png)
+
 5. From now on, we will assume that you have either cloned the SIS repository (`git clone https://github.com/clarin-eric/standards.git`) or downloaded the zipped archive from https://github.com/clarin-eric/standards and unpacked it. Please note that you only need the part under the directory called `SIS`.
 
-Login into the eXist-db admin client and add the resource under the directory `clarin/`:
+Create a new collection (this is more or less optional, but it's a nice idea to keep the SIS separated, so that you can easily wipe and restore, etc.), call it e.g. "SIS". You can do that either by clicking a menu icon, or by `Ctrl+N`
+
+![client - create new collection](img/placeh.png)
+
+click on `SIS` and then either do `Ctrl+S` or click the next icon to the right, in order to add files to your new collection. 
+At this point, you need to navigate, inside the client, to where you have cloned or unzipped the SIS package from GitHub, and make sure to select the `clarin` directory:
+
+![client - add files](img/placeh.png)
+
+
 
 
 6. URLs. In order to streamline the update process, the source is designed to run from the official URL. Since you will most probably be running it at your own computer, you need to modify the URLs. In most cases, this is going to involve commenting out the official URLs and uncommenting the default localhost URLs, and for this purpose, in the admin client or Oxygen XML-Editor, go to <tt>/apps/clarin/modules/app.xql</tt> and change the <tt>$app:base</tt> and <tt>$app:securebase</tt> variables to the desired URL.
