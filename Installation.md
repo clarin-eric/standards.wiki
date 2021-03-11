@@ -1,4 +1,4 @@
-The website is developed upon XML technologies. The data are represented in XML and stored in an XML database engine, namely eXist-db which can be downloaded from the [eXist-db home page](http://exist-db.org/exist/apps/homepage/index.html). The current website uses eXist-db version 5.x.
+The website is developed upon XML technologies. The data are represented in XML and stored in an XML database engine, namely eXist-db which can be downloaded from the [eXist-db home page](http://exist-db.org/exist/apps/homepage/index.html). As of Spring 2021, the Standards Information System uses eXist-db version 5.x.
 
 Please follow the instructions below.
 
@@ -8,16 +8,30 @@ Please follow the instructions below.
 
 3. Run the eXist database from the desktop shortcut of your system or without GUI:
 
-    ./{eXist-db-installation-folder}/bin/startup.sh
+    `./{eXist-db-installation-folder}/bin/startup.sh`
 
-(You may be able to see the message "Server has started on ports 8889 8444.")
+You may be able to see the message "Server has started on ports 8889 8444."
+
+Under Linux and when running `startup.sh` in a terminal, you should see something like the following:
+
+```
+11 Mar 2021 01:15:32,017 [main] INFO  (JettyStart.java [run]:285) - ----------------------------------------------------- 
+11 Mar 2021 01:15:32,017 [main] INFO  (JettyStart.java [run]:286) - Server has started, listening on: 
+11 Mar 2021 01:15:32,017 [main] INFO  (JettyStart.java [run]:288) - 	http://127.0.1.1:8889/ 
+11 Mar 2021 01:15:32,018 [main] INFO  (JettyStart.java [run]:288) - 	https://127.0.1.1:8444/ 
+11 Mar 2021 01:15:32,018 [main] INFO  (JettyStart.java [run]:291) - Configured contexts: 
+11 Mar 2021 01:15:32,018 [main] INFO  (JettyStart.java [run]:297) - 	/ 
+11 Mar 2021 01:15:32,019 [main] INFO  (JettyStart.java [run]:312) - '/iprange' 
+11 Mar 2021 01:15:32,020 [main] INFO  (JettyStart.java [run]:297) - 	/exist 
+11 Mar 2021 01:15:32,020 [main] INFO  (JettyStart.java [run]:312) - '/exist/iprange' 
+11 Mar 2021 01:15:32,021 [main] INFO  (JettyStart.java [run]:318) - ----------------------------------------------------- 
+```
 
 4. Activate the [admin client](http://exist-db.org/exist/apps/doc/java-admin-client) from the eXist-db Dashboard (**TODO**: it's not clear how to do that from the new Dashboard) or run
 
      ./{eXist-db-installation-folder}/bin/client.sh
 
-5. (**TODO**: let's assume that these instructions are meant for Github users, and decide on the fate of the <tt>\_\_contents\_\_.xml</tt> files.)
-Login into the eXist-db admin client and restore the dump file, either from the compressed archive, or by accessing the file <tt>\_\_contents\_\_.xml</tt> located in <tt>db/apps/clarin/modules/</tt>, if you use a working copy of the GitHub repository directly.
+5. Login into the eXist-db admin client and restore the dump file, either from the compressed archive, or by accessing the file <tt>\_\_contents\_\_.xml</tt> located in <tt>db/apps/clarin/modules/</tt>, if you use a working copy of the GitHub repository directly.
 
 6. URLs. In order to streamline the update process, the source is designed to run from the official URL. Since you will most probably be running it at your own computer, you need to modify the URLs. In most cases, this is going to involve commenting out the official URLs and uncommenting the default localhost URLs, and for this purpose, in the admin client or Oxygen XML-Editor, go to <tt>/apps/clarin/modules/app.xql</tt> and change the <tt>$app:base</tt> and <tt>$app:securebase</tt> variables to the desired URL.
 
