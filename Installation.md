@@ -29,9 +29,12 @@ Under Linux and when running `startup.sh` in a terminal, you should see somethin
 
 4. Activate the [admin client](http://exist-db.org/exist/apps/doc/java-admin-client) from the eXist-db Dashboard (**TODO**: it's not clear how to do that from the new Dashboard) or run
 
-     ./{eXist-db-installation-folder}/bin/client.sh
+     `./{eXist-db-installation-folder}/bin/client.sh`
 
-5. Login into the eXist-db admin client and restore the dump file, either from the compressed archive, or by accessing the file <tt>\_\_contents\_\_.xml</tt> located in <tt>db/apps/clarin/modules/</tt>, if you use a working copy of the GitHub repository directly.
+5. From now on, we will assume that you have either cloned the SIS repository (`git clone https://github.com/clarin-eric/standards.git`) or downloaded the zipped archive from https://github.com/clarin-eric/standards and unpacked it. Please note that you only need the part under the directory called `SIS`.
+
+Login into the eXist-db admin client and add the resource under the directory `clarin/`:
+
 
 6. URLs. In order to streamline the update process, the source is designed to run from the official URL. Since you will most probably be running it at your own computer, you need to modify the URLs. In most cases, this is going to involve commenting out the official URLs and uncommenting the default localhost URLs, and for this purpose, in the admin client or Oxygen XML-Editor, go to <tt>/apps/clarin/modules/app.xql</tt> and change the <tt>$app:base</tt> and <tt>$app:securebase</tt> variables to the desired URL.
 
