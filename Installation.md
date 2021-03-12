@@ -13,7 +13,7 @@ Please follow the instructions below.
 
 (naturally, it may be easier to first switch to the directory `./{eXist-db-installation-folder}/bin/` and then run `./startup.sh`, but we'll keep to the convention above in what follows)
 
-You may be able to see the message "Server has started on ports 8889 8444.", although that is not guaranteed if you start from a desktop shortcut. Note also that, e.g. under Ubuntu, eXist started from the desktop tends towards non-standard visual behaviours (though that doesn't affect its functioning).
+You may be able to see the message "Server has started on ports 8889 8444.", although that is not guaranteed if you start from a desktop shortcut. Note also that, e.g. under Ubuntu, eXist started from the desktop tends towards non-standard visual behaviours (though that doesn't affect its functioning), so in order to push the weirdness out of the way, you are advised to start the database manually, from a terminal (that option will also make troubleshooting easier).
 
 Under Linux and when running `startup.sh` in a terminal, you should see a number of reports ending with something like the following:
 
