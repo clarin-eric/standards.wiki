@@ -15,7 +15,7 @@ Please follow the instructions below.
 
 You may be able to see the message "Server has started on ports 8889 8444.", although that is not guaranteed if you start from a desktop shortcut. Note also that, e.g. under Ubuntu, eXist started from the desktop tends towards non-standard visual behaviours (though that doesn't affect its functioning).
 
-Under Linux and when running `startup.sh` in a terminal, you should see something like the following:
+Under Linux and when running `startup.sh` in a terminal, you should see a number of reports ending with something like the following:
 
 ```
 11 Mar 2021 01:15:32,017 [main] INFO  (JettyStart.java [run]:285) - ----------------------------------------------------- 
@@ -31,10 +31,10 @@ Under Linux and when running `startup.sh` in a terminal, you should see somethin
 ```
 
 **[optional]** You should be able to test whether eXist runs by pointing your browser to `http://localhost:8889/` -- though be warned that, for example, you should rather use Chrome than Chromium (in the latter, you will see the splash screen but then the dashboard is blank, although the database runs fine). Under Chrome, you should see something like the following:
-![eXist dashboard](img/placeh.png)
+![eXist dashboard](img/eXist_dashboard.png)
 
 **[optional]** If you then choose to log in as the admin (with the password you set during the installation process), you are going to see something like:
-![eXist dashboard, admin view](img/placeh.png)
+![eXist dashboard, admin view](img/eXist_dashboard_admin.png)
 
 From here, you may want to check for potential updates to the installed parts of eXist, but we leave that at your discretion.
 
