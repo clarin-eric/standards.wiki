@@ -80,7 +80,7 @@ declare variable $app:securebase as xs:string := "http://standards.clarin.eu/sis
 
 (: Local Base URL :)
 declare variable $app:base as xs:string := "http://localhost:8889/exist/SIS/clarin/";
-declare variable $app:securebase as xs:string := "http://localhost:8889/exist/SIS/clarin/";
+declare variable $app:securebase as xs:string := "http://localhost:8444/exist/SIS/clarin/";
 ```
 
 The installation is done. You can now go to the website URL in a browser (by default, to <tt>http://localhost:8889/exist/SIS/clarin/</tt> or <tt>https://localhost:8444/exist/SIS/clarin/</tt>). 
