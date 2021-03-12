@@ -59,7 +59,7 @@ At this point, you need to navigate, inside the client, to where you have cloned
 
 ![client - add files](https://github.com/clarin-eric/standards/wiki/img/eXist_client-add_files.png)
 
-You may see some scary messages as the files are being added -- be brave and wait until the process completes. After that, you should see a single directory under `SIS`, called `clarin`:
+You may see some scary messages as the files are being added -- be brave and wait until the process completes. After that, you should see a single directory under `SIS`, called `clarin`. Click on it to enter the SIS source:
 
 ![client - inside clarin](https://github.com/clarin-eric/standards/wiki/img/eXist_client-inside_clarin.png)
 
