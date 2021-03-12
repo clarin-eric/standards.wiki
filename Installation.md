@@ -2,18 +2,16 @@ The Standards Information System is built upon XML technologies. The data are re
 
 Please follow the instructions below in order to get the SIS running on your computer.
 
-1. Install eXist-db 5.x according to the [instructions in the eXist documentation](http://exist-db.org/exist/apps/doc/basic-installation).
+1. Install eXist-db 5.x according to the [instructions in the eXist documentation](http://exist-db.org/exist/apps/doc/basic-installation). Note that you will be asked to create an admin password. Do make a note of it.
 
-2. When asked, set Jetty ports to **8889** (default) and **8444** (SSL). See the bottom of the screenshot:
+2. It is a good idea to start eXist for the first time in the GUI mode, because then it is going to detect the first run and ask you additional configuration questions. When that happens, set Jetty ports to **8889** (default) and **8444** (SSL), as shown in the bottom of the screenshot:
 ![configuring the ports](https://github.com/clarin-eric/standards/wiki/img/configure_eXist.png)
 
-3. Run the eXist database from the desktop shortcut of your system or without GUI, on the command line, as shown below. Bear in mind that on some systems, the GUI solution is not optimal (for example, under Ubuntu, strange things may happen). Running from the command line, at least initially, will also directly display any potential errors.
+3. In many cases, you will run eXist from a desktop shortcut (or Start menu) of your system. In some cases (e.g. under Ubuntu), it seems less troublesome to run it from the command line. In order to do that, execute:
 
     `./{eXist-db-installation-folder}/bin/startup.sh`
 
 (naturally, it may be easier to first switch to the directory `./{eXist-db-installation-folder}/bin/` and then run `./startup.sh`, but we'll keep to the convention above in what follows)
-
-You may be able to see the message "Server has started on ports 8889 8444."
 
 Under Linux and when running `startup.sh` in a terminal, you should see a number of reports ending with something like the following:
 
