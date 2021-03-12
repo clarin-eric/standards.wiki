@@ -5,7 +5,7 @@ Please follow the instructions below.
 1. Install eXist-db 5.x according to the [instructions in the eXist documentation](http://exist-db.org/exist/apps/doc/basic-installation).
 
 2. When asked, set ports 8889 (default) and 8444 (SSL). See the bottom of the screenshot:
-![configuring the ports](img/placeholder.png)
+![configuring the ports](https://github.com/clarin-eric/standards/wiki/img/configure_eXist.png)
 
 3. Run the eXist database from the desktop shortcut of your system or without GUI:
 
@@ -31,10 +31,10 @@ Under Linux and when running `startup.sh` in a terminal, you should see a number
 ```
 
 **[optional]** You should be able to test whether eXist runs by pointing your browser to `http://localhost:8889/` -- though be warned that, for example, you should rather use Chrome than Chromium (in the latter, you will see the splash screen but then the dashboard is blank, although the database runs fine). Under Chrome, you should see something like the following:
-![eXist dashboard](img/eXist_dashboard.png)
+![eXist dashboard](https://github.com/clarin-eric/standards/wiki/img/eXist_dashboard.png)
 
 **[optional]** If you then choose to log in as the admin (with the password you set during the installation process), you are going to see something like:
-![eXist dashboard, admin view](img/eXist_dashboard_admin.png)
+![eXist dashboard, admin view](https://github.com/clarin-eric/standards/wiki/img/eXist_dashboard_admin.png)
 
 From here, you may want to check for potential updates to the installed parts of eXist, but we leave that at your discretion.
 
@@ -43,29 +43,29 @@ From here, you may want to check for potential updates to the installed parts of
      `./{eXist-db-installation-folder}/bin/client.sh`
 
 Note that you need to modify the port in the initial client window. The screenshot below also shows that this setting may be saved in the "Favourites" section, to make the future logins faster:
-![starting the client](img/placeh.png)
+![starting the client](https://github.com/clarin-eric/standards/wiki/img/eXist_client-start.png)
 
 The initial window of the client, after you've logged in, should be as follows:
-![client - bare view](img/placeh.png)
+![client - bare view](https://github.com/clarin-eric/standards/wiki/img/eXist_client-fresh.png)
 
 5. From now on, we will assume that you have either cloned the SIS repository (`git clone https://github.com/clarin-eric/standards.git`) or downloaded the zipped archive from https://github.com/clarin-eric/standards and unpacked it. Please note that you only need the part under the directory called `SIS`.
 
 Create a new collection (this is more or less optional, but it's a nice idea to keep the SIS separated, so that you can easily wipe and restore, etc.), call it e.g. "SIS". You can do that either by clicking a menu icon, or by `Ctrl+N`
 
-![client - create new collection](img/placeh.png)
+![client - create new collection](https://github.com/clarin-eric/standards/wiki/img/eXist_client-add_collection.png)
 
 click on `SIS` and then either do `Ctrl+S` or click the next icon to the right, in order to add files to your new collection. 
 At this point, you need to navigate, inside the client, to where you have cloned or unzipped the SIS package from GitHub, and make sure to select the `clarin` directory:
 
-![client - add files](img/placeh.png)
+![client - add files](https://github.com/clarin-eric/standards/wiki/img/eXist_client-add_files.png)
 
 You may see some scary messages as the files are being added -- be brave and wait until the process completes. After that, you should see a single directory under `SIS`, called `clarin`:
 
-![client - inside clarin](img/placeh.png)
+![client - inside clarin](https://github.com/clarin-eric/standards/wiki/img/eXist_client-inside_clarin.png)
 
 One further steps that you need to perform is adjusting the permissions of the `controller.xql` -- make sure that the file is executable for 'Other' (note the tick in the 'Execute' column, in the row for "Other"). Remember to "save" the modification!
 
-![client - adjust_permissions](img/placeh.png)
+![client - adjust_permissions](https://github.com/clarin-eric/standards/wiki/img/eXist_client-adjust_permissions.png)
 
 **TODO: BELOW, I need to correct the URLs for the newly added SIS collection!**
 
