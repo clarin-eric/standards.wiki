@@ -69,7 +69,7 @@ One further steps that you need to perform is adjusting the permissions of the `
 
 **TODO: BELOW, I need to correct the URLs for the newly added SIS collection!**
 
-6. URLs. In order to streamline the update process, the source is designed to run from the official URL. Since you will most probably be running it at your own computer, you need to modify the URLs. In most cases, this is going to involve commenting out the official URLs and uncommenting the default localhost URLs, and for this purpose, in the admin client or Oxygen XML-Editor, go to <tt>clarin/modules/app.xql</tt> and change the <tt>$app:base</tt> and <tt>$app:securebase</tt> variables to the desired URL.
+6. **URLs**. Depending on when you happen to download the SIS, it might be set up for either running at its official URL or to run on your machine, for testing and tinkering. If the former happens to be the case, you will need to adjust the URLs for the system to show up in your browser. That means commenting out the official URLs and uncommenting the default localhost URLs, and for this purpose, in the admin client or Oxygen XML-Editor, go to <tt>clarin/modules/app.xql</tt> and change the <tt>$app:base</tt> and <tt>$app:securebase</tt> variables to the desired URL.
 
 This is the relevant fragment of `app.xql` set for local use:
 ```xquery
@@ -79,8 +79,10 @@ declare variable $app:securebase as xs:string := "http://standards.clarin.eu/sis
 :)
 
 (: Local Base URL :)
-declare variable $app:base as xs:string := "http://localhost:8889/exist/apps/clarin/";
-declare variable $app:securebase as xs:string := "http://localhost:8889/exist/apps/clarin/";
+declare variable $app:base as xs:string := "http://localhost:8889/exist/SIS/clarin/";
+declare variable $app:securebase as xs:string := "http://localhost:8889/exist/SIS/clarin/";
 ```
 
-The installation is done. You can now go to the website URL in a browser (by default, to <tt>http://localhost:8889/exist/apps/clarin/</tt> or <tt>https://localhost:8444/exist/apps/clarin/</tt>). To synchronize eXist-db and Oxygen XML Editor, refer to the [documentation in the Oxygen Website](http://oxygenxml.com/xml_editor/eXist_support.html) and/or the [documentation provided by eXist](http://exist-db.org/exist/apps/doc/oxygen).
+The installation is done. You can now go to the website URL in a browser (by default, to <tt>http://localhost:8889/exist/SIS/clarin/</tt> or <tt>https://localhost:8444/exist/SIS/clarin/</tt>). 
+
+To synchronize eXist-db and **oXygen XML Editor**, refer to the [documentation at the oXygen Website](http://oxygenxml.com/xml_editor/eXist_support.html) and/or the [documentation provided by eXist](http://exist-db.org/exist/apps/doc/oxygen).
