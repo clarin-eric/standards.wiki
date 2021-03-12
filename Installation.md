@@ -7,6 +7,8 @@ Please follow the instructions below in order to get the SIS running on your com
 2. It is a good idea to start eXist for the first time in the GUI mode, because then it is going to detect the first run and ask you additional configuration questions. When that happens, set Jetty ports to **8889** (default) and **8444** (SSL), as shown in the bottom of the screenshot:
 ![configuring the ports](https://github.com/clarin-eric/standards/wiki/img/configure_eXist.png)
 
+Upon saving, you will be asked about whether it's OK with you that the `data/` directory is not empty. Just hit "OK" to move on.
+
 3. In many cases, you will run eXist from a desktop shortcut (or Start menu) of your system. In some cases (e.g. under Ubuntu), it seems less troublesome to run it from the command line. In order to do that, execute:
 
     `./{eXist-db-installation-folder}/bin/startup.sh`
