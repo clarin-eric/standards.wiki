@@ -1,19 +1,19 @@
-The website is developed upon XML technologies. The data are represented in XML and stored in an XML database engine, namely eXist-db which can be downloaded from the [eXist-db home page](http://exist-db.org/exist/apps/homepage/index.html). As of Spring 2021, the Standards Information System uses eXist-db version 5.x.
+The Standards Information System is built upon XML technologies. The data are represented in XML and stored in an XML database engine, namely eXist-db which can be downloaded from the [eXist-db home page](http://exist-db.org/exist/apps/homepage/index.html). As of Spring 2021, the SIS uses eXist-db version 5.x.
 
-Please follow the instructions below.
+Please follow the instructions below in order to get the SIS running on your computer.
 
 1. Install eXist-db 5.x according to the [instructions in the eXist documentation](http://exist-db.org/exist/apps/doc/basic-installation).
 
-2. When asked, set ports to **8889** (default) and **8444** (SSL). See the bottom of the screenshot:
+2. When asked, set Jetty ports to **8889** (default) and **8444** (SSL). See the bottom of the screenshot:
 ![configuring the ports](https://github.com/clarin-eric/standards/wiki/img/configure_eXist.png)
 
-3. Run the eXist database from the desktop shortcut of your system or without GUI:
+3. Run the eXist database from the desktop shortcut of your system or without GUI, on the command line, as shown below. Bear in mind that on some systems, the GUI solution is not optimal (for example, under Ubuntu, strange things may happen). Running from the command line, at least initially, will also directly display any potential errors.
 
     `./{eXist-db-installation-folder}/bin/startup.sh`
 
 (naturally, it may be easier to first switch to the directory `./{eXist-db-installation-folder}/bin/` and then run `./startup.sh`, but we'll keep to the convention above in what follows)
 
-You may be able to see the message "Server has started on ports 8889 8444.", although that is not guaranteed if you start from a desktop shortcut. Note also that, e.g. under Ubuntu, eXist started from the desktop tends towards non-standard visual behaviours (though that doesn't affect its functioning), so in order to push the weirdness out of the way, you are advised to start the database manually, from a terminal (that option will also make troubleshooting easier).
+You may be able to see the message "Server has started on ports 8889 8444."
 
 Under Linux and when running `startup.sh` in a terminal, you should see a number of reports ending with something like the following:
 
@@ -36,25 +36,24 @@ Under Linux and when running `startup.sh` in a terminal, you should see a number
 **[optional]** If you then choose to log in as the admin (with the password you set during the installation process), you are going to see something like:
 ![eXist dashboard, admin view](https://github.com/clarin-eric/standards/wiki/img/eXist_dashboard_admin.png)
 
-From here, you may want to check for potential updates to the installed parts of eXist, but we leave that at your discretion.
+From here, you may want to check for potential updates to the installed parts of eXist, but we leave that at your discretion. Note that eXist documentation suggests that you should see an application called "Collections" in the Dashboard. In version 5.2 that is not the case, however, so you need to use the Java client.
 
-4. Activate the [admin client](http://exist-db.org/exist/apps/doc/java-admin-client), either from the eXist-db Dashboard (**TODO**: it's not clear how to do that from the new Dashboard), or by running the following in your terminal:
+4. Activate the [admin client](http://exist-db.org/exist/apps/doc/java-admin-client) by running the following in your terminal:
 
      `./{eXist-db-installation-folder}/bin/client.sh`
 
 Note that you need to modify the port in the initial client window. The screenshot below also shows that this setting may be saved in the "Favourites" section, to make the future logins faster:
+
 ![starting the client](https://github.com/clarin-eric/standards/wiki/img/eXist_client-start.png)
 
-The initial window of the client, after you've logged in, should be as follows:
+The initial window of the client, after you've logged in, should be as shown below. We will now target the "apps" section, as that is where, by default eXist expects to see new collections.
+
 ![client - bare view](https://github.com/clarin-eric/standards/wiki/img/eXist_client-fresh.png)
 
 5. From now on, we will assume that you have either cloned the SIS repository (`git clone https://github.com/clarin-eric/standards.git`) or downloaded the zipped archive from https://github.com/clarin-eric/standards and unpacked it. Please note that you only need the part under the directory called `SIS`.
 
-Create a new collection (this is more or less optional, but it's a nice idea to keep the SIS separated, so that you can easily wipe and restore, etc.), call it e.g. "SIS". You can do that either by clicking a menu icon, or by `Ctrl+N`
+In theory, we are now going to create a new collection under "apps" and call it "clarin", and then populate it with the content of the `SIS/clarin/` directory from the cloned (or unzipped) repository. In practice, this can be done in a single action. Let us then double-click on "apps" and proceed to add files (either by Ctrl+S or by clicking the icon with a little '+' in the bottom right).
 
-![client - create new collection](https://github.com/clarin-eric/standards/wiki/img/eXist_client-add_collection.png)
-
-click on `SIS` and then either do `Ctrl+S` or click the next icon to the right, in order to add files to your new collection. 
 At this point, you need to navigate, inside the client, to where you have cloned or unzipped the SIS package from GitHub, and make sure to select the `clarin` directory:
 
 ![client - add files](https://github.com/clarin-eric/standards/wiki/img/eXist_client-add_files.png)
