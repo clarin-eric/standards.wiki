@@ -30,15 +30,19 @@ Under Linux and when running `startup.sh` in a terminal, you should see a number
 11 Mar 2021 01:15:32,021 [main] INFO  (JettyStart.java [run]:318) - ----------------------------------------------------- 
 ```
 
-4. **[optional]** You should be able to test whether eXist runs by pointing your browser to `http://localhost:8889/` -- though be warned that, for example, you should rather use Chrome than Chromium (in the latter, you will see the splash screen but then the dashboard is blank, although the database runs fine). Under Chrome, you should see something like the following:
+From this point on, you can continue either leaning more on your browser (this is going to be indicated with the **[web-based]** tag, or leaning more on your command line.
+
+4. **[web-based]** You should be able to test whether eXist runs by pointing your browser to `http://localhost:8889/` -- though be warned that, for example under Linux, you should rather use Chrome than Chromium (in the latter, you will see the splash screen but then the dashboard is blank, although the database runs fine). Under Chrome, you should see something like the following:
 ![eXist dashboard](https://github.com/clarin-eric/standards/wiki/img/eXist_dashboard.png)
 
-5. **[optional]** If you then choose to log in as the admin (with the password you set during the installation process), you are going to see something like:
+5. **[web-based]** If you then choose to log in as the user "admin" (with the password you set during the installation process), you are going to see something like:
 ![eXist dashboard, admin view](https://github.com/clarin-eric/standards/wiki/img/eXist_dashboard_admin.png)
 
-From here, you may want to check for potential updates to the installed parts of eXist, but we leave that at your discretion. Note that eXist documentation suggests that you should see an application called "Collections" in the Dashboard. In version 5.2 that is not the case, however, so you need to use the Java client.
+From here, you may want to check for potential updates to the installed parts of eXist, but we leave that at your discretion. Note that the eXist installation documentation suggests that you should see an application called "Collections" in the Dashboard. In version 5.2 that app no longer exists, however, so you need to either use the eXide app from the Dashboard, or abandon the web-based way and use the Java client.
 
-6. Activate the [admin client](http://exist-db.org/exist/apps/doc/java-admin-client) by running the following in your terminal:
+6. **[web-based]**
+
+6. **[alternative]** Activate the [admin client](http://exist-db.org/exist/apps/doc/java-admin-client) by running the following in your terminal:
 
      `./{eXist-db-installation-folder}/bin/client.sh`
 
