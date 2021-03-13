@@ -72,7 +72,7 @@ Let us then double-click on "apps" and proceed to add files (either by Ctrl+S or
 
 ![client - adjust_permissions](https://github.com/clarin-eric/standards/wiki/img/eXist_client-adjust_permissions.png)
 
-The installation is done. You can now point your browser at `http://localhost:8889/exist/apps/clarin/` and have a go at it.
+The installation is done. You can now point your browser at `http://localhost:8889/exist/apps/clarin/` and have a go at it. (When asked to, log in with "admin" and the password that you set when installing eXist).
 
 8. **URLs**. Depending on when you happen to download the SIS, it might be set up for either running at its official URL or to run on your machine, for testing and tinkering. If the former happens to be the case, you will need to adjust the URL for the system to show up in your browser. That means commenting out the official clarin.eu URLs and uncommenting the default localhost URL, and for that purpose, in the admin client, in eXide, or in your XML editor, go to `clarin/modules/app.xql` and change the `$app:base` variable to the desired URL.
 
