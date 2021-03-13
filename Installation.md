@@ -40,9 +40,23 @@ From this point on, you can continue either leaning more on your browser (this i
 
 From here, you may want to check for potential updates to the installed parts of eXist, but we leave that at your discretion. Note that the eXist installation documentation suggests that you should see an application called "Collections" in the Dashboard. In version 5.2 that app no longer exists, however, so you need to either use the eXide app from the Dashboard, or abandon the web-based way and use the Java client.
 
-6. **[web-based]**
+6. From now on, we will assume that you have either cloned the SIS repository (`git clone https://github.com/clarin-eric/standards.git`) or downloaded the zipped archive from https://github.com/clarin-eric/standards and unpacked it. Please note that you only need the part under the directory called `SIS`.
 
-6. **[alternative]** Activate the [admin client](http://exist-db.org/exist/apps/doc/java-admin-client) by running the following in your terminal:
+7. **[web-based]** Start the eXide app from the Dashboard, and from its File menu, choose "Manage":
+![eXide with the db manager](https://github.com/clarin-eric/standards/wiki/img/eXide-manage-front.png)
+
+We will now target the "apps" section, as that is where, by default, eXist expects to see new document collections.
+In theory, we are now going to create a new collection under "apps" and call it "clarin", and then populate it with the content of the `SIS/clarin/` directory from the cloned (or unzipped) repository. In practice, this can be done in a single action, by adding the `clarin/` directory directly:
+
+![eXide, adding the "clarin" collection](https://github.com/clarin-eric/standards/wiki/img/eXide-add_clarin.png)
+
+The last thing to be handled is permissions of the file `controller.xql`. Let's double-click on `clarin` to open the newly added collection, and then, at the bottom of the list, select the file in question and press the "i" icon to modify its properties. We need to make it executable for the group "Other" (note the highlighted box below). Remember to click the "apply" button.
+
+![eXide, adding the "clarin" collection](https://github.com/clarin-eric/standards/wiki/img/eXide-controller_permissions.png)
+
+At this point, we are all set to use the SIS. Note that, at the very bottom of the collection, the file `index.xq` resides. You can "Open" it, and then hit "Run". You will be taken to a new tab in the browser and asked for the "admin" user credentials. Afterwards, the SIS is going to load.
+
+7. **[alternative]** Instead of using eXide in the browser, you can activate the [admin client](http://exist-db.org/exist/apps/doc/java-admin-client) by running the following in your terminal:
 
      `./{eXist-db-installation-folder}/bin/client.sh`
 
@@ -50,42 +64,25 @@ Note that you need to modify the port in the initial client window. The screensh
 
 ![starting the client](https://github.com/clarin-eric/standards/wiki/img/eXist_client-start.png)
 
-The initial window of the client, after you've logged in, should be as shown below. We will now target the "apps" section, as that is where, by default, eXist expects to see new document collections.
+The initial window of the client, after you've logged in, should be as shown below. Recall that our target is the "apps" section, as that is where, by default, eXist expects to see new document collections.
 
 ![client - bare view](https://github.com/clarin-eric/standards/wiki/img/eXist_client-fresh.png)
 
-7. From now on, we will assume that you have either cloned the SIS repository (`git clone https://github.com/clarin-eric/standards.git`) or downloaded the zipped archive from https://github.com/clarin-eric/standards and unpacked it. Please note that you only need the part under the directory called `SIS`.
-
-In theory, we are now going to create a new collection under "apps" and call it "clarin", and then populate it with the content of the `SIS/clarin/` directory from the cloned (or unzipped) repository. In practice, this can be done in a single action. Let us then double-click on "apps" and proceed to add files (either by Ctrl+S or by clicking the icon with a little '+' in the bottom right).
-
-At this point, you need to navigate, inside the client, to where you have cloned or unzipped the SIS package from GitHub, and make sure to select the `clarin` directory:
-
-![client - add files](https://github.com/clarin-eric/standards/wiki/img/eXist_client-add_files.png)
-
-You may see some scary messages as the files are being added -- be brave and wait until the process completes. After that, you should see a single directory under `SIS`, called `clarin`. Click on it to enter the SIS source:
-
-![client - inside clarin](https://github.com/clarin-eric/standards/wiki/img/eXist_client-inside_clarin.png)
-
-One further steps that you need to perform is adjusting the permissions of the `controller.xql` -- make sure that the file is executable for 'Other' (note the tick in the 'Execute' column, in the row for "Other"). Remember to "save" the modification!
+Let us then double-click on "apps" and proceed to add files (either by Ctrl+S or by clicking the icon with a little '+' in the bottom right). At this point, you need to navigate, inside the client, to where you have cloned or unzipped the SIS package from GitHub, and make sure to select the `clarin` directory, and click on the button saying "select files or directories to store". You may see some scary messages as the files are being added -- be brave and wait until the process completes (these messages are hidden if you're adding the collection via eXide). After the process completes, you should see the newly added directory called `clarin`. Click on it to enter the SIS source. One further step that you need to perform is adjusting the permissions of the `controller.xql` -- make sure that the file is executable for 'Other' (note the tick in the 'Execute' column, in the row for "Other"). Remember to "save" the modification!
 
 ![client - adjust_permissions](https://github.com/clarin-eric/standards/wiki/img/eXist_client-adjust_permissions.png)
 
-**TODO: BELOW, I need to correct the URLs for the newly added SIS collection!**
+The installation is done. You can now point your browser at `http://localhost:8889/exist/apps/clarin/` and have a go at it.
 
-8. **URLs**. Depending on when you happen to download the SIS, it might be set up for either running at its official URL or to run on your machine, for testing and tinkering. If the former happens to be the case, you will need to adjust the URLs for the system to show up in your browser. That means commenting out the official URLs and uncommenting the default localhost URLs, and for that purpose, in the admin client or in your XML editor, go to <tt>clarin/modules/app.xql</tt> and change the <tt>$app:base</tt> and <tt>$app:securebase</tt> variables to the desired URL.
+8. **URLs**. Depending on when you happen to download the SIS, it might be set up for either running at its official URL or to run on your machine, for testing and tinkering. If the former happens to be the case, you will need to adjust the URL for the system to show up in your browser. That means commenting out the official clarin.eu URLs and uncommenting the default localhost URL, and for that purpose, in the admin client, in eXide, or in your XML editor, go to `clarin/modules/app.xql` and change the `$app:base` variable to the desired URL.
 
 This is the relevant fragment of `app.xql` set for local use:
 ```xquery
 (: Base URL :)
 (:declare variable $app:base as xs:string := "http://standards.clarin.eu/sis/";
-declare variable $app:securebase as xs:string := "http://standards.clarin.eu/sis/";
 :)
 
 (: Local Base URL :)
 declare variable $app:base as xs:string := "http://localhost:8889/exist/apps/clarin/";
-declare variable $app:securebase as xs:string := "https://localhost:8444/exist/apps/clarin/";
 ```
-
-The installation is done. You can now go to the website URL in a browser (by default, to <tt>http://localhost:8889/exist/apps/clarin/</tt> or <tt>https://localhost:8444/exist/apps/clarin/</tt>). 
-
-To synchronize eXist-db and **oXygen XML Editor**, refer to the [documentation at the oXygen Website](http://oxygenxml.com/xml_editor/eXist_support.html) and/or the [documentation provided by eXist](http://exist-db.org/exist/apps/doc/oxygen).
+9. **oXygen**. In order to synchronize eXist-db and the oXygen XML Editor, refer to the [documentation at the oXygen Website](http://oxygenxml.com/xml_editor/eXist_support.html) and/or the [documentation provided by eXist](http://exist-db.org/exist/apps/doc/oxygen).
