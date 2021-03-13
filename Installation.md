@@ -4,7 +4,7 @@ Please follow the instructions below in order to get the SIS running on your com
 
 1. Install eXist-db 5.x according to the [instructions in the eXist documentation](http://exist-db.org/exist/apps/doc/basic-installation). Note that you will be asked to create an admin password. Do make a note of it.
 
-2. It is a good idea to start eXist for the first time in the GUI mode, because then it is going to detect the first run and ask you additional configuration questions. When that happens, set Jetty ports to **8889** (default) and **8444** (SSL), as shown in the bottom of the screenshot:
+2. It is a good idea to start eXist for the first time in the GUI mode (via a shortcut), because then it is going to detect the first run and ask you additional configuration questions. When that happens, set the Jetty HTTP port to **8889**, as shown in the bottom of the screenshot:
 ![configuring the ports](https://github.com/clarin-eric/standards/wiki/img/configure_eXist.png)
 
 Upon saving, you will be asked about whether it's OK with you that the `data/` directory is not empty. Just hit "OK" to move on and then wait for the splash screen that will update you on what is being installed.
@@ -30,19 +30,19 @@ Under Linux and when running `startup.sh` in a terminal, you should see a number
 11 Mar 2021 01:15:32,021 [main] INFO  (JettyStart.java [run]:318) - ----------------------------------------------------- 
 ```
 
-From this point on, you can continue either leaning more on your browser (this is going to be indicated with the **[web-based]** tag, or leaning more on your command line.
+From this point on, you can continue either leaning more on your browser (this is going to be indicated with the **[browser]** tag), or leaning more on your command line.
 
-4. **[web-based]** You should be able to test whether eXist runs by pointing your browser to `http://localhost:8889/` -- though be warned that, for example under Linux, you should rather use Chrome than Chromium (in the latter, you will see the splash screen but then the dashboard is blank, although the database runs fine). Under Chrome, you should see something like the following:
+4. **[browser]** You should be able to test whether eXist runs by pointing your browser to `http://localhost:8889/` -- though be warned that, for example under Linux, you should rather use Chrome than Chromium (in the latter, you will see the splash screen but then the dashboard is blank, although the database runs fine). Under Chrome, you should see something like the following:
 ![eXist dashboard](https://github.com/clarin-eric/standards/wiki/img/eXist_dashboard.png)
 
-5. **[web-based]** If you then choose to log in as the user "admin" (with the password you set during the installation process), you are going to see something like:
+5. **[browser]** If you then choose to log in as the user "admin" (with the password you set during the installation process), you are going to see something like:
 ![eXist dashboard, admin view](https://github.com/clarin-eric/standards/wiki/img/eXist_dashboard_admin.png)
 
-From here, you may want to check for potential updates to the installed parts of eXist, but we leave that at your discretion. Note that the eXist installation documentation suggests that you should see an application called "Collections" in the Dashboard. In version 5.2 that app no longer exists, however, so you need to either use the eXide app from the Dashboard, or abandon the web-based way and use the Java client.
+From here, you may want to check for potential updates to the installed parts of eXist, but we leave that at your discretion. Note that the eXist installation documentation suggests that you should see an application called "Collections" in the Dashboard. In version 5.2 that app no longer exists, however, so you need to either use the eXide app from the Dashboard, or abandon the browser-based way and use the Java client.
 
-6. From now on, we will assume that you have either cloned the SIS repository (`git clone https://github.com/clarin-eric/standards.git`) or downloaded the zipped archive from https://github.com/clarin-eric/standards and unpacked it. Please note that you only need the part under the directory called `SIS`.
+6. **[GitHub]** From now on, we will assume that you have either cloned the SIS repository (`git clone https://github.com/clarin-eric/standards.git`) or downloaded the zipped archive from https://github.com/clarin-eric/standards and unpacked it. Please note that you only need the part under the directory called `SIS`.
 
-7. **[web-based]** Start the eXide app from the Dashboard, and from its File menu, choose "Manage":
+7. **[browser]** Start the eXide app from the Dashboard, and from its File menu, choose "Manage":
 ![eXide with the db manager](https://github.com/clarin-eric/standards/wiki/img/eXide-manage-front.png)
 
 We will now target the "apps" section, as that is where, by default, eXist expects to see new document collections.
@@ -50,7 +50,7 @@ In theory, we are now going to create a new collection under "apps" and call it 
 
 ![eXide, adding the "clarin" collection](https://github.com/clarin-eric/standards/wiki/img/eXide-add_clarin.png)
 
-The last thing to be handled is permissions of the file `controller.xql`. Let's double-click on `clarin` to open the newly added collection, and then, at the bottom of the list, select the file in question and press the "i" icon to modify its properties. We need to make it executable for the group "Other" (note the highlighted box below). Remember to click the "apply" button.
+The last thing to be handled is permissions of the file `controller.xql`. Let's double-click on `clarin` to open the newly added collection, and then, at the bottom of the list, select `controller.xql` and press the "i" icon to modify its properties. We need to make it executable for the group "Other" (note the highlighted box below). Remember to click the "apply" button.
 
 ![eXide, adding the "clarin" collection](https://github.com/clarin-eric/standards/wiki/img/eXide-controller_permissions.png)
 
@@ -70,7 +70,7 @@ The initial window of the client, after you've logged in, should be as shown bel
 
 Let us then double-click on "apps" and proceed to add files (either by Ctrl+S or by clicking the icon with a little '+' in the bottom right). At this point, you need to navigate, inside the client, to where you have cloned or unzipped the SIS package from GitHub, and make sure to select the `clarin` directory, and click on the button saying "select files or directories to store". You may see some scary messages as the files are being added -- be brave and wait until the process completes (these messages are hidden if you're adding the collection via eXide). After the process completes, you should see the newly added directory called `clarin`. Click on it to enter the SIS source. One further step that you need to perform is adjusting the permissions of the `controller.xql` -- make sure that the file is executable for 'Other' (note the tick in the 'Execute' column, in the row for "Other"). Remember to "save" the modification!
 
-![client - adjust_permissions](https://github.com/clarin-eric/standards/wiki/img/eXist_client-adjust_permissions.png)
+![client - adjust_permissions; ignore the "SIS" in the path, in the lower left](https://github.com/clarin-eric/standards/wiki/img/eXist_client-adjust_permissions.png)
 
 The installation is done. You can now point your browser at `http://localhost:8889/exist/apps/clarin/` and have a go at it. (When asked to, log in with "admin" and the password that you set when installing eXist).
 
@@ -86,3 +86,5 @@ This is the relevant fragment of `app.xql` set for local use:
 declare variable $app:base as xs:string := "http://localhost:8889/exist/apps/clarin/";
 ```
 9. **oXygen**. In order to synchronize eXist-db and the oXygen XML Editor, refer to the [documentation at the oXygen Website](http://oxygenxml.com/xml_editor/eXist_support.html) and/or the [documentation provided by eXist](http://exist-db.org/exist/apps/doc/oxygen).
+
+10. What's next? You can either take part in the development either by submitting fixes to, or extensions of, the existing format/standard information, by working in a separate branch or a fork, or you may submit issue reports at https://github.com/clarin-eric/standards/issues . Thanks in advance!
