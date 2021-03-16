@@ -70,9 +70,13 @@ The initial window of the client, after you've logged in, should be as shown bel
 
 ![client - bare view](https://github.com/clarin-eric/standards/wiki/img/eXist_client-fresh.png)
 
-Let us then double-click on "apps" and proceed to add files (either by Ctrl+S or by clicking the icon with a little '+' in the bottom right). At this point, you need to navigate, inside the client, to where you have cloned or unzipped the SIS package from GitHub, and make sure to select the `clarin` directory, and click on the button saying "select files or directories to store". You may see some scary messages as the files are being added -- be brave and wait until the process completes (these messages are hidden if you're adding the collection via eXide). After the process completes, you should see the newly added directory called `clarin`. Click on it to enter the SIS source. One further step that you need to perform is adjusting the permissions of the `controller.xql` -- make sure that the file is executable for 'Other' (note the tick in the 'Execute' column, in the row for "Other"). Remember to "save" the modification!
+Let us then double-click on "apps" and proceed to add files (either by Ctrl+S or by clicking the icon with a little '+' in the bottom right). At this point, you need to navigate, inside the client, to where you have cloned or unzipped the SIS package from GitHub, and make sure to select the `clarin` directory, and click on the button saying "select files or directories to store".
 
-![client - adjust_permissions; ignore the "SIS" in the path, in the lower left](https://github.com/clarin-eric/standards/wiki/img/eXist_client-adjust_permissions.png)
+![client - adding a collection](https://github.com/clarin-eric/standards/wiki/img/eXist_client-adding_clarin.png)
+
+You may see some scary messages as the files are being added -- be brave and wait until the process completes (these messages are hidden if you're adding the collection via eXide). After the process completes, you should see the newly added directory called `clarin`. Click on it to enter the SIS source. One further step that you need to perform is adjusting the permissions of the `controller.xql` -- make sure that the file is executable for 'Other' (note the tick in the 'Execute' column, in the row for "Other"). Remember to "save" the modification!
+
+![client - adjust permissions](https://github.com/clarin-eric/standards/wiki/img/eXist_client-adjust_permissions.png)
 
 The installation is done. You can now point your browser at `http://localhost:8889/exist/apps/clarin/` and have a go at it. (When asked to, log in with "admin" and the password that you set when installing eXist).
 
