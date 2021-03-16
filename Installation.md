@@ -7,7 +7,7 @@ Please follow the instructions below in order to get the SIS running on your com
 2. It is a good idea to start eXist for the first time in the GUI mode (via a shortcut), because then it is going to detect the first run and ask you additional configuration questions. When that happens, set the Jetty HTTP port to **8889**, as shown in the bottom of the screenshot:
 ![configuring the ports](https://github.com/clarin-eric/standards/wiki/img/configure_eXist.png)
 
-Upon saving, you will be asked about whether it's OK with you that the `data/` directory is not empty. Just hit "OK" to move on and then wait for the splash screen that will update you on what is being installed.
+    Upon saving, you will be asked about whether it's OK with you that the `data/` directory is not empty. Just hit "OK" to move on and then wait for the splash screen that will update you on what is being installed.
 
 3. In many cases, you will run eXist from a desktop shortcut (or Start menu) of your system. In some cases (e.g. under Ubuntu), it seems less troublesome to run it from the command line. In order to do that, execute:
 
@@ -38,14 +38,16 @@ From this point on, you can continue either leaning more on your browser (this i
 5. **[browser]** If you then choose to log in as the user "admin" (with the password you set during the installation process), you are going to see something like:
 ![eXist dashboard, admin view](https://github.com/clarin-eric/standards/wiki/img/eXist_dashboard_admin.png)
 
-From here, you may want to check for potential updates to the installed parts of eXist, but we leave that at your discretion. Note that the eXist installation documentation suggests that you should see an application called "Collections" in the Dashboard. In version 5.2 that app no longer exists, however, so you need to either use the eXide app from the Dashboard, or abandon the browser-based way and use the Java client.
+    From here, you may want to check for potential updates to the installed parts of eXist, but we leave that at your discretion. Note that the eXist installation documentation suggests that you should see an application called "Collections" in the Dashboard. In version 5.2 that app no longer exists, however, so you need to either use the eXide app from the Dashboard, or abandon the browser-based way and use the Java client.
 
-6. **[GitHub]** From now on, we will assume that you have either cloned the SIS repository (`git clone https://github.com/clarin-eric/standards.git`) or downloaded the zipped archive from https://github.com/clarin-eric/standards and unpacked it. Please note that you only need the part under the directory called `SIS`.
+6. **[GitHub]** From now on, we will assume that you have either cloned the SIS repository (`git clone https://github.com/clarin-eric/standards.git`) or downloaded the zipped archive from https://github.com/clarin-eric/standards and unpacked it. Please note that you only need the part under the directory called `SIS`. 
+
+    You will notice that we work with several branches. We are not very strict on when to push to the default branch, "master", so you might want to have a look at the most recent commits to branches "dev" and "formats" and then decide which of them to use.
 
 7. **[browser]** Start the eXide app from the Dashboard, and from its File menu, choose "Manage":
 ![eXide with the db manager](https://github.com/clarin-eric/standards/wiki/img/eXide-manage-front.png)
 
-We will now target the "apps" section, as that is where, by default, eXist expects to see new document collections.
+    We will now target the "apps" section, as that is where, by default, eXist expects to see new document collections.
 In theory, we are now going to create a new collection under "apps" and call it "clarin", and then populate it with the content of the `SIS/clarin/` directory from the cloned (or unzipped) repository. In practice, this can be done in a single action, by adding the `clarin/` directory directly:
 
 ![eXide, adding the "clarin" collection](https://github.com/clarin-eric/standards/wiki/img/eXide-add_clarin.png)
@@ -60,7 +62,7 @@ At this point, we are all set to use the SIS. Note that, at the very bottom of t
 
      `./{eXist-db-installation-folder}/bin/client.sh`
 
-Note that you need to modify the port in the initial client window. The screenshot below also shows that this setting may be saved in the "Favourites" section, to make the future logins faster:
+    Note that you need to modify the port in the initial client window. The screenshot below also shows that this setting may be saved in the "Favourites" section, to make the future logins faster:
 
 ![starting the client](https://github.com/clarin-eric/standards/wiki/img/eXist_client-start.png)
 
@@ -88,3 +90,5 @@ declare variable $app:base as xs:string := "http://localhost:8889/exist/apps/cla
 9. **oXygen**. In order to synchronize eXist-db and the oXygen XML Editor, refer to the [documentation at the oXygen Website](http://oxygenxml.com/xml_editor/eXist_support.html) and/or the [documentation provided by eXist](http://exist-db.org/exist/apps/doc/oxygen).
 
 10. What's next? You can either take part in the development either by submitting fixes to, or extensions of, the existing format/standard information, by working in a separate branch or a fork, or you may submit issue reports at https://github.com/clarin-eric/standards/issues . Thanks in advance!
+
+    If you need to see how your updates work in the system, the easiest way is to open eXide and the "manage" dialog, or to use the Java client to delete the "clarin" collection from the database and then import it again (as described above) with your modifications.
