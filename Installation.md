@@ -95,4 +95,4 @@ declare variable $app:base as xs:string := "http://localhost:8889/exist/apps/cla
 
 10. What's next? You can either take part in the development either by submitting fixes to, or extensions of, the existing format/standard information, by working in a separate branch or a fork, or you may submit issue reports at https://github.com/clarin-eric/standards/issues . Thanks in advance!
 
-    If you need to see how your updates work in the system, the easiest way is to open eXide and the "manage" dialog, or to use the Java client to delete the "clarin" collection from the database and then import it again (as described above) with your modifications.
+    If you need to see how your updates work in the system, the easiest way is to open eXide and the "manage" dialog (or to use the Java client), delete the "clarin" collection from the database and then import it again (as described above) with your modifications. In cases where your modification is restricted to a single data file (standard or format), you can [delete and] add just that single file, in one of the clients, and you should see the effects after refreshing the view in your browser.
