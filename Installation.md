@@ -70,7 +70,7 @@ The initial window of the client, after you've logged in, should be as shown bel
 
 ![client - bare view](https://github.com/clarin-eric/standards/wiki/img/eXist_client-fresh.png)
 
-Let us then double-click on "apps" and proceed to add files (either by Ctrl+S or by clicking the icon with a little '+' in the bottom right). At this point, you need to navigate, inside the client, to where you have cloned or unzipped the SIS package from GitHub, and make sure to select the `clarin` directory, and click on the button saying "select files or directories to store".
+Let us then double-click on "apps" and proceed to add files (either by Ctrl+S or by clicking the icon with a little '+' in the bottom right). At this point, you need to navigate, inside the client, to where you have cloned or unzipped the SIS package from GitHub, and make sure to select the `clarin` directory, and click on the button saying "select files or directories to store". You will actually need to click there twice. The first click, on "clarin", will get you to the state presented below:
 
 ![client - adding a collection](https://github.com/clarin-eric/standards/wiki/img/eXist_client-adding_clarin.png)
 
