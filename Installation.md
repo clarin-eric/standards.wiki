@@ -91,7 +91,7 @@ This is the relevant fragment of `app.xql` set for local use:
 (: Local Base URL :)
 declare variable $app:base as xs:string := "http://localhost:8889/exist/apps/clarin/";
 ```
-9. **oXygen**. In order to synchronize eXist-db and the oXygen XML Editor, refer to the [documentation at the oXygen Website](http://oxygenxml.com/xml_editor/eXist_support.html) and/or the [documentation provided by eXist](http://exist-db.org/exist/apps/doc/oxygen).
+9. **oXygen**. In order to synchronize eXist-db and the oXygen XML Editor, refer to the [documentation at the oXygen Website](http://oxygenxml.com/xml_editor/eXist_support.html) and/or the [documentation provided by eXist](http://exist-db.org/exist/apps/doc/oxygen). For the automatic setup of the eXist-oXygen connection, you are going to need the port number (8889), the user name ('admin') and your password.
 
 10. What's next? You can either take part in the development either by submitting fixes to, or extensions of, the existing format/standard information, by working in a separate branch or a fork, or you may submit issue reports at https://github.com/clarin-eric/standards/issues . Thanks in advance!
 
