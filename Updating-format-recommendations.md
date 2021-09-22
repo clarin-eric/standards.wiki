@@ -9,3 +9,11 @@ https://standards.clarin.eu/sis/views/recommended-formats-with-search.xq?centre=
 
 Either way you get there, you can now inspect the recommendations and see if they are correct and up-to-date. You can also export them as XML (the same format is used to store that information inside the SIS, and that's a hint).
 
+"What happens if I want to make a correction?", you ask. We'll answer in bullets first, and then, with time, will expand on that.
+* you may either use the exported file, or go to https://github.com/clarin-eric/standards/tree/master/SIS/clarin/data/recommendations and find the relevant file
+* you may want to keep the [list of formats](https://clarin.ids-mannheim.de/standards/views/list-formats.xq) and the [list of domains](https://clarin.ids-mannheim.de/standards/views/list-domains.xq) open in your browser, for quick consultation; note the 'copy' symbol after their names -- it will copy the domain name and the format ID, which you can then use to add to, or modify, the recommendations.
+* assuming that you are editing the file with your centre's recommendations, please turn it into a Pull Request upon saving, and we will take it from there
+* the alternative is to post a new issue at https://github.com/clarin-eric/standards/issues -- but that way may naturally take longer
+
+## Concerned citizens
+In order to let us and the relevant centre know of your suggested corrections, please open an issue at https://github.com/clarin-eric/standards/issues
