@@ -14,3 +14,6 @@ In order to see what formats are used in recommendations but missing from the `f
 ```xml
 <format xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="fMissingFormat" xsi:noNamespaceSchemaLocation="../../schemas/format.xsd" display="show">
 ```
+(note the `id="fMissingFormat"` in the line above).
+
+If you don't feel like submitting a pull request with your suggested modifications, please consider using the [issues](https://github.com/clarin-eric/standards/issues) to signal bugs or suggest extensions.
