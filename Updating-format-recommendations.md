@@ -23,4 +23,6 @@ It is also possible to edit general information concerning a centre. For that pu
 ## Concerned citizens
 In order to let us and the relevant centre know of your suggested corrections, please open an issue at [https://github.com/clarin-eric/standards/issues](https://github.com/clarin-eric/standards/issues/new?assignees=&labels=centre+data%2C+templatic&template=incorrect-missing-centre-recommendations.md). Note also that at many places in the SIS (such as format IDs or format descriptions), you can click to open a new GitHub issue.
 
-**See also**: [[How to contribute to the SIS]]
+**See also**: 
+* [[How to contribute to the SIS]]
+* [[The merge hook]]
