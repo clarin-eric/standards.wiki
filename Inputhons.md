@@ -2,6 +2,9 @@
 
 **Please note**: the content of this page is rather sketchy as of May 2023. We're still preparing to hold a pilot inputhon at the IDS before we recommend the format to other centres. Any feedback, at any point, is very welcome -- [click to open a new github issue](https://github.com/clarin-eric/standards/issues/new?assignees=&labels=documentation%2C+inputhon&title=Inputhon%20documentation).
 
+## Motivation 
+(two practical reasons why we suggest that each centre holds such an event, in some form)
+
 ## Preparation
 
 ### Give us a heads-up
@@ -35,6 +38,10 @@ We suggest that you go domain by domain, and that you work with either fork of t
 
 If you take the path of editing the source with an XML editor, you will be able to use the benefit of XML Schema and Schematron -- both are used to constrain the XML you're going to produce, often providing suggestions on the valid values and structures. You will then also be able to use the template provided in each empty recommendations document.
 
+## Using the data
 
+### Pointing to the data in the SIS
+
+### Using the data input into SIS to populate the centre's local pages
 
 
