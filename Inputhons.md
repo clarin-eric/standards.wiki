@@ -1,11 +1,40 @@
-"Inputhon" is our super-fancy name for a type of a hackathon where the persons responsible for a centre's recommendations for data deposition formats meet for an hour in order to prepare or update their centre's content for the SIS. 
+"Inputhon" is our super-fancy name for a type of a hackathon where the persons responsible for a centre's recommendations for data deposition formats meet for an hour in order to prepare or update their centre's content for the SIS.
+
+**Please note**: the content of this page is rather sketchy as of May 2023. We're still preparing to hold a pilot inputhon at the IDS before we recommend the format to other centres. Any feedback, at any point, is very welcome -- [click to open a new github issue](https://github.com/clarin-eric/standards/issues/new?assignees=&labels=documentation%2C+inputhon&title=Inputhon%20documentation).
 
 ## Preparation
+
+### Give us a heads-up
+
 These steps are optional but advisable. If they seem like too much time investment, skip them. But we would appreciate if you could go via pull requests, also for the sake of keeping track of the project's history.
 
 * tell us about the intention to hold an inputhon, so that we can make sure that the centre is represented in the system, and that at least a skeletal recommendations file for it exists
   * we can then also at least try to make ourselves available for consultation over zoom, etc.
+
+### Get the SIS
+
 * fork the SIS, clone your own repo instance, [install eXist and the SIS](https://github.com/clarin-eric/standards/wiki/Installation)
 * you might want to integrate that new DB instance with your oXygen (yes, there's a lot of assumptions here), because then you will be able to visualise your changes just by dragging the recommendations file from oXygen's project panel to the DB connection panel (and refreshing the SIS in the browser).
 
-(more coming soon)
+### Get the XML document describing the recommendations for your centre
+
+#### The native GitHub way, if you've forked/cloned
+
+#### The workaround by exporting centre data
+
+
+## Execution
+
+* Have a look at the [data domains](https://clarin.ids-mannheim.de/standards/views/list-domains.xq), see which of them correspond to the functions of the data that your centre is ready to receive
+* For each of the selected domains, decide which formats are recommended and how (that is, 
+  * if the centre wishes to receive data in that format, it is going to be easy to curate, archive, etc. -- then choose "recommended", or 
+  * if it's an "if you really must" format -- then choose "acceptable"; 
+  * you might also want to discourage submissions in some format -- choose "discouraged" in such cases, and do consider providing a short explanation about what is the preferred alternative, if there is any; or mentioning why submissions in the given format are discouraged by the centre.
+
+We suggest that you go domain by domain, and that you work with either fork of the SIS or work in a branch created from the local "formats" branch -- and then make your pull requests against that branch, please. (There are alternatives, to be described later.)
+
+If you take the path of editing the source with an XML editor, you will be able to use the benefit of XML Schema and Schematron -- both are used to constrain the XML you're going to produce, often providing suggestions on the valid values and structures. You will then also be able to use the template provided in each empty recommendations document.
+
+
+
+
