@@ -44,4 +44,4 @@ If you take the path of editing the source with an XML editor, you will be able 
 
 ### Using the data input into SIS to populate the centre's local pages
 
-
+Implemented in https://github.com/IDS-Mannheim/IDS-Mannheim.github.io and the webpage is available at https://ids-mannheim.github.io/standards/
