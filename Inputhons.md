@@ -2,6 +2,13 @@
 
 **Please note**: the content of this page is rather sketchy as of May 2023. We're still preparing to hold a pilot inputhon at the IDS before we recommend the format to other centres. Any feedback, at any point, is very welcome -- [click to open a new github issue](https://github.com/clarin-eric/standards/issues/new?assignees=&labels=documentation%2C+inputhon&title=Inputhon%20documentation).
 
+## TL;DR
+The goal is to (ideally) end the event with a submission of a pull request against one of the files in https://github.com/clarin-eric/standards/tree/formats/SIS/clarin/data/recommendations (note that it's not the master branch). 
+
+Post-event, the centre can either 
+-  point its users to the SIS (recommended, because of the data aggregation that happens there), or else
+-  re-use the same data (note: you don't want to maintain two copies of recommendations, do you) by pulling them out of the SIS via its API (an example is supplied; essentially, you just need to style the data according to your site's make-up). 
+
 ## Motivation 
 (two practical reasons why we suggest that each centre holds such an event, in some form)
 
