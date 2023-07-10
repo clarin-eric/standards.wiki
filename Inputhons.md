@@ -10,7 +10,14 @@ Post-event, the centre can either
 -  re-use the same data (note: you don't want to maintain two copies of recommendations, do you) by pulling them out of the SIS via its API (an example is supplied; essentially, you just need to style the data according to your site's make-up). 
 
 ## Motivation 
-(two practical reasons why we suggest that each centre holds such an event, in some form)
+For CLARIN B-centres which need to undergo (re-)certification, 
+
+-  storing format recommendations in the SIS satisfies the relevant CoreTrustSeal recommendation (see section 8 (R08, "Deposit & Appraisal") of the [Extended Guidance](https://zenodo.org/record/7051096)), which checks, a.o., whether the repository offers a list of preferred formats.
+-  Incidentally, two bullets down, R08 asks about info on "the approach towards digital objects that are deposited in non-preferred formats" -- that information can also be provided by the SIS, both in the general section describing the centre and/or in comments on formats, especially those labelled as "discouraged" (="non-preferred", in CTS lingo).
+
+For other centres/repositories, storing the information is a way to:
+-  get that done in a uniform format, and based either on a clean template or on examples provided in the recommendations by other centres;
+
 
 ## Preparation
 
