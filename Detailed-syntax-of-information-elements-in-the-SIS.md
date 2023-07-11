@@ -18,6 +18,14 @@ If that still doesn't help, please make up a sensible ID and use that in your re
 ## 4. General centre/repository information
 Use the element `<info>` for that. Note that that element may bear the `@xml:lang` attribute to indicate the language of the content. It is expected that, for example, Text+ centres are going to present at least some of their information in German (`xml:lang="de"`). Where the attribute is not present, its value is defaulted to "en" = English.
 
+The syntax of `<info>` is a mix of `<p>` (paragraph), `<ul>` (unordered list), and `<ol>` (ordered list). The latter two contain one or more `<li>` elements that are basically equivalent to paragraphs.
+
+Inline elements that can be used inside `<p>` or `<li>` are:
+- `<a>` for links (with the obligatory `@href` attribute)
+- `<code>` for quoted code or labels, etc. (monotype font)
+- `<formatRef>` for links (with the obligatory `@ref` attribute that takes unprefixed format IDs as values)
+- `<i>` for highlighted passages (cursive font)
+
 ## 5. Comments on the individual recommendations
 The role of the comments is either to provide more information or to provide finer granularity. The latter role is illustrated below:
 ```xml
