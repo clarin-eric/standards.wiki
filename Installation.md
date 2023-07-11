@@ -1,3 +1,6 @@
+> (*** See an error, omission, obsolete information below? Let us know by opening a [new issue report](https://github.com/clarin-eric/standards/issues/new?assignees=&labels=documentation%2C+wiki&title=Installation:%20issue%20found) with one click. Thanks! ***)
+
+
 The Standards Information System is built upon XML technologies. The data are represented in XML and stored in an XML database engine, namely eXist-db which can be downloaded from the [eXist-db home page](http://exist-db.org/exist/apps/homepage/index.html). As of Spring 2021, the SIS uses eXist-db version 5.x.
 
 Please follow the instructions below in order to get the SIS running on your computer. These instructions are meant primarily for members of the CLARIN Standards Committee who would like to participate hands-on in developing the system, for example by updating information on standards, adding format specifications, but also by suggesting better ways to visualize some of the resulting data combinations.
