@@ -50,11 +50,13 @@ Once you have located your centre then clock on "download template" (if the page
 
 ### 2.4. Mind the functional domains
 
-Have a look at the [data domains](https://clarin.ids-mannheim.de/standards/views/list-domains.xq), see which of them correspond to the functions of the data that your centre is ready to receive. Please read through the descriptions of the particular domains. Treat the domains, together with the three levels of recommendation, as a scaffolding upon which your centre's recommendations will be placed.
+Reserve a few minutes to take a look at the [data domains](https://clarin.ids-mannheim.de/standards/views/list-domains.xq), see which of them correspond to the functions of the data that your centre is ready to receive. Please read through the descriptions of the particular domains. Treat the domains, together with the three levels of recommendation, as a scaffolding upon which your centre's recommendations will be placed.
 
 ## 3. Execution
 
-* Have a look at the [data domains](https://clarin.ids-mannheim.de/standards/views/list-domains.xq), see which of them correspond to the functions of the data that your centre is ready to receive
+### 3.1. General procedure
+
+* In case you haven't done that in the previous step, have a look at the [data domains](https://clarin.ids-mannheim.de/standards/views/list-domains.xq), see which of them correspond to the functions of the data that your centre is ready to receive.
 * For each of the selected domains, decide which formats are recommended and how (that is, 
   * if the centre wishes to receive data in that format, it is going to be easy to curate, archive, etc. -- then choose "recommended", or 
   * if it's an "if you really must" format -- then choose "acceptable"; 
@@ -63,6 +65,14 @@ Have a look at the [data domains](https://clarin.ids-mannheim.de/standards/views
 We suggest that you go domain by domain, and that you work with either fork of the SIS or work in a branch created from the local "formats" branch -- and then make your pull requests against that branch, please. (There are alternatives, to be described later.)
 
 If you take the path of editing the source with an XML editor, you will be able to use the benefit of XML Schema and Schematron -- both are used to constrain the XML you're going to produce, often providing suggestions on the valid values and structures. You will then also be able to use the template provided in each empty recommendations document.
+
+### 3.2. Comments on the individual recommendations
+You may want to comment on the recommendations, e.g. to restrict the range of acceptable options (to e.g. mention the kind of a/v encoding that you would be most happy with, etc.) or to point users to alternative formats if you choose to label some format as "discouraged". You can also use language tags (in the optional `xml:lang` attribute) to provide information in the native language of your users. Comments without a language tag are going to be treated as comments in English, and the system will fall back to English whenever in doubt. Note that if your RI is Text+, German text is going to be prioritised over English.
+
+If you want to reference another format, use the `<formatRef>` element with the `ref` attribute containing the ID of the format as defined in the SIS. You can copy the SIS IDs from the [page listing formats](https://clarin.ids-mannheim.de/standards/views/list-formats.xq), by clicking on the button next to the format name. If you don't see your chosen format in that list, please make the ID up and let us know about that.
+
+### 3.3. Overall information about the centre
+At the top of the recommendations document is the `<info>` element, which you can use to provide information on the centre, but also information about "the approach towards digital objects that are deposited in non-preferred formats", to quote the CTS requirements. Put the text into the HTML `<p>` elements, and you can also use the HTML list elements (`ol`, `ul`, `li`) as well as `<a>` for links.
 
 ## 4. Using the data
 
