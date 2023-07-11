@@ -1,3 +1,5 @@
+> (*** See an error, omission, obsolete information below? Let us know by opening a [new issue report](https://github.com/clarin-eric/standards/issues/new?assignees=&labels=documentation%2C+wiki&title=Updating%20format%20recommendations:%20issue%20found) with one click. Thanks! ***)
+
 Format recommendations were introduced into the Standards Information System in 2021. They address, on the one hand, users' need to see which data formats are recommended by centres that offer data deposition services, and, on the other hand, a formal requirement on CLARIN B-centres to publish this information as a precondition for getting (re)certified. Information used to populate the early version of SIS-based format recommendations came most often from pages that several centres had already published (see https://www.clarin.eu/content/standards-and-formats). This information has not been transferred untouched into SIS, because (1) not every centre uses the three-way distinction in levels of recommendation (the SIS has: {recommended, acceptable, and deprecated}), and (2) no centre yet explicitly uses the [set of functional domains which the SIS recognizes](https://clarin.ids-mannheim.de/standards/views/list-domains.xq).
 These guidelines are divided depending on whether the update is suggested/performed by a centre representative or by a "concerned user".
 
@@ -27,3 +29,4 @@ In order to let us and the relevant centre know of your suggested corrections, p
 * [[How to contribute to the SIS]]
 * [[The merge hook]]
 * [[Inputhons]]
+* [[Detailed syntax of information elements in the SIS]]
