@@ -16,8 +16,12 @@ For CLARIN B-centres which need to undergo (re-)certification,
 -  Incidentally, two bullets down, R08 asks about info on "the approach towards digital objects that are deposited in non-preferred formats" -- that information can also be provided by the SIS, both in the general section describing the centre and/or in comments on formats, especially those labelled as "discouraged" (="non-preferred", in CTS lingo).
 
 For other centres/repositories, storing the information is a way to:
--  get that done in a uniform format, and based either on a clean template or on examples provided in the recommendations by other centres;
-
+- get that done in a uniform format, and along a tested route;
+- be able to use a clean template and/or examples provided in the recommendations by other centres;
+- obtain statistics based on the aggregated information
+- not bother about displaying the information...
+    - at all, if the centre/repository points to the SIS for that purpose, or
+    - much, if the centre takes the data via the SIS API and applies its own (or provided) CSS styling to it.
 
 ## Preparation
 
