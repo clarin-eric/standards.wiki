@@ -1,6 +1,6 @@
 "Inputhon" is our super-fancy name for a type of a hackathon where the persons responsible for a centre's recommendations for data deposition formats meet for (say) an hour in order to prepare or update their centre's content for the [SIS](https://standards.clarin.eu/sis/).
 
-**Please note**: the content of this document is still being formed. A pilot inputhon at the IDS is going to be held in July 2023 and feedback from there will make it to here. But feedback is very welcome at any point -- [click to open a new github issue](https://github.com/clarin-eric/standards/issues/new?assignees=&labels=documentation%2C+inputhon%2C+wiki&title=Inputhon%20documentation) to let us know what's wrong or what needs improving.
+**Please note**: the content of this document is still being formed. A pilot inputhon at the IDS is going to be held in July 2023 and feedback from there will make it to here. But feedback on the contents is very welcome at any point -- [click to open a new github issue](https://github.com/clarin-eric/standards/issues/new?assignees=&labels=documentation%2C+inputhon%2C+wiki&title=Inputhon%20documentation) to let us know what's wrong or what needs improving.
 
 ## 0. TL;DR
 The goal is to (ideally) end the event with a submission of a pull request against one of the files in https://github.com/clarin-eric/standards/tree/formats/SIS/clarin/data/recommendations (note that it's not the master branch). 
@@ -129,3 +129,8 @@ You can simply point your users to your centre's data by using a direct link. Fo
 You can also retrieve your data via the REST API offered by the SIS. Again, for IDS, you would use, e.g. `curl 'https://clarin.ids-mannheim.de/standards/rest/views/recommended-formats-with-search.xq?centre=IDS&domain=1&level=recommended&export=yes'` -- have a look at the [API documentation](https://clarin.ids-mannheim.de/standards/views/api.xq) to see what parameters are possible, etc.
 
 You can see an example way of querying the data with jQuery at https://github.com/IDS-Mannheim/IDS-Mannheim.github.io , and the corresponding simple webpage is available for viewing at https://ids-mannheim.github.io/standards/ (many browsers will allow you to view the source by doing Ctrl+U). If you would like to contribute a CSS (or XSL) stylesheet to render the info in a nicer way, please feel welcome to contact us and we will set up a directory for such contributions.
+
+## See also
+* [[How to contribute to the SIS]]
+* [[Installation]]
+* [[Detailed syntax of information elements in the SIS]]
