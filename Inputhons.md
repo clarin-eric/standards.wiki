@@ -67,9 +67,55 @@ We suggest that you go domain by domain, and that you work with either fork of t
 If you take the path of editing the source with an XML editor, you will be able to use the benefit of XML Schema and Schematron -- both are used to constrain the XML you're going to produce, often providing suggestions on the valid values and structures. You will then also be able to use the template provided in each empty recommendations document.
 
 ### 3.2. Comments on the individual recommendations
-You may want to comment on the recommendations, e.g. to restrict the range of acceptable options (to e.g. mention the kind of a/v encoding that you would be most happy with, etc.) or to point users to alternative formats if you choose to label some format as "discouraged". You can also use language tags (in the optional `xml:lang` attribute) to provide information in the native language of your users. Comments without a language tag are going to be treated as comments in English, and the system will fall back to English whenever in doubt. Note that if your RI is Text+, German text is going to be prioritised over English.
+You may want to comment on the recommendations, e.g. to restrict the range of acceptable options (to e.g. mention the kind of a/v encoding that you would be most happy with, etc.) or to point users to alternative formats if you choose to label some format as "discouraged". Use the `<comment>` element for that.
+
+You can also use language tags (in the optional `xml:lang` attribute) to provide information in the native language of your users. Comments without a language tag are going to be treated as comments in English, and the system will fall back to English whenever in doubt. Note that if your RI is Text+, German text is going to be prioritised over English.
 
 If you want to reference another format, use the `<formatRef>` element with the `ref` attribute containing the ID of the format as defined in the SIS. You can copy the SIS IDs from the [page listing formats](https://clarin.ids-mannheim.de/standards/views/list-formats.xq), by clicking on the button next to the format name. If you don't see your chosen format in that list, please make the ID up and let us know about that.
+
+A few examples follow:
+```xml
+      <format id="fCHAT-XML">
+         <domain>Audiovisual Annotation</domain>
+         <level>discouraged</level>
+         <comment>Consider using <formatRef ref="fTEISpoken"/> instead.</comment>
+      </format>
+```
+
+Note: below, we use the same ID twice, and the `<comment>` element for fine-graded distinctions.
+```xml
+      <format id="fWave">
+         <domain>Audiovisual Source Language Data</domain>
+         <level>recommended</level>
+         <comment>PCM-WAV, 48 kHz, 16 bit</comment>
+      </format>
+      <format id="fWave">
+         <domain>Audiovisual Source Language Data</domain>
+         <level>acceptable</level>
+         <comment>PCM-WAV with non-recommended parameters (not 48 kHz, 16 bit)</comment>
+      </format>
+```
+Below, note the differing data domains as well as language-tagged comments:
+```xml
+      <format id="fTextPlain">
+         <domain>Audiovisual Annotation</domain>
+         <level>discouraged</level>
+      </format>
+      <format id="fTextPlain">
+         <domain>Documentation</domain>
+         <level>recommended</level>
+      </format>
+      <format id="fTextPlain">
+         <domain>Text Annotation</domain>
+         <level>discouraged</level>
+      </format>
+      <format id="fTextPlain">
+         <domain>Textual Source Language Data</domain>
+         <level>recommended</level>
+         <comment>without markup</comment>
+         <comment xml:lang="de">ohne Mark-up</comment>
+      </format>
+```
 
 ### 3.3. Overall information about the centre
 At the top of the recommendations document is the `<info>` element, which you can use to provide information on the centre, but also information about "the approach towards digital objects that are deposited in non-preferred formats", to quote the CTS requirements. Put the text into the HTML `<p>` elements, and you can also use the HTML list elements (`ol`, `ul`, `li`) as well as `<a>` for links.
