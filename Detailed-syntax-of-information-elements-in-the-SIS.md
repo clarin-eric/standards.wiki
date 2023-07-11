@@ -52,3 +52,9 @@ They can also reference other formats:
          <comment>Consider using <formatRef ref="fTEISpoken"/> instead.</comment>
       </format>
 ```
+
+Inline elements that can be used inside `<comment>` are:
+- `<a>` for links (with the obligatory `@href` attribute)
+- `<code>` for quoted code or labels, etc. (monotype font)
+- `<formatRef>` for links (with the obligatory `@ref` attribute that takes unprefixed format IDs as values)
+- `<i>` for highlighted passages (cursive font)
