@@ -117,6 +117,7 @@ Below, note the differing data domains as well as language-tagged comments:
 At the top of the recommendations document is the `<info>` element, which you can use to provide information on the centre, but also information about "the approach towards digital objects that are deposited in non-preferred formats", to quote the CTS requirements. Put the text into the HTML `<p>` elements, and you can also use the HTML list elements (`ol`, `ul`, `li`) as well as `<a>` for links.
 
 ## 4. Using the data
+The SIS is set up in such a way that you _shouldn't_ need to maintain two instances of data, one for the local pages, and one for the SIS. Note that such an approach would increase the maintenance costs (person-hours). The idea is: you do it once, use the data you've input, and revisit only if the centre/repository policy changes or when, as a B-centre, you need to get re-certified.
 
 ### Pointing to the data in the SIS
 You can simply point your users to your centre's data by using a direct link. For the IDS, you would use https://clarin.ids-mannheim.de/standards/views/view-centre.xq?id=IDS (note the final ID).
