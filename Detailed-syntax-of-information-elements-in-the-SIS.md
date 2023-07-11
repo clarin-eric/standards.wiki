@@ -13,5 +13,40 @@ In the process of preparing format recommendations, some information is complete
 
 Sometimes, the format that a centre recommends (or discourages, etc.) will not (yet) be described by the SIS. A list of such formats, not having their own information pages but nevertheless mentioned by recommendations, is to be found in our [Sanity Checker](https://clarin.ids-mannheim.de/standards/views/sanity-check.xq), at the top.
 
-## 3. General centre/repository information
+## 4. General centre/repository information
 Use the element `<info>` for that. Note that that element may bear the `@xml:lang` attribute to indicate the language of the content. It is expected that, for example, Text+ centres are going to present at least some of their information in German (`xml:lang="de"`). Where the attribute is not present, its value is defaulted to "en" = English.
+
+## 5. Comments on the individual recommendations
+The role of the comments is either to provide more information or to provide finer granularity. The latter role is illustrated below:
+```xml
+      <format id="fWave">
+         <domain>Audiovisual Source Language Data</domain>
+         <level>recommended</level>
+         <comment>PCM-WAV, 48 kHz, 16 bit</comment>
+      </format>
+      <format id="fWave">
+         <domain>Audiovisual Source Language Data</domain>
+         <level>acceptable</level>
+         <comment>PCM-WAV with non-recommended parameters (not 48 kHz, 16 bit)</comment>
+      </format>
+```
+(Same format ID, same domain, but different recommendation levels depending on the subcategorisation provided in the comments.)
+
+Comments can also be language-tagged:
+```xml
+      <format id="fTextPlain">
+         <domain>Textual Source Language Data</domain>
+         <level>recommended</level>
+         <comment>without markup</comment>
+         <comment xml:lang="de">ohne Mark-up</comment>
+      </format>
+```
+
+They can also reference other formats:
+```xml
+      <format id="fCHAT-XML">
+         <domain>Audiovisual Annotation</domain>
+         <level>discouraged</level>
+         <comment>Consider using <formatRef ref="fTEISpoken"/> instead.</comment>
+      </format>
+```
