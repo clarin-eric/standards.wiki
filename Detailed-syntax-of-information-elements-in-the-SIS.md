@@ -6,7 +6,7 @@ This page provides more details on editing information elements in the SIS. Init
 First of all, if you choose to clone or fork the entire `standards` repository, editing XML information will be made easier thanks to the associated document grammars that provide some content completion or warn you about errors. That should work out of the box for any reasonably modern XML editor that recognises XML Schema and Schematron associations.
 
 ## 2. The target
-Data deposition format recommendations are hiding in the directory /SIS/clarin/data/recommendations/ 
+Data deposition format recommendations are hiding in the directory `/SIS/clarin/data/recommendations/`. 
 
 ## 3. Digression: content
 In the process of preparing format recommendations, some information is completely predefined: these are the [data domain names](https://clarin.ids-mannheim.de/standards/views/list-domains.xq) and the recommendation levels. XML Schema supplies them in the form of drop-down selections; otherwise you're down to copy&paste, and in the crucial places, the SIS makes that easier by providing buttons that automatically copy names into the clipboard. That is true of domain names and also the [data deposition formats that have been described in the SIS](https://clarin.ids-mannheim.de/standards/views/list-formats.xq).
