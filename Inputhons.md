@@ -30,6 +30,7 @@ These steps are optional but advisable. If they seem like too much time investme
 Tell us about the intention to hold an inputhon, so that we can make sure that the centre is represented in the system, and that at least a skeletal recommendations file for it exists. We can then also at least try to make ourselves available for consultation over Zoom, etc.
 
 ### 2.2. Get the SIS
+(Reminder: this is optional; perhaps a 'techy' member of your team can perform this step, and be around for the inputhon?)
 * fork the SIS, clone your own repo instance, [install eXist and the SIS](https://github.com/clarin-eric/standards/wiki/Installation)
 * optionally, you might want to integrate that new DB instance with your oXygen editor (yes, there's a lot of assumptions here), because then you will be able to visualise your changes just by dragging the recommendations file from oXygen's project panel to the DB connection panel (and refreshing the local SIS instance in the browser). Please do not worry if this paragraph is not clear to you.
 
@@ -43,6 +44,8 @@ If you can't locate your centre, please let us know, either by e-mail (see the "
 If you don't want to bother with cloning the SIS repository (oh please, do bother...) then locate your centre in the [list of centres](https://clarin.ids-mannheim.de/standards/views/list-centres.xq) supported by the SIS. If you can't locate the centre, use the link above to post a github issue.
 
 Once you have located your centre, click on "download template" (if the page is empty) or "export table to XML" if the table has already been populated. In the latter case, please note that, as a centre representative, you should not feel obligated to keep the content of the existing recommendations if you see a red notice saying "Warning: The recommendations have not been curated yet" -- this in most cases means that we have populated the recommendations ourselves, at the testing stage, with information obtained either from the centre directly by one of the Standards Committee members, or we have (superficially and quickly) interpreted the recommendations posted by your centre by squeezing them into, and smearing them across, the [functional domain system](https://clarin.ids-mannheim.de/standards/views/list-domains.xq) that the SIS uses, and by more or less straightforwardly taking the recommendations levels (recommended, acceptable, discouraged) from your centre's documentation. You may want to thoroughly re-examine our choices -- we were only seeding the system.
+
+Getting centre recommendations this way (by export from the SIS) equips you with the XML file, but it's lacking the associated document grammar. You can [get it separately](https://github.com/clarin-eric/standards/blob/formats/SIS/clarin/schemas/recommendation.xsd) and associate it by hand, but that requires a bit of tinkering. Perhaps it may be easier, altogether, to just fork/clone the repository, and edit the source in-situ?
 
 ### 2.4. Mind the functional domains
 
