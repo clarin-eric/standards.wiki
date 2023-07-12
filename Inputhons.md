@@ -61,9 +61,12 @@ Reserve a few minutes to take a look at the [data domains](https://clarin.ids-ma
   * if it's an "if you really must" format -- then choose "acceptable"; 
   * you might also want to discourage submissions in some format -- choose "discouraged" in such cases, and do consider providing a short explanation about what is the preferred alternative, if there is any; or mentioning why submissions in the given format are discouraged by the centre. The place for that explanation is the `<comment>` element (see below for some examples).
 
-We suggest that you go domain by domain, and that you work with either fork of the SIS or work in a branch created from the local "formats" branch -- and then make your pull requests against that branch, please. 
+In other words, you'd be going in a loop, where the number of iterations would be the number of data domains that you have pre-selected. You may be wondering if it's better to be very comprehensive or maybe start small. There is no best answer to that, but in order to make the task manageable (especially within that single magical hour), we suggest that 
+- you first identify the kinds of formats that your centre has simple workflows for, and consider marking them as "recommended" for the given domains;
+- and then consider those for which your workflows are not very simple, perhaps not fully automated, and mark those as "acceptable"
+- if there are formats that you get questions about but for some reason you'd rather not touch them, mark those as "discouraged" and provide a comment as to why, and perhaps hints at possible alternatives.
 
-If you take the path of editing the source with an XML editor, you will be able to use the benefit of XML Schema and Schematron -- both are used to constrain the XML you're going to produce, often providing suggestions on the valid values and structures. You will then also be able to use the template provided in each empty recommendations document.
+If you take the path of editing the (forked) source with an XML editor, you will be able to use the benefit of XML Schema and Schematron -- both are used to constrain the XML you're going to produce, often providing suggestions on the valid values and structures. You will then also be able to use the template provided in each empty recommendations document.
 
 ### 3.2. Comments on the individual recommendations
 You may want to comment on the recommendations, e.g. to restrict the range of acceptable options (to e.g. mention the kind of a/v encoding that you would be most happy with, etc.) or to point users to alternative formats if you choose to label some format as "discouraged". Use the `<comment>` element for that.
@@ -118,6 +121,8 @@ Below, note the differing data domains as well as language-tagged comments:
 
 ### 3.3. Overall information about the centre
 At the top of the recommendations document is the `<info>` element, which you can use to provide information on the centre, but also information about "the approach towards digital objects that are deposited in non-preferred formats", to quote the CTS requirements. Put the text into the HTML `<p>` elements, and you can also use the HTML list elements (`ol`, `ul`, `li`) as well as `<a>` for links.
+
+If you work in the source, the associated schemas should make the editing easier. One way or another, you are welcome to consult a separate wiki page on the [[Detailed syntax of information elements in the SIS]].
 
 ## 4. Using the data
 The SIS is set up in such a way that you _shouldn't_ need to maintain two instances of data, one for the local pages, and one for the SIS. Note that such an approach would increase the maintenance costs (person-hours). The idea is: you do it once, use the data you've input, and revisit only if the centre/repository policy changes or when, as a B-centre, you need to get re-certified.
