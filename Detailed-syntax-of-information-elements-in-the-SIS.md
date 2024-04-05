@@ -9,7 +9,7 @@ First of all, if you choose to clone or fork the entire `standards` repository, 
 Data deposition format recommendations are hiding in the directory `/SIS/clarin/data/recommendations/`. 
 
 ## 3. Digression: content
-In the process of preparing format recommendations, some information is completely predefined: these are the [data domain names](https://clarin.ids-mannheim.de/standards/views/list-domains.xq) and the recommendation levels. XML Schema supplies them in the form of drop-down selections; otherwise you're down to copy&paste, and in the crucial places, the SIS makes that easier by providing buttons that automatically copy names into the clipboard. That is true of domain names and also the [data deposition formats that have been described in the SIS](https://clarin.ids-mannheim.de/standards/views/list-formats.xq).
+In the process of preparing format recommendations, some information is completely predefined: these are the [data domain names](https://clarin.ids-mannheim.de/standards/views/list-domains.xq) and the recommendation levels. XML Schema supplies them in the form of drop-down selections; otherwise you're down to copy & paste, and in the crucial places, the SIS makes that easier by providing buttons that automatically copy names into the clipboard. That is true of domain names and also the [data deposition formats that have been described in the SIS](https://clarin.ids-mannheim.de/standards/views/list-formats.xq).
 
 Sometimes, the format that a centre recommends (or discourages, etc.) will not (yet) be described by the SIS. A list of such formats, not having their own information pages but nevertheless mentioned by recommendations, is to be found in our [Sanity Checker](https://clarin.ids-mannheim.de/standards/views/sanity-check.xq), at the top.
 
@@ -66,3 +66,7 @@ Inline elements that can be used inside `<comment>` are:
 - `<code>` for quoted code or labels, etc. (monotype font)
 - `<formatRef>` for links (with the obligatory `@ref` attribute that takes unprefixed format IDs as values)
 - `<i>` for highlighted passages (cursive font)
+
+## 6. Language variants
+It is possible to tag the `<info>` and `<comment>` elements with language tags, by means of the `xml:lang` attribute. So far, this has been used systematically when switching environments, in particular for Text+, which uses both German and English.
+As of April 2024, we have not yet had the occasion to test the effectiveness of language tags in recommendations of the individual CLARIN centres (CLARIN's official language is English and that has so far sufficed). But we're open to testing this -- just let us know, please, if a centre wants to do that (and especially if that fails!).
