@@ -67,6 +67,6 @@ Inline elements that can be used inside `<comment>` are:
 - `<formatRef>` for links (with the obligatory `@ref` attribute that takes unprefixed format IDs as values)
 - `<i>` for highlighted passages (cursive font)
 
-## 6. Language variants
+## 6. Language tags
 It is possible to tag the `<info>` and `<comment>` elements with language tags, by means of the `xml:lang` attribute. So far, this has been used systematically when switching environments, in particular for Text+, which uses both German and English.
 As of April 2024, we have not yet had the occasion to test the effectiveness of language tags in recommendations of the individual CLARIN centres (CLARIN's official language is English and that has so far sufficed). But we're open to testing this -- just let us know, please, if a centre wants to do that (and especially if that fails!).
