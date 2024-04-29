@@ -36,7 +36,7 @@ Tell us about the intention to hold an inputhon, so that we can make sure that t
 
 ### 2.3. Locate the XML document describing the recommendations for your centre
 #### The native GitHub way, if you've forked/cloned
-The recommended way is to look at the SIS/clarin/data/recommendations/ directory, and locate your centre's data. For example for the IDS, the document is `IDS-recommendation.xml`. Please bear in mind that the same centre may use different names across different RIs, so search also for the alternatives. We're not yet sure how to handle that kind of variation and your opinion on this matter may help.
+The recommended way is to look at the SIS `/clarin/data/recommendations/ directory`, and locate your centre's data. For example for the IDS, the document is `IDS-recommendation.xml`. Please bear in mind that the same centre may use different names across different RIs, so search also for the alternatives. We're not yet sure how to handle that kind of variation and your opinion on this matter may help.
 
 If you can't locate your centre, please let us know, either by e-mail (see the "About" page of the [SIS](https://standards.clarin.eu/sis/)) or by posting an [issue](https://github.com/clarin-eric/standards/issues/new?assignees=&labels=bug%2C+centre%20data&title=missing%20centre).
 
@@ -67,6 +67,8 @@ In other words, you'd be going in a loop, where the number of iterations would b
 - if there are formats that you get questions about but for some reason you'd rather not touch them, mark those as "discouraged" and provide a comment as to why, and perhaps hints at possible alternatives.
 
 If you take the path of editing the (forked) source with an XML editor, you will be able to use the benefit of XML Schema and Schematron -- both are used to constrain the XML you're going to produce, often providing suggestions on the valid values and structures. You will then also be able to use the template provided in each empty recommendations document.
+
+Once you are done with creating/editing the recommendation file of your centre, please create a pull request to the [format](https://github.com/clarin-eric/standards/tree/formats) branch. See: [Creating a pull request from a fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork)
 
 ### 3.2. Comments on the individual recommendations
 You may want to comment on the recommendations, e.g. to restrict the range of acceptable options (to e.g. mention the kind of a/v encoding that you would be most happy with, etc.) or to point users to alternative formats if you choose to label some format as "discouraged". Use the `<comment>` element for that.
