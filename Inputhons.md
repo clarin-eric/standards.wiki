@@ -70,7 +70,15 @@ If you take the path of editing the (forked) source with an XML editor, you will
 
 Once you are done with creating/editing the recommendation file of your centre, please create a pull request to the [format](https://github.com/clarin-eric/standards/tree/formats) branch. See: [Creating a pull request from a fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork)
 
-### 3.2. Comments on the individual recommendations
+### 3.2 Finding out about format IDs
+In the examples provided in the section that follows, you can see that we reference formats in two places: one is the `@id` attribute of the `<format>` element, and another, optional, is the `@ref` attribute of `<formatRef>`.
+
+A format ID is made up of an `f` followed by a mnemonic identifier, hence, e.g. `fWave` or `fPlainText`. You can copy the SIS IDs from the [page listing formats](https://clarin.ids-mannheim.de/standards/views/list-formats.xq), by clicking on the button next to the format name. 
+Sometimes, the format that a centre recommends (or discourages, etc.) will not (yet) be separately described by the SIS. A list of such formats, not having their own information pages but nevertheless mentioned by recommendations, is to be found in our Sanity Checker, at the top (in the "List of missing formats by ID").
+
+If you don't see your chosen format in that list, please make the ID up and let us know about that.
+
+### 3.3. Comments on the individual recommendations
 You may want to comment on the recommendations, e.g. to restrict the range of acceptable options (to e.g. mention the kind of a/v encoding that you would be most happy with, etc.) or to point users to alternative formats if you choose to label some format as "discouraged". Use the `<comment>` element for that.
 
 You can also use language tags (in the optional `xml:lang` attribute) to provide information in the native language of your users. Comments without a language tag are going to be treated as comments in English, and the system will fall back to English whenever in doubt. Note that if your RI is Text+, German text is going to be prioritised over English.
@@ -121,7 +129,7 @@ Below, note the differing data domains as well as language-tagged comments:
       </format>
 ```
 
-### 3.3. Overall information about the centre
+### 3.4. Overall information about the centre
 At the top of the recommendations document is the `<info>` element, which you can use to provide information on the centre, but also information about "the approach towards digital objects that are deposited in non-preferred formats", to quote the CTS requirements. Put the text into the HTML `<p>` elements, and you can also use the HTML list elements (`ol`, `ul`, `li`) as well as `<a>` for links.
 
 If you work in the source, the associated schemas should make the editing easier. One way or another, you are welcome to consult a separate wiki page on the [[Detailed syntax of information elements in the SIS]].
