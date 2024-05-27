@@ -70,7 +70,7 @@ If you take the path of editing the (forked) source with an XML editor, you will
 
 Once you are done with creating/editing the recommendation file of your centre, please create a pull request to the [format](https://github.com/clarin-eric/standards/tree/formats) branch. See: [Creating a pull request from a fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork)
 
-### 3.2 Finding out about format IDs
+### 3.2. Finding out about format IDs
 In the examples provided in the section that follows, you can see that we reference formats in two places: one is the `@id` attribute of the `<format>` element, and another, optional, is the `@ref` attribute of `<formatRef>`.
 
 A format ID is made up of an `f` followed by a mnemonic identifier, hence, e.g. `fWave` or `fPlainText`. You can copy the SIS IDs from the [page listing formats](https://clarin.ids-mannheim.de/standards/views/list-formats.xq), by clicking on the button next to the format name. 
