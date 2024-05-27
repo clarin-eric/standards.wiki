@@ -130,12 +130,12 @@ If you work in the source, the associated schemas should make the editing easier
 The SIS is set up in such a way that you _shouldn't_ need to maintain two instances of data, one for the local pages, and one for the SIS. Note that such an approach would increase the maintenance costs (person-hours). The idea is: you do it once, use the data you've input, and revisit only if the centre/repository policy changes or when, as a B-centre, you need to get re-certified.
 
 ### Pointing to the data in the SIS
-You can simply point your users to your centre's data by using a direct link. For the IDS, you would use https://clarin.ids-mannheim.de/standards/views/view-centre.xq?id=IDS (note the final ID).
+You can simply point your users to your centre's data by using a direct link. For the IDS, you would use https://clarin.ids-mannheim.de/standards/views/view-centre.xq?id=IDS (note the final ID). Consult the [list of centres](https://clarin.ids-mannheim.de/standards/views/list-centres.xq) to find out what the ID of yours is.
 
 ### Using the data input into SIS to populate the centre's local pages
 You can also retrieve your data via the REST API offered by the SIS. Again, for IDS, you would use, e.g. `curl 'https://clarin.ids-mannheim.de/standards/rest/views/recommended-formats-with-search.xq?centre=IDS&domain=1&level=recommended&export=yes'` -- have a look at the [API documentation](https://clarin.ids-mannheim.de/standards/views/api.xq) to see what parameters are possible, etc.
 
-You can see an example way of querying the data with jQuery at https://github.com/IDS-Mannheim/IDS-Mannheim.github.io , and the corresponding simple webpage is available for viewing at https://ids-mannheim.github.io/standards/ (many browsers will allow you to view the source by doing Ctrl+U). If you would like to contribute a CSS (or XSL) stylesheet to render the info in a nicer way, please feel welcome to contact us and we will set up a directory for such contributions.
+You can see an example way of querying the data with jQuery at [https://github.com/IDS-Mannheim/IDS-Mannheim.github.io](https://github.com/IDS-Mannheim/IDS-Mannheim.github.io), and the corresponding simple webpage is available for viewing at [https://ids-mannheim.github.io/standards/](https://ids-mannheim.github.io/standards/) (many browsers will allow you to view the source by doing Ctrl+U). If you would like to contribute a CSS (or XSL) stylesheet to render the info in a nicer way, please feel welcome to contact us and we will set up a directory for such contributions.
 
 ## See also
 * [[How to contribute to the SIS]]
