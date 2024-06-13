@@ -1,6 +1,6 @@
 > (*** See an error, omission, obsolete information below? Let us know by opening a [new issue report](https://github.com/clarin-eric/standards/issues/new?assignees=&labels=documentation%2C+wiki&title=Detailed%20syntax:%20issue%20found) with one click. Thanks! ***)
 
-This page provides more details on editing information elements in the SIS. Initially, as of July 2023, it restricts itself to info concerning the creation of data deposition format recommendations. If there is interest, the page can also eventually encompass info on preparing documentation on standards.
+This page provides more details on editing information elements in the SIS. 
 
 ## 1. The easy way
 First of all, if you choose to clone or fork the entire `standards` repository, editing XML information will be made easier thanks to the associated document grammars that provide some content completion or warn you about errors. That should work out of the box for any reasonably modern XML editor that recognises XML Schema and Schematron associations.
@@ -70,3 +70,14 @@ Inline elements that can be used inside `<comment>` are:
 ## 6. Language tags
 It is possible to tag the `<info>` and `<comment>` elements with language tags, by means of the `xml:lang` attribute. So far, this has been used systematically when switching environments, in particular for Text+, which uses both German and English.
 As of April 2024, we have not yet had the occasion to test the effectiveness of language tags in recommendations of the individual CLARIN centres (CLARIN's official language is English and that has so far sufficed). But we're open to testing this -- just let us know, please, if a centre wants to do that (and especially if that fails!).
+
+## 7. Whoddunit
+Each template contains now an element that has a serious effect on the centre information page: it switches off the warning that says, in red, "The recommendations have not been curated yet" and instead provides information on who may be contacted if something seems off. For now, let's just have a look at the documented fragment that is present in each template (before the template gets customised):
+```xml
+        <respStmt>
+            <name><!--for multiple curators, use multiple respStmt elements, each with a resp--></name>
+            <resp><!--optionally specify the range of responsibility; useful if multiple respStmt are used--></resp>
+            <link><!--URI; GitHub page or any other way to id/contact the curator--></link>
+            <reviewDate>0001-01-01</reviewDate>
+        </respStmt>
+```
