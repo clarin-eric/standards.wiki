@@ -1,4 +1,4 @@
-The main responsibility of the [CLARIN Standards and Interoperability Committee](https://www.clarin.eu/governance/standards-committee) (SIC, formerly CSC)is to advise the Board of Directors on the adoption of standards to be supported by CLARIN ERIC. 
+The main responsibility of the [CLARIN Standards and Interoperability Committee](https://www.clarin.eu/governance/standards-committee) (SIC, formerly CSC) is to advise the Board of Directors on the adoption of standards to be supported by CLARIN ERIC. 
 
 * [[CLARIN Standards Information System]]
 * TEI MIME types used by CLARIN
