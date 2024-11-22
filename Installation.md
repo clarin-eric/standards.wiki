@@ -1,11 +1,13 @@
+**Last reviewed**: 23-Nov-2024
+
 > (*** See an error, omission, obsolete information below? Let us know by opening a [new issue report](https://github.com/clarin-eric/standards/issues/new?assignees=&labels=documentation%2C+wiki&title=Installation:%20issue%20found) with one click. Thanks! ***)
 
 
-The Standards Information System is built upon XML technologies. The data are represented in XML and stored in an XML database engine, namely eXist-db which can be downloaded from the [eXist-db home page](http://exist-db.org/exist/apps/homepage/index.html). As of Spring 2023, the SIS uses eXist-db version 6.x.
+The Standards Information System is built upon XML technologies. The data are represented in XML and stored in an XML database engine, namely eXist-db which can be downloaded from the [eXist-db home page](http://exist-db.org/exist/apps/homepage/index.html). As of Autumn 2024, the SIS uses eXist-db version 6.3.0.
 
-**Please note**: as of July 2023, we're still experiencing a delay in releasing eXist 6.2.1 that should fix a certain annoying (but in fact little) installation bug, described in our ticket https://github.com/clarin-eric/standards/issues/200  -- the overall message is: if you feel like doing a tiny amount of tinkering, go for eXist 6.2 and follow the hints in the bug report on what to fix by hand. Otherwise, use an earlier stable version of eXist, SIS should run on that without a problem.
+**Please note**: since the early 2023, there is an annoying (but in fact little) installation bug, with some leads described in our ticket https://github.com/clarin-eric/standards/issues/214 -- the overall message is: if you feel like doing a tiny amount of tinkering, go for the current release of eXist 6.x and follow the hints in the bug report on what to fix by hand. Otherwise, use an earlier stable version of eXist, SIS should run on that without a problem (for some time to come).
 
-Please follow the instructions below in order to get the SIS running on your computer. These instructions are meant primarily for members of the CLARIN Standards Committee who would like to participate hands-on in developing the system, for example by updating information on standards, adding format specifications, but also by suggesting better ways to visualize some of the resulting data combinations.
+Please follow the instructions below in order to get the SIS running on your computer. These instructions are meant primarily for those who would like to participate hands-on in developing the system, for example by updating information on standards, adding format specifications, but also by suggesting better ways to visualize some of the resulting data combinations. It may also be useful for those colleagues who are preparing for [[Inputhons]] at their centres and wish to test their new recommendations locally on their machine.
 
 1. Install eXist-db 6.x according to the [instructions in the eXist documentation](http://exist-db.org/exist/apps/doc/basic-installation). Note that you will be asked to create an admin password. Do make a note of it.
 
