@@ -3,18 +3,20 @@
 > (*** See an error, omission, obsolete information below? Let us know by opening a [new issue report](https://github.com/clarin-eric/standards/issues/new?assignees=&labels=documentation%2C+wiki&title=Installation:%20issue%20found) with one click. Thanks! ***)
 
 
-The Standards Information System is built upon XML technologies. The data are represented in XML and stored in an XML database engine, namely eXist-db which can be downloaded from the [eXist-db home page](http://exist-db.org/exist/apps/homepage/index.html). As of Autumn 2024, the SIS uses eXist-db version 6.3.0.
+The Standards Information System is built upon XML technologies. The data are represented in XML and stored in an XML database -- eXist-db, which can be downloaded from the [eXist-db home page](http://exist-db.org/exist/apps/homepage/index.html). As of Autumn 2024, the SIS uses eXist-db version 6.3.0.
 
 **Please note**: since the early 2023, there is an annoying (but in fact little) installation bug, with some leads described in our ticket https://github.com/clarin-eric/standards/issues/214 -- the overall message is: if you feel like doing a tiny amount of tinkering, go for the current release of eXist 6.x and follow the hints in the bug report on what to fix by hand. Otherwise, use an earlier stable version of eXist, SIS should run on that without a problem (for some time to come).
 
-Please follow the instructions below in order to get the SIS running on your computer. These instructions are meant primarily for those who would like to participate hands-on in developing the system, for example by updating information on standards, adding format specifications, but also by suggesting better ways to visualize some of the resulting data combinations. It may also be useful for those colleagues who are preparing for [[Inputhons]] at their centres and wish to test their new recommendations locally on their machine.
+Please follow the instructions below in order to get the SIS running on your computer. These instructions are meant primarily for those who would like to participate hands-on in developing the system, for example by updating information on standards, adding format specifications, but also by suggesting better ways to visualize some of the resulting data combinations. It may also be useful for those colleagues who are preparing for [[Inputhons]] at their centres and wish to test their new recommendations locally on their machines.
 
 1. Install eXist-db 6.x according to the [instructions in the eXist documentation](http://exist-db.org/exist/apps/doc/basic-installation). Note that you will be asked to create an admin password. Do make a note of it.
 
-2. It is a good idea to start eXist for the first time in the GUI mode (via a shortcut), because then it is going to detect the first run and ask you additional configuration questions. When that happens, set the Jetty HTTP port to **8889**, as shown in the bottom of the screenshot:
+2. It is a good idea to start eXist for the first time in the GUI mode (via a shortcut), because then it is going to detect the first run and ask you additional configuration questions. When that happens, you may want to set the Jetty HTTP port to **8889**, as shown in the bottom of the screenshot:
 ![configuring the ports](https://github.com/clarin-eric/standards/wiki/img/configure_eXist.png)
 
     Upon saving, you will be asked about whether it's OK with you that the `data/` directory is not empty. Just hit "OK" to move on and then wait for the splash screen that will update you on what is being installed.
+
+(NOTE: you may just go with the default port, 8080. The trouble with it is that it is default for many applications, and you might create a conflict. On the other hand, by not modifying the default port, you will avoid the small tinkering issue that the issues mentioned above provide workarounds for.)
 
 3. In many cases, you will run eXist from a desktop shortcut (or Start menu) of your system. In some cases (e.g. under Ubuntu), it seems less troublesome to run it from the command line. In order to do that, execute:
 
@@ -45,11 +47,11 @@ From this point on, you can continue either leaning more on your browser (this i
 5. **[browser]** If you then choose to log in as the user "admin" (with the password you set during the installation process), you are going to see something like:
 ![eXist dashboard, admin view](https://github.com/clarin-eric/standards/wiki/img/eXist_dashboard_admin.png)
 
-    From here, you may want to check for potential updates to the installed parts of eXist, but we leave that at your discretion. Note that the eXist installation documentation suggests that you should see an application called "Collections" in the Dashboard. In version 5.2 that app no longer exists, however, so you need to either use the eXide app from the Dashboard, or abandon the browser-based way and use the Java client.
+    From here, you may want to check for potential updates to the installed parts of eXist, but we leave that at your discretion. From this spot, you will either use the eXide app from the Dashboard, or abandon the browser-based way and use the Java client.
 
 6. **[GitHub]** From now on, we will assume that you have either cloned the SIS repository (`git clone https://github.com/clarin-eric/standards.git`) or downloaded the zipped archive from https://github.com/clarin-eric/standards and unpacked it. Please note that you only need the part under the directory called `SIS`. 
 
-    You will notice that we work with several branches. We are not very strict on when to push to the default branch, "master", so you might want to have a look at the most recent commits to branches "dev" and "formats" and then decide which of them to use.
+    You will notice that we work with several branches. We only occasionally push to the default branch, "master", so you might want to have a look at the most recent commits to branches "dev" and "formats" and then decide which of them to use. (The "master" branch is practically only used at the time we upload the code to the production instance running at the clarin.eu alias.)
 
 7. **[browser]** Start the eXide app from the Dashboard, and from its File menu, choose "Manage":
 ![eXide with the db manager](https://github.com/clarin-eric/standards/wiki/img/eXide-manage-front.png)
@@ -87,19 +89,8 @@ You may see some scary messages as the files are being added -- be brave and wai
 
 The installation is done. You can now point your browser at `http://localhost:8889/exist/apps/clarin/` and have a go at it. (When asked to, log in with "admin" and the password that you set when installing eXist).
 
-8. **URLs**. Depending on when you happen to download the SIS, it might be set up for either running at its official URL or to run on your machine, for testing and tinkering. If the former happens to be the case, you will need to adjust the URL for the system to show up in your browser. That means commenting out the official clarin.eu URLs and uncommenting the default localhost URL, and for that purpose, in the admin client, in eXide, or in your XML editor, go to `clarin/modules/app.xql` and change the `$app:base` variable to the desired URL.
+8. **oXygen**. In order to synchronize eXist-db and the oXygen XML Editor, refer to the [documentation at the oXygen Website](http://oxygenxml.com/xml_editor/eXist_support.html) and/or the [documentation provided by eXist](http://exist-db.org/exist/apps/doc/oxygen). For the automatic setup of the eXist-oXygen connection, you are going to need the port number (8889), the user name ('admin') and your password.
 
-This is the relevant fragment of `app.xql` set for local use:
-```xquery
-(: Base URL :)
-(:declare variable $app:base as xs:string := "http://standards.clarin.eu/sis/";
-:)
+9. What's next? You can either take part in the development either by submitting fixes to, or extensions of, the existing format/standard information, by working in a separate branch or a fork, or you may submit issue reports at https://github.com/clarin-eric/standards/issues . Thanks in advance!
 
-(: Local Base URL :)
-declare variable $app:base as xs:string := "http://localhost:8889/exist/apps/clarin/";
-```
-9. **oXygen**. In order to synchronize eXist-db and the oXygen XML Editor, refer to the [documentation at the oXygen Website](http://oxygenxml.com/xml_editor/eXist_support.html) and/or the [documentation provided by eXist](http://exist-db.org/exist/apps/doc/oxygen). For the automatic setup of the eXist-oXygen connection, you are going to need the port number (8889), the user name ('admin') and your password.
-
-10. What's next? You can either take part in the development either by submitting fixes to, or extensions of, the existing format/standard information, by working in a separate branch or a fork, or you may submit issue reports at https://github.com/clarin-eric/standards/issues . Thanks in advance!
-
-    If you need to see how your updates work in the system, the easiest way is to open eXide and the "manage" dialog (or to use the Java client), delete the "clarin" collection from the database and then import it again (as described above) with your modifications. In cases where your modification is restricted to a single data file (standard or format), you can [delete and] add just that single file, in one of the clients, and you should see the effects after refreshing the view in your browser.
+    If you need to see how your updates work in the system, the easiest way is to open eXide and the "manage" dialog (or to use the Java client), delete the "clarin" collection from the database and then import it again (as described above) with your modifications. In cases where your modification is restricted to a single data file (standard or format), you can [delete and] add just that single file, in one of the clients, and you should see the effects after refreshing the view in your browser. You can also drag the changed file(s) from the "Project" view of oXygen into the corresponding folder opened via the database, if you have enabled it in Step 8 above.
