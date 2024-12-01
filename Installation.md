@@ -1,4 +1,4 @@
-**Last reviewed**: 23-Nov-2024
+**Last reviewed**: 01-Dec-2024
 
 > (*** See an error, omission, obsolete information below? Let us know by opening a [new issue report](https://github.com/clarin-eric/standards/issues/new?assignees=&labels=documentation%2C+wiki&title=Installation:%20issue%20found) with one click. Thanks! ***)
 
@@ -16,7 +16,12 @@ Please follow the instructions below in order to get the SIS running on your com
 
     Upon saving, you will be asked about whether it's OK with you that the `data/` directory is not empty. Just hit "OK" to move on and then wait for the splash screen that will update you on what is being installed.
 
-(NOTE: you may just go with the default port, 8080. The trouble with it is that it is default for many applications, and you might create a conflict. On the other hand, by not modifying the default port, you will avoid the small tinkering issue that the issues mentioned above provide workarounds for.)
+NOTE 1: you may just go with the default port, 8080. The trouble with it is that it is default for many applications, and you might create a conflict. On the other hand, by not modifying the default port, you will avoid the small tinkering issue that the issues mentioned above provide workarounds for.
+
+NOTE 2: above, the SSL port is also modified (instead of the default 8443, you can see 8444). We used to need that port for direct logins with the online instance, but have disabled that option. It might come back, though, so we still mention the SSL port in the installation notes.
+
+NOTE 3: a quick way to go about the installation is: (a) used the eXist-db installer to set the admin passwd, (b) modify the 
+`etc/jetty/jetty-http.xml` (and `jetty-ssl.xml`) files by hand, by changing the default values from 8080 to 8889 and from 8443 to 8444, respectively, and (3) by running `/bin/startup.sh` and waiting a bit while the database configures itself for the first time.
 
 3. In many cases, you will run eXist from a desktop shortcut (or Start menu) of your system. In some cases (e.g. under Ubuntu), it seems less troublesome to run it from the command line. In order to do that, execute:
 
