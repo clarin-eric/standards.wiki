@@ -2,6 +2,8 @@
 
 ''Please note that this very page reflects mostly the state of the system in 2014. Some changes since then have been reflected below, but proceed with caution.''
 
+''If you are here seeking hints for how to add centre recommendations to the SIS, please skip this one and review the individual, much more focussed, and regularly updated documents in this wiki.''
+
 = Introduction =
 
 [http://clarin.ids-mannheim.de/standards/ CLARIN Standard Guidance] is a website providing general information about standards used particularly in the areas of linguistics and computer linguistics. Since a lot of standards have been developed for various purposes by many different parties, such a portal is useful to give users guidance in choosing a standard suitable for their needs and to compare standards of similar purposes or topics.
