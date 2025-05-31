@@ -15,4 +15,4 @@ In order to see what formats are used in recommendations but missing from the `f
 ```
 (note the `id="fMissingFormat"` in the line above).
 
-If you don't feel like submitting a pull request with your suggested modifications, please consider using the [issues](https://github.com/clarin-eric/standards/issues) to signal bugs or suggest extensions.
+If you don't feel like submitting a pull request with your suggested modifications, please consider using the [issues](https://github.com/clarin-eric/standards/issues) to signal bugs or suggest extensions. Please be aware that we are a tiny workforce and while actual pull requests are usually processed within days (or immediately), prose suggestions for, e.g., format descriptions, need to be as complete as you would like to see them in a useful system. We are not able to process format recommendations submitted in prose.
