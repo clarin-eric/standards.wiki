@@ -1,4 +1,6 @@
-> (*** See an error, omission, obsolete information below? Let us know by opening a [new issue report](https://github.com/clarin-eric/standards/issues/new?assignees=&labels=documentation%2C+wiki&title=Detailed%20syntax:%20issue%20found) with one click. Thanks! ***)
+> (*** See an error, omission, obsolete information below? Let us know by opening a [new issue report](https://github.com/clarin-eric/standards/issues/new?assignees=&labels=documentation%2C+wiki&title=Detailed%20syntax%20(wiki):%20issue%20found) with one click. Thanks! ***)
+
+Time stamp: May 2025.
 
 This page provides more details on editing information elements in the SIS. 
 
@@ -69,7 +71,7 @@ Inline elements that can be used inside `<comment>` are:
 
 ## 6. Language tags
 It is possible to tag the `<info>` and `<comment>` elements with language tags, by means of the `xml:lang` attribute. So far, this has been used systematically when switching environments, in particular for Text+, which uses both German and English.
-As of April 2024, we have not yet had the occasion to test the effectiveness of language tags in recommendations of the individual CLARIN centres (CLARIN's official language is English and that has so far sufficed). But we're open to testing this -- just let us know, please, if a centre wants to do that (and especially if that fails!).
+As of May 2025, we have not yet had the occasion to test the effectiveness of language tags in recommendations of the individual CLARIN centres (CLARIN's official language is English and that has so far sufficed). But we're open to testing this -- just let us know, please, if a centre wants to do that (and especially if that fails!).
 
 ## 7. Whoddunit
 Each template contains now an element that has a serious effect on the centre information page: it switches off the warning that says, in red, "The recommendations have not been curated yet" and instead provides information on who may be contacted if something seems off. For now, let's just have a look at the documented fragment that is present in each template (before the template gets customised):
@@ -81,3 +83,25 @@ Each template contains now an element that has a serious effect on the centre in
             <reviewDate>0001-01-01</reviewDate>
         </respStmt>
 ```
+It is also possible to name more than one person responsible for the recommendations. They may simply be co-maintainers of the whole package, or they may be responsible for different areas. Please use the `<resp>` element to make that clear. What follows is an example showing the `<respStmt>` in the recommendations by IDS Mannheim:
+
+```xml
+      <respStmt>
+         <name>Harald Lüngen</name>
+         <resp>Text formats</resp>
+         <link>https://www.ids-mannheim.de/digspra/personal/luengen/</link>
+         <reviewDate>2023-07-24</reviewDate>
+      </respStmt>
+      <respStmt>
+         <name>Siegwalt Lindenfelser</name>
+         <resp>Audio visual formats</resp>
+         <link>https://www.ids-mannheim.de/prag/personal/lindenfelser/</link>
+         <reviewDate>2024-05-08</reviewDate>
+      </respStmt>
+```
+## 8. A piece of magic
+You may wonder about the fragment:
+```xml
+<lastUpdateCommitID>76e7d21871f644d0ea8b5b62811a493304d9cd18</lastUpdateCommitID>
+```
+-- this is something that is set by hand by the repository maintainers after major changes in the given recommendation document (not after typo fixes or the like), to point at the last significant commit.
