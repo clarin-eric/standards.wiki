@@ -19,11 +19,12 @@ Sometimes, the format that a centre recommends (or discourages, etc.) will not (
 The overall structure is as follows:
 
 * Header
-  * internal information (last update commit, ID)
-  * maintainer (curator) information (`<respStmt>`)
-  * centre information (`<centre>`)
-* Prose information about the given centre
-* Recommendation list
+  * internal information (last update commit, ID) [sect. 5.1]
+  * maintainer (curator) information (`<respStmt>`) [sect. 5.2]
+  * centre information (`<centre>`) [sect. 5.3]
+* Prose information about the given centre (`<info>`) [sect. 6]
+* Recommendation list (`<format>+`)  [sect. 7]
+  * Comments  [sect. 8]
 
 Below, we look at each part in order.
 
@@ -77,7 +78,12 @@ The following example from IDS recommendations illustrate several points that we
       </centre>
 ```
 Firstly, note that the content of the `@id` attribute at the top should be the same as the content of `<centreID>` (cf. section 5.1). Please allow us this little bit of redundancy. The `@deposition` attribute is quite relevant and tells the system whether the centre is a repository. It is set to "0" (or absent, which amounts to the same) mostly for centres which are not yet repositories or which for some reason temporarily stopped being repositories.
+* `<centreName>` should be clear. For the time being, SIS does not support multiple names.
+* `<registryLink>` uses stable handles to registry of the research infrastructures mentioned in the labels. NOTE that for reasons that have to do with the formal constraints that XML has to obey, the SIS-internal name of Text+ is "TextPlus".
+* `<nodeInfo>` has as many `<ri>` elements as is the number of research infrastructures that the given centre is part of.
+* `<ri>` identifies the research infrastructure and further qualifies the centre in terms of its status in that particular infrastructure. NOTE: for ease of processing, each status is a whitespace-delimited string. If it is supposed to contain spaces, they are replaced by underscores.
 
+NOTE: these values do not have to be remembered; they come from closed value lists that are suggested to you in the process of editing the document -- as long as you edit the recommendations in their place in the source tree and by means of an XML-aware editor.
 
 ## 6. Centre/repository information in prose (`<info>`)
 Use the element `<info>` for that. Note that that element may bear the `@xml:lang` attribute to indicate the language of the content. It is expected that, for example, Text+ centres are going to present at least some of their information in German (`xml:lang="de"`). Where the attribute is not present, its value is defaulted to "en" = English.
@@ -90,7 +96,13 @@ Inline elements that can be used inside `<p>` or `<li>` are:
 - `<formatRef>` for links (with the obligatory `@ref` attribute that takes unprefixed format IDs as values)
 - `<i>` for highlighted passages (cursive font)
 
-## 5. Comments on the individual recommendations
+## 6. Format recommendations
+The last child element of `<recommendation>`, namely `<formats>`, contains a sequence of `<format>` elements.
+These are exemplified in another document in this wiki: [[Inputhons#33-comments-on-the-individual-recommendations]] and also briefly in the following section.
+
+NOTE: the values for recommendation levels and for domains are provided by the XML editor (if you edit the cloned repository).
+
+## 7. Comments on the individual recommendations
 The role of the comments is either to provide more information or to provide finer granularity. The latter role is illustrated below:
 ```xml
       <format id="fWave">
