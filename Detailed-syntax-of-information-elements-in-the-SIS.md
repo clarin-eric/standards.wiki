@@ -1,8 +1,10 @@
 > (*** See an error, omission, obsolete information below? Let us know by opening a [new issue report](https://github.com/clarin-eric/standards/issues/new?assignees=&labels=documentation%2C+wiki&title=Detailed%20syntax%20(wiki):%20issue%20found) with one click. Thanks! ***)
 
-Time stamp: May 2025.
+Time stamp: 06-06-2025.
 
-This page provides details on editing information elements in the SIS. 
+Note on sustainability: this page started out as information on the `<info>` and `<comment>` elements, hence the title. While the scope of the page has broadened, we keep the title because it determines the external link to this document.
+
+# Detailed syntax of format recommendations in the SIS
 
 ## 1. The easy way
 First of all, if you choose to clone or fork the entire `standards` repository, editing XML information will be made easier thanks to the associated document grammars that provide some content completion or warn you about errors. That should work out of the box for any reasonably modern XML editor that recognises XML Schema and Schematron associations.
@@ -34,7 +36,7 @@ You may wonder about the fragment:
 ```xml
 <lastUpdateCommitID>76e7d21871f644d0ea8b5b62811a493304d9cd18</lastUpdateCommitID>
 ```
--- this is something that is set by hand by the repository maintainers after major changes in the given recommendation document (not after typo fixes or the like), to point at the last significant commit. In most cases, the curator does not need to worry about that.
+-- this is something that is set by hand by the SIS maintainers after major changes in the given recommendation document (not after typo fixes or the like), to point at the last significant commit. In most cases, the curator does not need to worry about that.
 
 The `<filter>` element is actually also an internal thing that nevertheless stands out and looks like the title of the entire document. Let it think that it is. There is a constraint defined on it that demands that the content of `<centreID>` is identical to the attribute `@id` of the `<centre>` element (see section 5.3).
 
@@ -48,7 +50,7 @@ Each template contains now an element that has a serious effect on the centre in
             <reviewDate>0001-01-01</reviewDate>
         </respStmt>
 ```
-It is also possible to name more than one person responsible for the recommendations. They may simply be co-maintainers of the whole package, or they may be responsible for different areas. Please use the `<resp>` element to make that clear. What follows is an example showing the `<respStmt>` in the recommendations by IDS Mannheim:
+It is also possible to name more than one person responsible for the recommendations. They may simply be co-maintainers of the whole package, or they may be responsible for different areas. Please use the `<resp>` element to make that clear. What follows is an example showing the `<respStmt>` elements in the recommendations by IDS Mannheim:
 
 ```xml
       <respStmt>
@@ -65,7 +67,7 @@ It is also possible to name more than one person responsible for the recommendat
       </respStmt>
 ```
 ### 5.3. Centre information (`<centre>`)
-The following example from IDS recommendations illustrate several points that we are going to look at in order. Luckily, it also illustrates two internal conventions that the person preparing the recommendations should better be aware of.
+The following example from IDS recommendations illustrate several points that we are going to look at in order. Luckily, it also illustrates two internal conventions that the person preparing the recommendations should be aware of.
 ```xml
       <centre id="IDS" deposition="1">
          <centreName>Leibniz-Institut für Deutsche Sprache</centreName>
@@ -77,11 +79,11 @@ The following example from IDS recommendations illustrate several points that we
          </nodeInfo>
       </centre>
 ```
-Firstly, note that the content of the `@id` attribute at the top should be the same as the content of `<centreID>` (cf. section 5.1). Please allow us this little bit of redundancy. The `@deposition` attribute is quite relevant and tells the system whether the centre is a repository. It is set to "0" (or absent, which amounts to the same) mostly for centres which are not yet repositories or which for some reason temporarily stopped being repositories.
+Firstly, note that the content of the `@id` attribute at the top should be the same as the content of `<centreID>` (cf. section 5.1). Please allow us this little bit of redundancy. The `@deposition` attribute is quite relevant and tells the system whether the centre is a repository ("service provider" is another term used in this context). The attribute is set to "0" (or absent, which amounts to the same) mostly for centres which are not yet repositories or which for some reason temporarily stopped being repositories.
 * `<centreName>` should be clear. For the time being, SIS does not support multiple names.
-* `<registryLink>` uses stable handles to registry of the research infrastructures mentioned in the labels. NOTE that for reasons that have to do with the formal constraints that XML has to obey, the SIS-internal name of Text+ is "TextPlus".
+* `<registryLink>` uses stable handles to registries of the research infrastructures mentioned in the labels. NOTE that for reasons that have to do with the formal constraints that XML has to obey, the SIS-internal name of Text+ is "TextPlus".
 * `<nodeInfo>` has as many `<ri>` elements as is the number of research infrastructures that the given centre is part of.
-* `<ri>` identifies the research infrastructure and further qualifies the centre in terms of its status in that particular infrastructure. NOTE: for ease of processing, each status is a whitespace-delimited string. If it is supposed to contain spaces, they are replaced by underscores.
+* `<ri>` identifies the research infrastructure and further qualifies the centre in terms of its status in that particular infrastructure. NOTE: for ease of processing, each status is a whitespace-delimited string. If it is supposed to contain spaces, they are replaced by underscores (hence `Lexical_Resources` above).
 
 NOTE: these values do not have to be remembered; they come from closed value lists that are suggested to you in the process of editing the document -- as long as you edit the recommendations in their place in the source tree and by means of an XML-aware editor.
 
@@ -93,7 +95,7 @@ The syntax of `<info>` is a mix of `<p>` (paragraph), `<ul>` (unordered list), a
 Inline elements that can be used inside `<p>` or `<li>` are:
 - `<a>` for links (with the obligatory `@href` attribute)
 - `<code>` for quoted code or labels, etc. (monotype font)
-- `<formatRef>` for links (with the obligatory `@ref` attribute that takes unprefixed format IDs as values)
+- `<formatRef>` for links (with the obligatory `@ref` attribute that takes format IDs as values)
 - `<i>` for highlighted passages (cursive font)
 
 ## 6. Format recommendations
@@ -140,7 +142,7 @@ They can also reference other formats:
 Inline elements that can be used inside `<comment>` are:
 - `<a>` for links (with the obligatory `@href` attribute)
 - `<code>` for quoted code or labels, etc. (monotype font)
-- `<formatRef>` for links (with the obligatory `@ref` attribute that takes unprefixed format IDs as values)
+- `<formatRef>` for links (with the obligatory `@ref` attribute that takes format IDs as values)
 - `<i>` for highlighted passages (cursive font)
 
 ## 6. Language tags
