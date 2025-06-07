@@ -1,6 +1,6 @@
 "Inputhon" is our super-fancy name for a type of a hackathon where the persons responsible for a centre's recommendations for data deposition formats meet for (say) an hour in order to prepare or update their centre's content for the [SIS](https://standards.clarin.eu/sis/).
 
-**Please note**: the content of this document is still being formed. As of May 2024, several inputhons have been held at several CLARIN centres, and we will be very grateful for feedback, including PRs made against this wiki, or simply [a new github issue](https://github.com/clarin-eric/standards/issues/new?assignees=&labels=documentation%2C+inputhon%2C+wiki&title=Inputhon%20documentation) to let us know what in the below guidelines needs improving.
+**Please note**: By June 2025, several inputhons have been held at several CLARIN centres -- the number can be gauged from the [SIS list of centres](https://standards.clarin.eu/sis/views/list-centres.xq), in the header of the last column, for "curated recommendations". We have received (little) feedback and will be grateful for more, in the form of, e.g., [a new github issue](https://github.com/clarin-eric/standards/issues/new?assignees=&labels=documentation%2C+inputhon%2C+wiki&title=Inputhon%20documentation), to let us know what in the below guidelines needs improving.
 
 ## 0. TL;DR
 The goal is to (ideally) end the event with a submission of a pull request against one of the files in https://github.com/clarin-eric/standards/tree/formats/SIS/clarin/data/recommendations (note that it's not the master branch). 
