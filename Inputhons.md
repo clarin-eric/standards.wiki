@@ -68,13 +68,13 @@ In other words, you'd be going in a loop, where the number of iterations would b
 
 If you take the path of editing the (forked) source with an XML editor, you will be able to use the benefit of XML Schema and Schematron -- both are used to constrain the XML you're going to produce, often providing suggestions on the valid values and structures. You will then also be able to use the template provided in each empty recommendations document.
 
-Once you are done with creating/editing the recommendation file of your centre, please create a pull request to the [format](https://github.com/clarin-eric/standards/tree/formats) branch. See: [Creating a pull request from a fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork)
+Once you are done with creating/editing the recommendation file of your centre, please create a pull request against the [format](https://github.com/clarin-eric/standards/tree/formats) branch. (See: [Creating a pull request from a fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork).)
 
 ### 3.2. Finding out about format IDs
 In the examples provided in the section that follows, you can see that we reference formats in two places: one is the `@id` attribute of the `<format>` element, and another, optional, is the `@ref` attribute of `<formatRef>`.
 
 A format ID is made up of an `f` followed by a mnemonic identifier, hence, e.g. `fWave` or `fPlainText`. You can copy the SIS IDs from the [page listing formats](https://clarin.ids-mannheim.de/standards/views/list-formats.xq), by clicking on the button next to the format name. 
-Sometimes, the format that a centre recommends (or discourages, etc.) will not (yet) be separately described by the SIS. A list of such formats, not having their own information pages but nevertheless mentioned by recommendations, is to be found in our Sanity Checker, at the top (in the "List of missing formats by ID").
+Sometimes, the format that a centre recommends (or discourages, etc.) will not (yet) be separately described by the SIS. A list of such formats, not having their own information pages but nevertheless mentioned by recommendations, is to be found in our [Sanity Checker](https://clarin.ids-mannheim.de/standards/views/sanity-check.xq#missing), at the top (in the "List of missing formats by ID").
 
 If you don't see your chosen format in that list, please make the ID up and let us know about that.
 
@@ -141,7 +141,7 @@ The SIS is set up in such a way that you _shouldn't_ need to maintain two instan
 
 ### Pointing to the data in the SIS
 
-You can simply point your users to your centre's data by using a direct link. For the IDS, you would use https://clarin.ids-mannheim.de/standards/views/view-centre.xq?id=IDS (or the aliased https://standards.clarin.eu/sis/views/view-centre.xq?id=IDS ). Consult the [list of centres](https://clarin.ids-mannheim.de/standards/views/list-centres.xq) to find out what the ID of yours is.
+You can simply point your users to your centre's data by using a direct link. For the IDS, you would use  https://standards.clarin.eu/sis/views/view-centre.xq?id=IDS. Consult the [list of centres](https://clarin.ids-mannheim.de/standards/views/list-centres.xq) to find out what the ID of yours is.
 
 ### Using the data input into SIS to populate the centre's local pages
 You can also retrieve your data via the REST API offered by the SIS. Again, for IDS, you would use, e.g. ``curl 'https://clarin.ids-mannheim.de/standards/rest/views/recommended-formats-with-search.xq?centre=IDS&export=yes'`` -- have a look at the [API documentation](https://clarin.ids-mannheim.de/standards/views/api.xq) to see what parameters are possible, etc.
