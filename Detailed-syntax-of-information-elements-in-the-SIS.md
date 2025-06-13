@@ -80,7 +80,7 @@ The following example from IDS recommendations illustrate several points that we
       </centre>
 ```
 Firstly, note that the content of the `@id` attribute at the top should be the same as the content of `<centreID>` (cf. section 5.1). Please allow us this little bit of redundancy. The `@deposition` attribute is quite relevant and tells the system whether the centre is a repository ("service provider" is another term used in this context). The attribute is set to "0" (or absent, which amounts to the same) mostly for centres which are not yet repositories or which for some reason temporarily stopped being repositories.
-* `<centreName>` should be clear. For the time being, SIS does not support multiple names.
+* `<centreName>` should be clear. For the time being, in version 2.9.0, the SIS only partially supports multiple centre names: the element can be iterated, and the optional attributes `@xml:lang` and '@ri' can be used to make the display of the name conditional, in the future. There is, for the time being, no fancy visualisation encoded for that.
 * `<registryLink>` uses stable handles to registries of the research infrastructures mentioned in the labels. NOTE that for reasons that have to do with the formal constraints that XML has to obey, the SIS-internal name of Text+ is "TextPlus".
 * `<nodeInfo>` has as many `<ri>` elements as is the number of research infrastructures that the given centre is part of.
 * `<ri>` identifies the research infrastructure and further qualifies the centre in terms of its status in that particular infrastructure. NOTE: for ease of processing, each status is a whitespace-delimited string. If it is supposed to contain spaces, they are replaced by underscores (hence `Lexical_Resources` above).
@@ -97,6 +97,7 @@ Inline elements that can be used inside `<p>` or `<li>` are:
 - `<code>` for quoted code or labels, etc. (monotype font)
 - `<formatRef>` for links (with the obligatory `@ref` attribute that takes format IDs as values)
 - `<i>` for highlighted passages (cursive font)
+- `<h3>` and `<h4>` elements, meant for headings, as in HTML; higher-level headings (for the title and basic sections) are hard-coded and apply above the level of the editable the "Info" section.
 
 ## 6. Format recommendations
 The last child element of `<recommendation>`, namely `<formats>`, contains a sequence of `<format>` elements.
