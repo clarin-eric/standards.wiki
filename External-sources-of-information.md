@@ -21,3 +21,5 @@ In various SIS- (and SIC-)related activities, we see references to useful resour
   * later, they switched to something they describe as the CLARIN K-centre "which works on data formats for language resources." CORLI (Wouldn't it be nice to get in touch with them?) https://corli.huma-num.fr/fr/kcentre/
 
 * DANS has a lot of useful format-related information
+
+* https://towardsdatascience.com/guide-to-file-formats-for-machine-learning-columnar-training-inferencing-and-the-feature-store-2e0c3d18d4f9
