@@ -26,7 +26,9 @@ In various SIS- (and SIC-)related activities, we see references to useful resour
 
 3D formats:
 * [Making 3D Scholarly Editions Reusable: A step-by-step guide for depositing FAIR 3DSEs](https://zenodo.org/records/16779822/preview/Making%203D%20Scholarly%20Editions%20Reusable%20-%20V2.0.pdf?include_deleted=0#%5B%7B%22num%22%3A252%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C54.48%2C565.2%2C0%5D), https://doi.org/10.5281/zenodo.15013859
-* [Archeology Data Service](https://archaeologydataservice.ac.uk/help-guidance/guides-to-good-practice/data-analysis-and-visualisation/3d-models/creating-3d-data/file-formats/)
+* Archeology Data Service
+  * https://archaeologydataservice.ac.uk/help-guidance/guides-to-good-practice/data-analysis-and-visualisation/3d-models/creating-3d-data/file-formats/
+  * https://archaeologydataservice.ac.uk/help-guidance/instructions-for-depositors/files-and-metadata/
 * [Shaping the World of 3D: Towards a roadmap for increased reusability of 3D cultural heritage datasets](https://zenodo.org/records/10200379/preview/4CH_workshop_shapingtheworldof3d_20240222.pdf?include_deleted=0#%5B%7B%22num%22%3A158%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C54.48%2C496.56%2C0%5D)
 * (large) [Study on quality in 3D digitisation of tangible cultural heritage
 Mapping parameters, formats, standards, benchmarks, methodologies, and guidelines : final study report](https://op.europa.eu/flexpaper/common/split_document.jsp?doc=dc1c4098-b551-11ec-b6f4-01aa75ed71a1.en.PDF.pdf&userId=&systemId=Portal2012&documentId=dc1c4098-b551-11ec-b6f4-01aa75ed71a1&documentTitle=Study+on+quality+in+3D+digitisation+of+tangible+cultural+heritage&documentPublishingDate=&localeDirectory=%2Fflexpaper%2Flocale%2F&localeChain=en_US&fitWidth=true&documentLanguage=en&share=)
