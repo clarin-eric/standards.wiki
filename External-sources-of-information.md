@@ -5,11 +5,12 @@ In various SIS- (and SIC-)related activities, we see references to useful resour
   * Library of Congress
   * PRONOM
   * Wikidata
-  * 
+  * Babelnet
+  * Fairsharing.org
 
 * Targets for extDoc:
-  * Wikipedia
-  * Format wiki
+  * Wikipedia, e.g. https://en.wikipedia.org/wiki/Moving_Picture_Experts_Group
+  * Format wiki e.g. http://fileformats.archiveteam.org/wiki/MPEG-4 (note the prefix...)
 
 * Re3data -- for a peek at the data domains they recognize (we are more specialised)
 
