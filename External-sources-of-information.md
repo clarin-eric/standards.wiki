@@ -33,5 +33,16 @@ In various SIS- (and SIC-)related activities, we see references to useful resour
 * [Shaping the World of 3D: Towards a roadmap for increased reusability of 3D cultural heritage datasets](https://zenodo.org/records/10200379/preview/4CH_workshop_shapingtheworldof3d_20240222.pdf?include_deleted=0#%5B%7B%22num%22%3A158%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C54.48%2C496.56%2C0%5D)
 * (large) [Study on quality in 3D digitisation of tangible cultural heritage
 Mapping parameters, formats, standards, benchmarks, methodologies, and guidelines : final study report](https://op.europa.eu/flexpaper/common/split_document.jsp?doc=dc1c4098-b551-11ec-b6f4-01aa75ed71a1.en.PDF.pdf&userId=&systemId=Portal2012&documentId=dc1c4098-b551-11ec-b6f4-01aa75ed71a1&documentTitle=Study+on+quality+in+3D+digitisation+of+tangible+cultural+heritage&documentPublishingDate=&localeDirectory=%2Fflexpaper%2Flocale%2F&localeChain=en_US&fitWidth=true&documentLanguage=en&share=)
-* 
+
+From [#361](https://github.com/clarin-eric/standards/issues/361):
+> Exploring a further hint from Sasa, I got to several perma links and stopped, because there's more, but I don't have a clear idea of how to use them in the SIS:
+
+* https://op.europa.eu/s/z1au
+* https://op.europa.eu/s/z1av
+* https://op.europa.eu/s/z1aw
+* https://op.europa.eu/s/z1ax (concept scheme for "file type", this one is comprehensive, but, again: how can we utilize it?)
+* This is the overall query I used: https://op.europa.eu/en/web/eu-vocabularies/search-results?p_p_id=eu_europa_publications_portlet_search_result_summary_SearchResultSummaryPortlet_INSTANCE_XrSAFTsHKi9q&p_p_lifecycle=1&p_p_state=normal&p_p_mode=view&queryText=file%20format&facet.collection=EUVoc&sortBy=RELEVANCE-DESC&SEARCH_TYPE=SIMPLE&QUERY_ID=363446074&&resultsPerPage=50
+
+
+ 
 
