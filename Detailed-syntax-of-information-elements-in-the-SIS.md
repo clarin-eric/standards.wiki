@@ -1,6 +1,6 @@
 > (*** See an error, omission, obsolete information below? Let us know by opening a [new issue report](https://github.com/clarin-eric/standards/issues/new?assignees=&labels=documentation%2C+wiki&title=Detailed%20syntax%20(wiki):%20issue%20found) with one click. Thanks! ***)
 
-Time stamp: 06-06-2025.
+Time stamp: 05-11-2025.
 
 Note on sustainability: this page started out as information on the `<info>` and `<comment>` elements, hence the title. While the scope of the page has broadened, we keep the title because it determines the external link to this document.
 
@@ -90,14 +90,15 @@ NOTE: these values do not have to be remembered; they come from closed value lis
 ## 6. Centre/repository information in prose (`<info>`)
 Use the element `<info>` for that. Note that that element may bear the `@xml:lang` attribute to indicate the language of the content. It is expected that, for example, Text+ centres are going to present at least some of their information in German (`xml:lang="de"`). Where the attribute is not present, its value is defaulted to "en" = English.
 
-The syntax of `<info>` is a mix of `<p>` (paragraph), `<ul>` (unordered list), and `<ol>` (ordered list). The latter two contain one or more `<li>` elements that are basically equivalent to paragraphs.
+The syntax of `<info>` is a mix of potential header elements with `<p>` (paragraph), `<ul>` (unordered list), and `<ol>` (ordered list). The latter two contain one or more `<li>` elements that are basically equivalent to paragraphs.
 
 Inline elements that can be used inside `<p>` or `<li>` are:
 - `<a>` for links (with the obligatory `@href` attribute)
 - `<code>` for quoted code or labels, etc. (monotype font)
 - `<formatRef>` for links (with the obligatory `@ref` attribute that takes format IDs as values)
 - `<i>` for highlighted passages (cursive font)
-- `<h3>` and `<h4>` elements, meant for headings, as in HTML; higher-level headings (for the title and basic sections) are hard-coded and apply above the level of the editable "Info" section.
+
+The `<h3>` and `<h4>` elements are meant for headings, as in HTML; higher-level headings (for the title and basic sections) are hard-coded and apply above the level of the editable "Info" section.
 
 ## 6. Format recommendations
 The last child element of `<recommendation>`, namely `<formats>`, contains a sequence of `<format>` elements.
