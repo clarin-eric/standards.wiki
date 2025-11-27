@@ -2,9 +2,32 @@ The SIS does not pretend to becoming an encyclopaedia of formats -- there are al
 
 Format description files reside in `clarin/data/formats/`.
 
-## Syntax of format descriptions
-
+## Overall structure of format descriptions
 A format description file is contained within a `<format>` element, and the first thing is to set the ID of the format, which has to be unique (as a schema-aware XML editor will immediately let you know, especially if you begin creating your new format description by using another as your template).
+
+The overall internal structure of the `<format/>` element is as follows:
+
+* naming section: `<titleStmt>`
+* keyword section: `<keyword>`
+* external references: `<extId>` and `<extDoc>`
+* (mostly) prose information: `<info>`
+* standards references: `<relation>`
+* format-related labels: `<mimeType>` and `<fileExt>`
+* formal family anchoring: `<formatFamily>`
+
+This is how the information in this document is organised, starting with the envelope, i.e. the `<extId>` element.
+
+## Top level: `@id`
+
+## Naming section: `<titleStmt>`
+## Keyword section: `<keyword>`
+## External references: `<extId>` and `<extDoc>`
+## (Mostly) prose information: `<info>`
+## Standards references: `<relation>`
+## Format-related labels: `<mimeType>` and `<fileExt>`
+## Formal family anchoring: `<formatFamily>`
+
+
 
 
 ```xml
