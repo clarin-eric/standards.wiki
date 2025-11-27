@@ -3,7 +3,7 @@ The SIS does not pretend to becoming an encyclopaedia of formats -- there are al
 Format description files reside in `clarin/data/formats/`.
 
 ## Overall structure of format descriptions
-A format description file is contained within a `<format>` element, and the first thing is to set the ID of the format, which has to be unique (as a schema-aware XML editor will immediately let you know, especially if you begin creating your new format description by using another as your template).
+A format description file is contained within a `<format>` element, and the first thing is to set the ID of the format, which has to be unique -- as a schema-aware XML editor will immediately let you know, especially if you begin creating your new format description by using another as your template. In fact, starting a new format by selecting a description of a similar one and "saving as..." is the recommended way to go -- this way, you keep all the infrastructural extras and at least some of the keywords in.
 
 The overall internal structure of the `<format/>` element is as follows:
 
@@ -18,8 +18,22 @@ The overall internal structure of the `<format/>` element is as follows:
 This is how the information in this document is organised, starting with the envelope, i.e. the `<extId>` element.
 
 ## Top level: `@id`
+The Schematron check for the uniqueness of `@id` works on the contents of the disk, so it will only go away when the file is saved after a modification.
+
+There is no strict identity between the ID and the file name on the one hand, and the abbreviated name on the other. However, there is a strong preference to keep the ID identical to the file name, and very similar to the `abbrev`iated name (a notorious counterexample to the latter is fTextPlain vs. "PlainText"; but is that really a counterexample?).
+
+Do not worry about the vestigious `@display` attribute; it is currently not supported and just dangles there.
 
 ## Naming section: `<titleStmt>`
+
+`<title>` can be a fairly precise long name for the format.
+
+`<abbrev>` has two main roles: it is used for table-based display, where we mind the length of the text field (to an extent), and it may also be used as an identifier of a node in the formal format family. For example, "XML" is the root of an entire subtree (or subgraph) of the formal family tree (see below), and that's only possible because the file [fXML.xml](https://standards.clarin.eu/sis/views/view-format.xq?id=fXML) has `<abbrev>XML</abbrev>`. In other words, it's a relatively sensitive element.
+
+<img width="436" height="275" alt="image" src="https://github.com/user-attachments/assets/ef36c302-cd0a-4bdb-8018-aa380096920d" />
+
+
+
 ## Keyword section: `<keyword>`
 ## External references: `<extId>` and `<extDoc>`
 ## (Mostly) prose information: `<info>`
