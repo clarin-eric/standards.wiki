@@ -13,6 +13,7 @@ The overall internal structure of the `<format/>` element is as follows:
 * (mostly) prose information: `<info>`
 * standards references: `<relation>`
 * format-related labels: `<mimeType>` and `<fileExt>`
+* schema location: `<schemaLoc/>`
 * formal family anchoring: `<formatFamily>`
 
 This is how the information in this document is organised, starting with the envelope, i.e. the `<extId>` element.
@@ -101,19 +102,40 @@ One piece of information that may happen to be present in a file that is "saved 
 ### Internal syntax of `<info>`
 The outer element is expected to begin as `  <info type="description" ...`, although the `@type` attribute doesn't play any role at the moment -- it is a vestige of the model for the description of standards (as opposed to formats).
 
-What comes afterwards is a sequence of `<p>` and `<ul>` elements, and do not expect any kind of sophistication there, such as nested lists of paragraphs as list items.
+What comes afterwards is a sequence of `<p>`, `<ul>` and `<ol>` elements, and do not expect any kind of sophistication there, such as nested lists. Interestingly, you should be able to use paragraphs inside list items. As usual: let us know if you're missing something here (or, better yet: submit a PR...).
 
+Inside the above-mentioned block elements, the following are possible: `<a>` for hyperlinks, `<i>` for italics, `<code>` for monotype. What should also be possible is [formatRef](https://github.com/clarin-eric/standards/issues/461), so please see the linked issue for whether it's gotten handled by the time you read this. Otherwise, use the following to reference other formats: 
+
+```xml
+<a href="../views/view-format.xq?id=fEXB">EXMARaLDA</a>
+```
+
+(All of those above are going to get turned into `<formatRef ref="fEXB"/>` one day...)
 
 ## Standards references: `<relation>`
+
+This piece awaits the update and development of the Watchtower part of the SIS. Would you like to participate in that?
 
 ```xml
   <relation target="SpecXML" type="isDefinedBy"/>
 ```
 
 ## Format-related labels: `<mimeType>` and `<fileExt>`
+
+In both cases, where several possible options exist, use the `@recommended` attribute to select those recommended, e.g. from the point of view the Switchboard.
+
+```xml
+ <mimeType>application/xml</mimeType>
+  <fileExt>.xml</fileExt>
+```
+
+## Schema location: `<schemaLoc/>`
+
+This is for formats with a specific schema available publicly on the net. The `@type` attribute specifies the kind of schema.
+
 ## Formal family anchoring: `<formatFamily>`
 
-
+Please treat this element as largely of internal use, for now. This area should be a target of a subproject.
 
 
 
