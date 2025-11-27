@@ -18,9 +18,9 @@ The overall internal structure of the `<format/>` element is as follows:
 This is how the information in this document is organised, starting with the envelope, i.e. the `<extId>` element.
 
 ## Top level: `@id`
-The Schematron check for the uniqueness of `@id` works on the contents of the disk, so it will only go away when the file is saved after a modification.
+The Schematron check for the uniqueness of `@id` works on the contents of the disk, so it will only go away when the file is saved after a modification. Also, the ID has to begin with the character 'f'.
 
-There is no strict identity between the ID and the file name on the one hand, and the abbreviated name on the other. However, there is a strong preference to keep the ID identical to the file name, and very similar to the `abbrev`iated name (a notorious counterexample to the latter is fTextPlain vs. "PlainText"; but is that really a counterexample?).
+There is no strict identity between the ID and the file name on the one hand, and the abbreviated name on the other. However, there is a strong preference to keep the ID identical to the file name, and very similar to the `abbrev`iated name (minus the leading 'f', of course; a notorious counterexample to the latter is fTextPlain vs. "PlainText"; but is that really a counterexample?).
 
 Do not worry about the vestigious `@display` attribute; it is currently not supported and just dangles there.
 
@@ -42,7 +42,7 @@ Do not worry about the vestigious `@display` attribute; it is currently not supp
 <img width="436" height="275" alt="image" src="https://github.com/user-attachments/assets/ef36c302-cd0a-4bdb-8018-aa380096920d" />
 
 ## Keyword section: `<keyword>`
-
+This is how we would like to ensure a measure of useful cross-format navigation, but the untyped version of this element still await some kind of effort that targets unification/coherence.
 
 ```xml
 
@@ -50,7 +50,7 @@ Do not worry about the vestigious `@display` attribute; it is currently not supp
 
 ```
 
-Keywords have not yet been heavily constrained. They can be both free, as above, and constrained, as in
+Keywords can be free, as above, and constrained, as in the following fragment, where for the "gdfr" types, the choice is predetermined and auto-completed:
 
 ```xml
 
@@ -69,33 +69,51 @@ GDFR-constrained keywords await a dedicated project. Please let us know if you f
 Keywords make up the cloud on the [home page](https://standards.clarin.eu/sis/index.xq).
 
 ## External references: `<extId>` and `<extDoc>`
-## (Mostly) prose information: `<info>`
-## Standards references: `<relation>`
-## Format-related labels: `<mimeType>` and `<fileExt>`
-## Formal family anchoring: `<formatFamily>`
 
+`<extDoc>` ("external documentation") is just a way to provide a uniform link to Wikipedia (enwiki) or to the "[format wiki](http://fileformats.archiveteam.org/wiki/Main_Page)".
 
-
-
-
-
-
+`<extId>` ("external ID") is a way to provide a measure of authoritative control, by anchoring the given format in well-known external collections.
 
 ```xml
-
   <extId type="LOC">fdd000075</extId>
   <extId type="PRONOM">fmt/101</extId>
   <extId type="Wikidata">Q2115</extId>
 ```
 
+There is an optional attribute `@label` there, which may be used to increase the granularity of the external references, by e.g. explicitly stating which version the given external ID refers to, if the info file describes a format with several variants.
 ```xml
-
-  <extId type="LOC" label="v. 1.2">fdd000247</extId>
-  <extId type="PRONOM" label="v. 1.2">fmt/291</extId>
-  <extId type="PRONOM" label="v. 1.3">fmt/1756</extId>
-  <extId type="Wikidata" label="v. 1.2">Q27203601</extId>
-  <extId type="Wikidata" label="v. 1.3">Q114074169</extId>
+  <extId type="LOC" label="v.1.2">fdd000247</extId>
+  <extId type="PRONOM" label="v.1.2">fmt/291</extId>
+  <extId type="PRONOM" label="v.1.3">fmt/1756</extId>
+  <extId type="Wikidata" label="v.1.2">Q27203601</extId>
+  <extId type="Wikidata" label="v.1.3">Q114074169</extId>
 ```
+
+## (Mostly) prose information: `<info>`
+
+### `@umbrella`
+One piece of information that may happen to be present in a file that is "saved as..." for the purpose of creating a new format info file is the `@umbrella` attribute that indicates whether or not the format described by the info file is an 'umbrella format' or not. It makes sense to disregard this attribute in most cases (so, when you open, e.g., fXML.xml in order to "save as..", please delete that attribute). For the sake of completeness, here is the stock message that one can see displayed at the top of umbrella formats:
+
+> ... is considered an umbrella format, which means that it is impossible to create a meaningful recommendation for or against using it, because in the context of research data, it is actually shorthand for many, sometimes drastically differing formats. Centres are advised to discern between the various subformats that are grouped under the general umbrella of this one, for the purpose of creating recommendations.
+
+> Umbrella formats do not appear in the list of [popular formats](https://standards.clarin.eu/sis/views/list-popular-formats.xq) (unconditionally) and are indicated as out-of-place (improperly used) in the recommendations – unless they are qualified by a comment.
+
+### Internal syntax of `<info>`
+The outer element is expected to begin as `  <info type="description" ...`, although the `@type` attribute doesn't play any role at the moment -- it is a vestige of the model for the description of standards (as opposed to formats).
+
+What comes afterwards is a sequence of `<p>` and `<ul>` elements, and do not expect any kind of sophistication there, such as nested lists of paragraphs as list items.
+
+
+## Standards references: `<relation>`
+
+```xml
+  <relation target="SpecXML" type="isDefinedBy"/>
+```
+
+## Format-related labels: `<mimeType>` and `<fileExt>`
+## Formal family anchoring: `<formatFamily>`
+
+
 
 
 
