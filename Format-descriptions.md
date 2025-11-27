@@ -26,24 +26,6 @@ Do not worry about the vestigious `@display` attribute; it is currently not supp
 
 ## Naming section: `<titleStmt>`
 
-`<title>` can be a fairly precise long name for the format.
-
-`<abbrev>` has two main roles: it is used for table-based display, where we mind the length of the text field (to an extent), and it may also be used as an identifier of a node in the formal format family. For example, "XML" is the root of an entire subtree (or subgraph) of the formal family tree (see below), and that's only possible because the file [fXML.xml](https://standards.clarin.eu/sis/views/view-format.xq?id=fXML) has `<abbrev>XML</abbrev>`. In other words, it's a relatively sensitive element.
-
-<img width="436" height="275" alt="image" src="https://github.com/user-attachments/assets/ef36c302-cd0a-4bdb-8018-aa380096920d" />
-
-
-
-## Keyword section: `<keyword>`
-## External references: `<extId>` and `<extDoc>`
-## (Mostly) prose information: `<info>`
-## Standards references: `<relation>`
-## Format-related labels: `<mimeType>` and `<fileExt>`
-## Formal family anchoring: `<formatFamily>`
-
-
-
-
 ```xml
 
   <titleStmt>
@@ -53,7 +35,14 @@ Do not worry about the vestigious `@display` attribute; it is currently not supp
 
 ```
 
-Is there a perfect match between the abbr and the ID? Is there a match between the ID and the file name?
+`<title>` can be a fairly precise long name for the format.
+
+`<abbrev>` has two main roles: it is used for table-based display, where we mind the length of the text field (to an extent), and it may also be used as an identifier of a node in the formal format family. For example, "XML" is the root of an entire subtree (or subgraph) of the formal family tree (see below), and that's only possible because the file [fXML.xml](https://standards.clarin.eu/sis/views/view-format.xq?id=fXML) has `<abbrev>XML</abbrev>`. In other words, it's a relatively sensitive element.
+
+<img width="436" height="275" alt="image" src="https://github.com/user-attachments/assets/ef36c302-cd0a-4bdb-8018-aa380096920d" />
+
+## Keyword section: `<keyword>`
+
 
 ```xml
 
@@ -73,7 +62,24 @@ Keywords have not yet been heavily constrained. They can be both free, as above,
   <keyword type="gdfr">role:family</keyword>
 ```
 
-Link to GDFR, mirror to our vault.
+The constraint layer is based on GDFR (Global Digital Format Registry) recommendations, or rather a pertinent subset of them, extracted from GDFR Classification v. 1.0.5, mirrored in our [vault](https://github.com/clarin-eric/standards/tree/master/docs/vault). 
+
+GDFR-constrained keywords await a dedicated project. Please let us know if you feel like participating in it.
+
+Keywords make up the cloud on the [home page](https://standards.clarin.eu/sis/index.xq).
+
+## External references: `<extId>` and `<extDoc>`
+## (Mostly) prose information: `<info>`
+## Standards references: `<relation>`
+## Format-related labels: `<mimeType>` and `<fileExt>`
+## Formal family anchoring: `<formatFamily>`
+
+
+
+
+
+
+
 
 ```xml
 
