@@ -67,6 +67,12 @@ The constraint layer is based on GDFR (Global Digital Format Registry) recommend
 
 GDFR-constrained keywords await a dedicated project. Please let us know if you feel like participating in it.
 
+Another value used for the `@type` attribute is "SSO", standing for "Standards-Setting Organisation". Hence, for example:
+
+```xml
+  <keyword type="SSO">ISO</keyword>
+```
+
 Keywords make up the cloud on the [home page](https://standards.clarin.eu/sis/index.xq).
 
 ## External references: `<extId>` and `<extDoc>`
