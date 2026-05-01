@@ -34,6 +34,13 @@ In various SIS- (and SIC-)related activities, we see references to useful resour
 * (large) [Study on quality in 3D digitisation of tangible cultural heritage
 Mapping parameters, formats, standards, benchmarks, methodologies, and guidelines : final study report](https://op.europa.eu/flexpaper/common/split_document.jsp?doc=dc1c4098-b551-11ec-b6f4-01aa75ed71a1.en.PDF.pdf&userId=&systemId=Portal2012&documentId=dc1c4098-b551-11ec-b6f4-01aa75ed71a1&documentTitle=Study+on+quality+in+3D+digitisation+of+tangible+cultural+heritage&documentPublishingDate=&localeDirectory=%2Fflexpaper%2Flocale%2F&localeChain=en_US&fitWidth=true&documentLanguage=en&share=)
 
+German-language information:
+* https://forschungsdaten.info/fdm-allgemein/veroeffentlichen-und-archivieren/dateiformate ("forschungsdaten.info ist die zentrale Informationsplattform zum Forschungsdatenmanagement (FDM) im deutschsprachigen Raum.") -- this page is only a fraction of a very comprehensive site on RDM
+* https://unlimited.ethz.ch/spaces/DD/pages/194127898/Archivtaugliche+Dateiformate#ArchivtauglicheDateiformate-pdfa3 (fragment from ETH Zurich Research Data Management and Digital Curation service; a useful table with subdivisions and explanations)
+* http://lzv.nrw/dateiformate/ (Nice but moderately informative; links lead to PRONOM)
+
+
+
 From [#361](https://github.com/clarin-eric/standards/issues/361):
 > Exploring a further hint from Sasa, I got to several perma links and stopped, because there's more, but I don't have a clear idea of how to use them in the SIS:
 
@@ -42,7 +49,3 @@ From [#361](https://github.com/clarin-eric/standards/issues/361):
 * https://op.europa.eu/s/z1aw
 * https://op.europa.eu/s/z1ax (concept scheme for "file type", this one is comprehensive, but, again: how can we utilize it?)
 * This is the overall query I used: https://op.europa.eu/en/web/eu-vocabularies/search-results?p_p_id=eu_europa_publications_portlet_search_result_summary_SearchResultSummaryPortlet_INSTANCE_XrSAFTsHKi9q&p_p_lifecycle=1&p_p_state=normal&p_p_mode=view&queryText=file%20format&facet.collection=EUVoc&sortBy=RELEVANCE-DESC&SEARCH_TYPE=SIMPLE&QUERY_ID=363446074&&resultsPerPage=50
-
-
- 
-
