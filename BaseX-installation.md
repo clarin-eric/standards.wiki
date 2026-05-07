@@ -12,7 +12,7 @@ Basex installation steps
 
 1. Download basex zip and the dev-bx branch of the SIS
 
-2. (optional) change the port for basexin the following file: (**assumption**: you've extracted the zip into your /opt directory)
+2. (optional) change the port for basexin the following file: (**assumption**: you've extracted the zip into your /opt directory and added a subdirectory for the version)
 
 > 	/opt/basex/basex117/webapp/WEB-INF/jetty.xml
 > 	Default port: 8080
