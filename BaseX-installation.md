@@ -4,22 +4,31 @@ Time stamp: 07-05-2026.
 
 # Installation instructions for the BaseX development branch
 
-**Audience**: For now, the status of this document is: only for the curious. We are going to retire the eXist line in 2026 at the latest, though.
+**Audience**: For now, the status of this document is: for those who would like to test their contributions to the CLARIN Standards Information System locally. The BaseX development line is most probably going to become the default for the SIS production instance in the course of 2026.
 
 **Credits** for the documentation and coding effort: Eliza Margaretha
 
-Basex installation steps
+**Basex installation steps**
 
-1. Download basex zip and the main branch of the SIS
+1. Download the [BaseX zip package](https://basex.org/download/) and the [main branch of the SIS](https://github.com/clarin-eric/standards/tree/main)
 
-2. (optional) change the port for basex in the following file: (**assumption**: you've extracted the zip into your `/opt` directory and added a subdirectory for the version)
+2. (optional) change the port for basex in the following file: 
+
+    * **assumption**: you've extracted the zip into your `/opt` directory and added a subdirectory for the version
 
 > 	/opt/basex/basex117/webapp/WEB-INF/jetty.xml
 > 	Default port: 8080
 
-3. Make a symlink of main to the basex directory `webapp/clarin`
+In what follows `{BaseXdir}` is going to stand for the `/opt/basex/basex117/` part (or whatever yours ends up as) above.
 
-4. Open the basexgui and create a new database with input path `webapp/clarin/data`
+3. Make a symlink of main **(@margaretha: don't we want to say: of `SIS/clarin`??)** in the directory `{BaseXdir}/webapp/clarin` (**or rather: `{BaseXdir}/webapp`, right?** @margaretha ?)
+
+Do we not want to end up with the following, @margaretha?
+
+<img width="479" height="272" alt="image" src="https://github.com/user-attachments/assets/beed9ebd-aff5-453d-b9ba-9e90f8e2ef1e" />
+
+
+4. Open the `basexgui` (located in `{BaseXdir}/bin`) and create a new database with input path `webapp/clarin/data`
 	
 5. Open the web.xml at `webapp/WEB-INF/web.xml` and add the following servlet mapping under the default servlet.
 ```xml
