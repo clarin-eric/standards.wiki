@@ -6,7 +6,7 @@ Time stamp: 07-05-2026.
 
 **Audience**: For now, the status of this document is: for those who would like to test their contributions to the CLARIN Standards Information System locally. The BaseX development line is most probably going to become the default for the SIS production instance in the course of 2026.
 
-**Credits** for the documentation and coding effort: Eliza Margaretha
+**Credits** for the documentation and coding effort: Eliza Margaretha Illig
 
 **Basex installation steps**
 
@@ -32,7 +32,7 @@ Do we not want to end up with the following, @margaretha? Or is your structure d
 
 4. Open the `basexgui` (located in `{BaseXdir}/bin`) and create a new database (CTRL+N) with input path `webapp/clarin/data`
 
-**Is the name of the database relevant**, @margaretha?
+**Is the name of the database relevant**, @margaretha?  (Incidentally: what's below won't work)
 
 <img width="682" height="537" alt="image" src="https://github.com/user-attachments/assets/03476662-8911-4cc7-a455-9dabed964b3f" />
 
