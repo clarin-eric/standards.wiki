@@ -28,7 +28,12 @@ Do we not want to end up with the following, @margaretha?
 <img width="479" height="272" alt="image" src="https://github.com/user-attachments/assets/beed9ebd-aff5-453d-b9ba-9e90f8e2ef1e" />
 
 
-4. Open the `basexgui` (located in `{BaseXdir}/bin`) and create a new database with input path `webapp/clarin/data`
+4. Open the `basexgui` (located in `{BaseXdir}/bin`) and create a new database (CTRL+N) with input path `webapp/clarin/data`
+
+**Is the name of the database relevant**, @margaretha?
+
+<img width="682" height="537" alt="image" src="https://github.com/user-attachments/assets/03476662-8911-4cc7-a455-9dabed964b3f" />
+
 	
 5. Open the web.xml at `webapp/WEB-INF/web.xml` and add the following servlet mapping under the default servlet.
 ```xml
