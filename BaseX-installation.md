@@ -21,9 +21,11 @@ Time stamp: 07-05-2026.
 
 In what follows `{BaseXdir}` is going to stand for the `/opt/basex/basex117/` part (or whatever yours ends up as) above.
 
-3. Make a symlink of main **(@margaretha: don't we want to say: of `SIS/clarin`??)** in the directory `{BaseXdir}/webapp/clarin` (**or rather: `{BaseXdir}/webapp`, right?** @margaretha ?)
+3. Make a symlink of main **(@margaretha: don't we want to say: of `SIS/clarin`??)** 
 
-Do we not want to end up with the following, @margaretha?
+  * in the directory `{BaseXdir}/webapp/clarin` (**or rather: `{BaseXdir}/webapp`, right?** @margaretha ?)
+
+Do we not want to end up with the following, @margaretha? Or is your structure different at this point?
 
 <img width="479" height="272" alt="image" src="https://github.com/user-attachments/assets/beed9ebd-aff5-453d-b9ba-9e90f8e2ef1e" />
 
