@@ -1,6 +1,6 @@
 > See an error, omission, obsolete information below? Let us know by opening a [new issue report](https://github.com/clarin-eric/standards/issues/new?assignees=&labels=documentation%2C+wiki&title=BaseX%20docs%20(wiki):%20issue%20found) with one click. Thanks! 
 
-Time stamp: 29-08-2025.
+Time stamp: 07-05-2026.
 
 # Installation instructions for the BaseX development branch
 
@@ -10,21 +10,18 @@ Time stamp: 29-08-2025.
 
 Basex installation steps
 
-1. Download basex zip and the dev-bx branch
+1. Download basex zip and the dev-bx branch of the SIS
 
-2. (optional) change the port for basexin the following file:
+2. (optional) change the port for basexin the following file: (**assumption**: you've extracted the zip into your /opt directory)
 
 > 	/opt/basex/basex117/webapp/WEB-INF/jetty.xml
-
 > 	Default port: 8080
 
 3. Make a symlink of dev-bx to the basex directory webapps/clarin
 
-  * copy commit-id.xml to `webapps/clarin/data` (this item will soon become invalid)
-
 4. Open the basexgui and create a new database with input path `webapps/clarin/data`
 	
-5. Open the web.xml at `webapps/WEB-INF/web.xml` and add the following servlet mapping
+5. Open the web.xml at `webapps/WEB-INF/web.xml` and add the following servlet mapping **where?**
 ```xml
    <servlet-mapping>
     <servlet-name>default</servlet-name>
