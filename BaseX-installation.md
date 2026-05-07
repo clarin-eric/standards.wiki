@@ -12,7 +12,7 @@ Basex installation steps
 
 1. Download basex zip and the main branch of the SIS
 
-2. (optional) change the port for basexin the following file: (**assumption**: you've extracted the zip into your /opt directory and added a subdirectory for the version)
+2. (optional) change the port for basex in the following file: (**assumption**: you've extracted the zip into your /opt directory and added a subdirectory for the version)
 
 > 	/opt/basex/basex117/webapp/WEB-INF/jetty.xml
 > 	Default port: 8080
@@ -28,7 +28,7 @@ Basex installation steps
     <url-pattern>/clarin/resources/*</url-pattern>
    </servlet-mapping>
 ```
-5a. To enable Rest service without authentication, add "rest-user" to the REST servlet as follows.
+5a. To enable Rest service without authentication, modify the REST servlet by adding an init-param as follows.
 ```xml
   <servlet>
     <servlet-name>REST</servlet-name>
@@ -36,7 +36,7 @@ Basex installation steps
     <init-param>
     	<param-name>org.basex.user</param-name>
     	<param-value>rest-user</param-value>
-  	 </init-param>
+    </init-param>
   </servlet>
 ```
 5b. Create a new "rest-user" in the database
@@ -44,9 +44,10 @@ Basex installation steps
   * Open `http://localhost:[port]/dba`
   * Select "Users" from the top menu
   * Click "Create" 
+  * Keep the password empty
 ```
     Name : rest-user
-    Password: ...
+    Password: 
     Permission: read
  ```
 6. Run basexhttp
