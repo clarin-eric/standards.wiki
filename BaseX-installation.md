@@ -12,27 +12,29 @@ Time stamp: 08-05-2026.
 
 1. Download the [BaseX zip package](https://basex.org/download/) and the [main branch of the SIS](https://github.com/clarin-eric/standards/tree/main)
 
-2. (optional) change the port for basex in the following file: 
+2. (optional) change the port for basex in the following file: `{BaseXdir}/webapp/WEB-INF/jetty.xml`. The default port is 8080.
 
-    * **assumption**: you've extracted the zip into your `/opt` directory and added a subdirectory for the version
+   ```
+   <Set name="port">8040</Set>
+   ```
+(**@piotr**: I have removed the /opt directory and generalize it into {BaseXdir})
 
-> 	/opt/basex/basex117/webapp/WEB-INF/jetty.xml
-> 	Default port: 8080
+3. At the SIS root project directory, make a symlink of `SIS/clarin` in the `{BaseXdir}/webapp`
 
-In what follows `{BaseXdir}` is going to stand for the `/opt/basex/basex117/` part (or whatever yours ends up as) above.
+   ```
+   ln -s {SISdir}/SIS/clarin {BaseXdir}/webapp/clarin
+   ```
 
-3. Make a symlink of main **(@margaretha: don't we want to say: of `SIS/clarin`??)** 
+Make a symlink of main **(@margaretha: don't we want to say: of `SIS/clarin`?? @piotr: yes, sorry for my brevity)** in the directory `{BaseXdir}/webapp/clarin` (**or rather: `{BaseXdir}/webapp`, right?** @margaretha ? @piotr: Yes, I have updated the instruction above.)
 
-  * in the directory `{BaseXdir}/webapp/clarin` (**or rather: `{BaseXdir}/webapp`, right?** @margaretha ?)
-
-Do we not want to end up with the following, @margaretha? Or is your structure different at this point?
+Do we not want to end up with the following, @margaretha? Or is your structure different at this point? **@piotr**: the structure is similar, except I have a version basex117 under the basex director: `/opt/basex/basex117/webapp/clarin`
 
 <img width="479" height="272" alt="image" src="https://github.com/user-attachments/assets/beed9ebd-aff5-453d-b9ba-9e90f8e2ef1e" />
 
 
 4. Open the `basexgui` (located in `{BaseXdir}/bin`) and create a new database (CTRL+N) with input path `webapp/clarin/data`
 
-**Is the name of the database relevant**, @margaretha?  (Incidentally: what's below won't work)
+**Is the name of the database relevant**, @margaretha?  (Incidentally: what's below won't work) **@piotr**: the name can be anything. data works for me with location `/opt/basex/basex117/webapp/clarin` Maybe it doesn't work due to permissions problem?
 
 <img width="682" height="537" alt="image" src="https://github.com/user-attachments/assets/03476662-8911-4cc7-a455-9dabed964b3f" />
 
