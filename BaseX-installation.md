@@ -1,10 +1,10 @@
 > See an error, omission, obsolete information below? Let us know by opening a [new issue report](https://github.com/clarin-eric/standards/issues/new?assignees=&labels=documentation%2C+wiki&title=BaseX%20docs%20(wiki):%20issue%20found) with one click. Thanks! 
 
-Time stamp: 07-05-2026.
+Time stamp: 08-05-2026.
 
 # Installation instructions for the BaseX development branch
 
-**Audience**: For now, the status of this document is: for those who would like to test their contributions to the CLARIN Standards Information System locally. The BaseX development line is most probably going to become the default for the SIS production instance in the course of 2026.
+**Audience**: Those who would like to test their contributions to the CLARIN Standards Information System locally. The BaseX development line is most probably going to become the default for the SIS production instance in the course of 2026.
 
 **Credits** for the documentation and coding effort: Eliza Margaretha Illig
 
