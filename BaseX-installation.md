@@ -37,12 +37,12 @@ You should end up with something like the following:
 You should end up with something like the following:
 
 <p align="center">
-<img width="864" height="522" alt="image" src="https://github.com/user-attachments/assets/d6579ee6-daa0-41f3-90d6-6f59c8393654" />
+<img width="482" height="286" alt="image" src="https://github.com/user-attachments/assets/d6579ee6-daa0-41f3-90d6-6f59c8393654" />
 </p>
 
 And, afterwards:
 <p align="center">
-<img width="684" height="535" alt="image" src="https://github.com/user-attachments/assets/cddaaab3-46e0-4f6d-9c58-8d1216be0536" />
+<img width="342" height="257" alt="image" src="https://github.com/user-attachments/assets/cddaaab3-46e0-4f6d-9c58-8d1216be0536" />
 </p>
 
 (You can kill the poor GUI afterwards.)
@@ -91,22 +91,35 @@ HTTP Server was started (port: 8040).
 8. Create a new "rest-user" in the database
   * Open `http://localhost:[port]/dba`. That should take you to:
 
-<p align="center">
+<p align="left">
 <img width="429" height="150" alt="image" src="https://github.com/user-attachments/assets/58790cb0-854d-49d3-b98e-0723159cd5c1" />
 </p>
 
-The default credentials for a fresh install are 'admin', 'admin'.
+The default credentials for a fresh install are 'admin', with the temporary password getting generated upon the first run, or after you delete the `users.xml` file from `{BaseXdir}/data/`. In the log, `{BaseXdir}/data/.logs`, you should see a line mentioning the temporary passwd:
 
+```
+17:11:28.616	SERVER	admin	OK	Server was started (port: 1984).		
+17:11:28.665	SERVER	admin	INFO	Initial admin password (change after first login): f000ea4b-02a0-40dc-abd4-b4bdff0af402		
+17:11:28.689	SERVER	admin	OK	HTTP Server was started (port: 8040).
+```
 
+Your target is the INFO line. Copy the string and paste it where it belongs. You can then change your password from within the DBA, by opening the 'Users' tab and clicking on 'admin':
+<p align="left">
+<img width="429" height="150" alt="image" src="https://github.com/user-attachments/assets/5f146230-a22d-4b57-a453-8a73f398902c" />
+</p>
 
   * Select "Users" from the top menu
   * Click "Create" 
-  * Keep the password empty
 ```
     Name : rest-user
     Password: 
     Permission: read
  ```
+  * (Keep the password empty)
 
+Expected result:
+<p align="left">
+<img width="242" height="135" alt="image" src="https://github.com/user-attachments/assets/8738bfd5-b950-47f2-a923-b8c4775979bd" />
+</p>
 
 7. Open `http://localhost:[port]/clarin/index.xq`
