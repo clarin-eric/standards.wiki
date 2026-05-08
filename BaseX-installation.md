@@ -122,4 +122,4 @@ Expected result:
 <img width="242" height="135" alt="image" src="https://github.com/user-attachments/assets/8738bfd5-b950-47f2-a923-b8c4775979bd" />
 </p>
 
-7. Open `http://localhost:[port]/clarin/index.xq`
+7. Open `http://localhost:[port]/clarin/` and you should see the home screen of the SIS.
