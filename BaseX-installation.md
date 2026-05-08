@@ -12,12 +12,13 @@ Time stamp: 08-05-2026.
 
 1. Download the [BaseX zip package](https://basex.org/download/) and the [main branch of the SIS](https://github.com/clarin-eric/standards/tree/main)
 
+In what follows, we use the variable `{BaseXdir}` for wherever you unzip the installation package. It can be under your home directory or e.g. in `/opt/basex` (or, more flexibly, e.g. `/opt/basex/basex117` to keep track of Bx versions). Note that for installation under `/opt`, you may want to do `chown -R yourUname:yourUname basex/` (where 'yourUname' stands for your username).
+
 2. (optional) change the port for basex in the following file: `{BaseXdir}/webapp/WEB-INF/jetty.xml`. The default port is 8080.
 
    ```
    <Set name="port">8040</Set>
    ```
-(**@piotr**: I have removed the /opt directory and generalize it into {BaseXdir})
 
 3. At the SIS root project directory, make a symlink of `SIS/clarin` in the `{BaseXdir}/webapp`
 
@@ -25,11 +26,10 @@ Time stamp: 08-05-2026.
    ln -s {SISdir}/SIS/clarin {BaseXdir}/webapp/clarin
    ```
 
-Make a symlink of main **(@margaretha: don't we want to say: of `SIS/clarin`?? @piotr: yes, sorry for my brevity)** in the directory `{BaseXdir}/webapp/clarin` (**or rather: `{BaseXdir}/webapp`, right?** @margaretha ? @piotr: Yes, I have updated the instruction above.)
-
-Do we not want to end up with the following, @margaretha? Or is your structure different at this point? **@piotr**: the structure is similar, except I have a version basex117 under the basex director: `/opt/basex/basex117/webapp/clarin`
-
+You should end up with something like the following:
+<p align="center">
 <img width="479" height="272" alt="image" src="https://github.com/user-attachments/assets/beed9ebd-aff5-453d-b9ba-9e90f8e2ef1e" />
+<p/>
 
 
 4. Open the `basexgui` (located in `{BaseXdir}/bin`) and create a new database (CTRL+N) with input path `webapp/clarin/data`
