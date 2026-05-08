@@ -34,11 +34,19 @@ You should end up with something like the following:
 
 4. Open the `basexgui` (located in `{BaseXdir}/bin`) and create a new database (CTRL+N) with input path `webapp/clarin/data`
 
-**Is the name of the database relevant**, @margaretha?  (Incidentally: what's below won't work) **@piotr**: the name can be anything. data works for me with location `/opt/basex/basex117/webapp/clarin` Maybe it doesn't work due to permissions problem?
+You should end up with something like the following:
 
-<img width="682" height="537" alt="image" src="https://github.com/user-attachments/assets/03476662-8911-4cc7-a455-9dabed964b3f" />
+<p align="center">
+<img width="864" height="522" alt="image" src="https://github.com/user-attachments/assets/d6579ee6-daa0-41f3-90d6-6f59c8393654" />
+</p>
 
-	
+And, afterwards:
+<p align="center">
+<img width="684" height="535" alt="image" src="https://github.com/user-attachments/assets/cddaaab3-46e0-4f6d-9c58-8d1216be0536" />
+</p>
+
+(You can kill the poor GUI afterwards.)
+
 5. Open the web.xml at `webapp/WEB-INF/web.xml` and add the following servlet mapping under the default servlet.
 ```xml
     <servlet-mapping>
@@ -51,7 +59,7 @@ This way, the relevant fragment becomes:
 <img width="432" height="278" alt="image" src="https://github.com/user-attachments/assets/de42ee53-3cf0-4261-8e5a-019656071d3f" />
 
 
-5a. To enable Rest service without authentication, modify the REST servlet by adding the `<init-param>` element as follows.
+6. To enable Rest service without authentication, modify the REST servlet by adding the `<init-param>` element as follows.
 ```xml
   <servlet>
     <servlet-name>REST</servlet-name>
@@ -62,9 +70,35 @@ This way, the relevant fragment becomes:
     </init-param>
   </servlet>
 ```
-5b. Create a new "rest-user" in the database
 
-  * Open `http://localhost:[port]/dba`
+7. Run `basexhttp` (located in `{BaseXdir}/bin`)
+
+You should see something like:
+```
+/opt/basex/bin$ ./basexhttp
+BaseX 12.3 [HTTP Server]
+[main] INFO org.eclipse.jetty.server.Server - jetty-12.1.8; built: 2026-04-01T01:09:18.991Z; git: c9cdc9aaa434a3665b8a53b4d1cc3684992da649; jvm 21.0.10+7-Ubuntu-124.04
+[main] INFO org.eclipse.jetty.ee9.webapp.StandardDescriptorProcessor - NO JSP Support for /, did not find org.eclipse.jetty.ee9.jsp.JettyJspServlet
+[main] INFO org.eclipse.jetty.session.DefaultSessionIdManager - Session workerName=node0
+Server was started (port: 1984).
+[main] INFO org.eclipse.jetty.server.handler.ContextHandler - Started oeje9n.ContextHandler$CoreContextHandler@5c18016b{BaseX: The XML Database and XQuery Processor,/,b=file:///opt/basex/webapp/,a=AVAILABLE,h=oeje9n.ContextHandler$CoreContextHandler$CoreToNestedHandler@33aeca0b{STARTED}}
+[main] INFO org.eclipse.jetty.server.AbstractConnector - Started oejs.ServerConnector@5bd82fed{HTTP/1.1, (http/1.1)}{0.0.0.0:8040}
+[main] INFO org.eclipse.jetty.server.Server - Started oejs.Server@476b0ae6{STARTING}[12.1.8,sto=0] @442ms
+HTTP STOP Server was started (port: 8081).
+HTTP Server was started (port: 8040).
+```
+
+8. Create a new "rest-user" in the database
+  * Open `http://localhost:[port]/dba`. That should take you to:
+
+<p align="center">
+<img width="429" height="150" alt="image" src="https://github.com/user-attachments/assets/58790cb0-854d-49d3-b98e-0723159cd5c1" />
+</p>
+
+The default credentials for a fresh install are 'admin', 'admin'.
+
+
+
   * Select "Users" from the top menu
   * Click "Create" 
   * Keep the password empty
@@ -73,6 +107,6 @@ This way, the relevant fragment becomes:
     Password: 
     Permission: read
  ```
-6. Run basexhttp
+
 
 7. Open `http://localhost:[port]/clarin/index.xq`
