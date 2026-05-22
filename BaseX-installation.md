@@ -6,14 +6,29 @@ Time stamp: 08-05-2026.
 
 **Audience**: Those who would like to test their contributions to the CLARIN Standards Information System locally. The BaseX development line is most probably going to become the default for the SIS production instance in the course of 2026.
 
-**Credits** for the documentation and coding effort: Eliza Margaretha Illig
+**Credits** for the initial documentation and coding effort: Eliza Margaretha Illig. For verbosity and superfluous screenshots: Piotr Bański.
 
 **Basex installation steps**
 
 1. Download the [BaseX zip package](https://basex.org/download/) and the [main branch of the SIS](https://github.com/clarin-eric/standards/tree/main)
     * (indeed, any branch will do, and you will probably just clone the entire repository -- we mention `main` explicitly, because the current `main`, `formats` and `dev` are BaseX branches, while e.g. the `master` is an eXist branch)
 
-In what follows, we use the variable `{BaseXdir}` for wherever you unzip the installation package. It can be under your home directory or e.g. in `/opt/basex` (or, more flexibly, e.g. `/opt/basex/basex123` to keep track of Bx versions -- the stable version that is current as of May 2026 happens to be version 123). Note that for installation under `/opt`, you may want to do `chown -R yourUname:yourUname basex/` (where 'yourUname' stands for your username).
+In what follows, we use the variable `{BaseXdir}` for wherever you unzip the installation package. It can be under your home directory or e.g. in `/opt/basex` (or, more flexibly, e.g. `/opt/basex/basex123` to keep track of Bx versions -- the stable version that is current as of May 2026 happens to be version 12.3). Note that for installation under `/opt`, you may want to do `chown -R yourUname:yourUname basex/` (where 'yourUname' stands for your username). 
+
+So, just to be on the safe side: assuming that your username is 'piotr' and that version 12.3 is the newest stable one, you could do:
+
+```bash
+cd /opt
+sudo mkdir basex
+sudo chown piotr:piotr basex/
+cd basex
+wget https://files.basex.org/releases/12.3/BaseX123.zip
+unzip BaseX123.zip
+mv basex basex123
+```
+
+The result is that your basex installation sits in the directory `/opt/basex/basex123/` and you will be directing your attention to its `webapp/` subdirectory.
+
 
 2. (optional) change the port for basex in the following file: `{BaseXdir}/webapp/WEB-INF/jetty.xml`. The default port is 8080.
 
