@@ -46,7 +46,7 @@ The result is that your local BaseX installation sits in the directory `/opt/bas
 
 or, with some obvious assumptions:
    ```bash
-   cd basex123/webapp/WEB-INF/
+   cd basex123/webapp/
    ln -s /home/piotr/projects/standards/SIS/clarin
    ```
 
@@ -56,7 +56,7 @@ You should end up with something like the following:
 <p/>
 
 
-4. Open the `basexgui` (located in `{BaseXdir}/bin`) and create a new database (CTRL+N) with input path `webapp/clarin/data`
+4. Run the `basexgui` (located in `{BaseXdir}/bin`) and create a new database (CTRL+N) with input path `webapp/clarin/data`
 
 You should end up with something like the following:
 
@@ -69,7 +69,7 @@ And, afterwards:
 <img width="342" height="257" alt="image" src="https://github.com/user-attachments/assets/cddaaab3-46e0-4f6d-9c58-8d1216be0536" />
 </p>
 
-(You can kill the poor GUI afterwards.)
+(You can kill the poor GUI afterwards. Just remember to update the database if you change something under `clarin/data`, as you probably are going to.)
 
 5. Open the web.xml at `webapp/WEB-INF/web.xml` and add the following servlet mapping under the default servlet.
 ```xml
