@@ -6,7 +6,9 @@ Time stamp: 08-05-2026.
 
 **Audience**: Those who would like to test their contributions to the CLARIN Standards Information System locally. The BaseX development line is most probably going to become the default for the SIS production instance in the course of 2026.
 
-**Credits** for the initial documentation and coding effort: Eliza Margaretha Illig. For verbosity and superfluous screenshots: Piotr Bański.
+**Credits** 
+* Initial documentation and coding effort: Eliza Margaretha Illig;
+* Verbosity and superfluous screenshots: Piotr Bański.
 
 **Basex installation steps**
 
@@ -27,19 +29,25 @@ unzip BaseX123.zip
 mv basex basex123
 ```
 
-The result is that your basex installation sits in the directory `/opt/basex/basex123/` and you will be directing your attention to its `webapp/` subdirectory.
+The result is that your local BaseX installation sits in the directory `/opt/basex/basex123/` and you will be directing your attention to its `webapp/` subdirectory. (Note that screenshots were made in an installation without the intermediate 'basex123' dir.)
 
 
-2. (optional) change the port for basex in the following file: `{BaseXdir}/webapp/WEB-INF/jetty.xml`. The default port is 8080.
+2. (optional) change the port for BaseX in the following file: `{BaseXdir}/webapp/WEB-INF/jetty.xml`. The default port is 8080.
 
-   ```
+   ```xml
    <Set name="port">8040</Set>
    ```
 
 3. At the SIS root project directory, make a symlink of `SIS/clarin` in the `{BaseXdir}/webapp`
 
-   ```
+   ```bash
    ln -s {SISdir}/SIS/clarin {BaseXdir}/webapp/clarin
+   ```
+
+or, with some obvious assumptions:
+   ```bash
+   cd basex123/webapp/WEB-INF/
+   ln -s /home/piotr/projects/standards/SIS/clarin
    ```
 
 You should end up with something like the following:
