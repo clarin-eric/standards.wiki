@@ -11,8 +11,9 @@ Time stamp: 08-05-2026.
 **Basex installation steps**
 
 1. Download the [BaseX zip package](https://basex.org/download/) and the [main branch of the SIS](https://github.com/clarin-eric/standards/tree/main)
+    * (indeed, any branch will do, and you will probably just clone the entire repository -- we mention `main` explicitly, because the current `main`, `formats` and `dev` are BaseX branches, while e.g. the `master` is an eXist branch)
 
-In what follows, we use the variable `{BaseXdir}` for wherever you unzip the installation package. It can be under your home directory or e.g. in `/opt/basex` (or, more flexibly, e.g. `/opt/basex/basex117` to keep track of Bx versions). Note that for installation under `/opt`, you may want to do `chown -R yourUname:yourUname basex/` (where 'yourUname' stands for your username).
+In what follows, we use the variable `{BaseXdir}` for wherever you unzip the installation package. It can be under your home directory or e.g. in `/opt/basex` (or, more flexibly, e.g. `/opt/basex/basex123` to keep track of Bx versions -- the stable version that is current as of May 2026 happens to be version 123). Note that for installation under `/opt`, you may want to do `chown -R yourUname:yourUname basex/` (where 'yourUname' stands for your username).
 
 2. (optional) change the port for basex in the following file: `{BaseXdir}/webapp/WEB-INF/jetty.xml`. The default port is 8080.
 
