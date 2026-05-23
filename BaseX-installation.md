@@ -151,4 +151,4 @@ Expected result:
 Stopped at /opt/basex/basex123/webapp/clarin/model/web.xqm, 6/38:
 [basex:doc] Database path '/data/commit-id.xml' yields no documents.
 ```
-(We're working on it, it's issue [#487](https://github.com/clarin-eric/standards/issues/487) )
+(We're working on it, for more see issues [#486](https://github.com/clarin-eric/standards/issues/486) and [#487](https://github.com/clarin-eric/standards/issues/487) )
