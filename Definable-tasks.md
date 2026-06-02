@@ -7,5 +7,5 @@ This is an attempt at putting together a list of tasks that may constitute a fou
   * describe standards mentioned in the waiting room
 
 Others: 
-* look at the keywords and see if gaps in their coverage exist
+* look at the [keywords](https://standards.clarin.eu/sis/views/sanity-check-keywords.xq) and see if gaps in their coverage exist
 * submit code (please kindly [contact us](https://github.com/clarin-eric/standards/issues) first to discuss fixes or extensions)
