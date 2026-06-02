@@ -1,6 +1,6 @@
 > See an error, omission, obsolete information below? Let us know by opening a [new issue report](https://github.com/clarin-eric/standards/issues/new?assignees=&labels=documentation%2C+wiki&title=BaseX%20docs%20(wiki):%20issue%20found) with one click. Thanks! 
 
-Time stamp: 08-05-2026.
+Time stamp: 01-06-2026.
 
 # Installation instructions for the BaseX development branch
 
@@ -63,6 +63,8 @@ You should end up with something like the following:
 <p align="center">
 <img width="482" height="286" alt="image" src="https://github.com/user-attachments/assets/d6579ee6-daa0-41f3-90d6-6f59c8393654" />
 </p>
+
+(Except it is possible that the file `commit-id.xml` is not going to be there -- do not worry if it's missing.)
 
 And, afterwards:
 <p align="center">
@@ -146,9 +148,6 @@ Expected result:
 <img width="242" height="135" alt="image" src="https://github.com/user-attachments/assets/8738bfd5-b950-47f2-a923-b8c4775979bd" />
 </p>
 
-7. Open `http://localhost:[port]/clarin/` and you should see the home screen of the SIS or the following:
-```
-Stopped at /opt/basex/basex123/webapp/clarin/model/web.xqm, 6/38:
-[basex:doc] Database path '/data/commit-id.xml' yields no documents.
-```
-(We're working on it, for more see issues [#486](https://github.com/clarin-eric/standards/issues/486) and [#487](https://github.com/clarin-eric/standards/issues/487) )
+7. Open `http://localhost:[port]/clarin/` and you should see the home screen of the SIS. It may look a bit bad, but once you click on any of the links, the CSS kicks in and all is good.
+
+(We're working on smoothing this experience out, for more see issue [#486](https://github.com/clarin-eric/standards/issues/486))
