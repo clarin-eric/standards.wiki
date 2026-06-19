@@ -32,7 +32,7 @@ mv basex basex123
 The result is that your local BaseX installation sits in the directory `/opt/basex/basex123/` and you will be directing your attention to its `webapp/` subdirectory. (Note that screenshots were made in an installation without the intermediate 'basex123' dir.)
 
 
-2. (optional) change the port for BaseX in the following file: `{BaseXdir}/webapp/WEB-INF/jetty.xml`. The default port is 8080.
+2. (optional) change the port for BaseX in the following file: `{BaseXdir}/webapp/WEB-INF/jetty.xml`. The default port for many server installations is 8080 and it makes sense to change it to avoid potential conflicts.
 
    ```xml
    <Set name="port">8040</Set>
@@ -44,7 +44,7 @@ The result is that your local BaseX installation sits in the directory `/opt/bas
    ln -s {SISdir}/SIS/clarin {BaseXdir}/webapp/clarin
    ```
 
-or, with some obvious assumptions:
+or, with some obvious assumptions (modify as needed):
    ```bash
    cd basex123/webapp/
    ln -s /home/piotr/projects/standards/SIS/clarin
@@ -84,20 +84,7 @@ This way, the relevant fragment becomes:
 <br clear="right" />
 <img width="432" height="278" alt="image" src="https://github.com/user-attachments/assets/de42ee53-3cf0-4261-8e5a-019656071d3f" />
 
-
-6. To enable Rest service without authentication, modify the REST servlet by adding the `<init-param>` element as follows.
-```xml
-  <servlet>
-    <servlet-name>REST</servlet-name>
-    <servlet-class>org.basex.http.rest.RESTServlet</servlet-class>
-    <init-param>
-    	<param-name>org.basex.user</param-name>
-    	<param-value>rest-user</param-value>
-    </init-param>
-  </servlet>
-```
-
-7. Run `basexhttp` (located in `{BaseXdir}/bin`)
+6. Run `basexhttp` (located in `{BaseXdir}/bin`)
 
 You should see something like:
 ```
@@ -113,40 +100,6 @@ Server was started (port: 1984).
 HTTP STOP Server was started (port: 8081).
 HTTP Server was started (port: 8040).
 ```
-
-8. Create a new "rest-user" in the database
-  * Open `http://localhost:[port]/dba`. That should take you to:
-
-<p align="left">
-<img width="429" height="150" alt="image" src="https://github.com/user-attachments/assets/58790cb0-854d-49d3-b98e-0723159cd5c1" />
-</p>
-
-The default credentials for a fresh install are 'admin', with the temporary password getting generated upon the first run, or after you delete the `users.xml` file from `{BaseXdir}/data/`. In the log, `{BaseXdir}/data/.logs`, you should see a line mentioning the temporary passwd:
-
-```
-17:11:28.616	SERVER	admin	OK	Server was started (port: 1984).		
-17:11:28.665	SERVER	admin	INFO	Initial admin password (change after first login): f000ea4b-02a0-40dc-abd4-b4bdff0af402		
-17:11:28.689	SERVER	admin	OK	HTTP Server was started (port: 8040).
-```
-
-Your target is the INFO line. Copy the string and paste it where it belongs. You can then change your password from within the DBA, by opening the 'Users' tab and clicking on 'admin':
-<p align="left">
-<img width="429" height="150" alt="image" src="https://github.com/user-attachments/assets/5f146230-a22d-4b57-a453-8a73f398902c" />
-</p>
-
-  * Select "Users" from the top menu
-  * Click "Create" 
-```
-    Name : rest-user
-    Password: 
-    Permission: read
- ```
-  * (Keep the password empty)
-
-Expected result:
-<p align="left">
-<img width="242" height="135" alt="image" src="https://github.com/user-attachments/assets/8738bfd5-b950-47f2-a923-b8c4775979bd" />
-</p>
 
 7. Open `http://localhost:[port]/clarin/` and you should see the home screen of the SIS. It may look a bit bad, but once you click on any of the links, the CSS kicks in and all is good.
 
