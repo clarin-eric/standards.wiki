@@ -1,6 +1,6 @@
 > See an error, omission, obsolete information below? Let us know by opening a [new issue report](https://github.com/clarin-eric/standards/issues/new?assignees=&labels=documentation%2C+wiki&title=BaseX%20docs%20(wiki):%20issue%20found) with one click. Thanks! 
 
-Time stamp: 01-06-2026.
+Time stamp: 19-06-2026.
 
 # Installation instructions for the BaseX development branch
 
